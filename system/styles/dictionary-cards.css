@@ -1,0 +1,2419 @@
+
+
+[data-ui="workbench"] .settings-backdrop{
+  padding:20px;
+  background:rgba(4,9,16,.76);
+  backdrop-filter:blur(8px);
+}
+[data-ui="workbench"] .settings-modal-workbench{
+  width:min(1020px,95vw);
+  height:min(780px,90vh);
+  max-height:none;
+  border:1px solid #3c5872;
+  border-radius:14px;
+  background:#0f1c2a;
+  box-shadow:0 28px 90px rgba(0,0,0,.68), inset 0 1px 0 rgba(160,210,255,.06);
+}
+[data-ui="workbench"] .settings-modal-head-workbench{
+  padding:16px 20px 14px;
+  background:linear-gradient(180deg,#17293c 0%,#122131 100%);
+  border-bottom:1px solid #2d465e;
+}
+[data-ui="workbench"] .settings-title-wrap{min-width:0;}
+[data-ui="workbench"] .settings-modal-head-workbench h2{font-size:18px;font-weight:700;letter-spacing:-.2px;color:#eaf5ff;}
+[data-ui="workbench"] .settings-head-note{
+  margin:4px 0 0;
+  color:#8baac4;
+  font-size:11.5px;
+  line-height:1.45;
+}
+[data-ui="workbench"] .settings-kicker{color:#6fa9d8;font-size:9.5px;font-weight:800;letter-spacing:.9px;}
+[data-ui="workbench"] .settings-close-btn{
+  width:32px;height:32px;border-radius:8px;background:#1c3348!important;border:1px solid #3e5e7a!important;color:#d6ecff!important;font-size:18px;
+}
+[data-ui="workbench"] .settings-close-btn:hover{background:#274663!important;border-color:#5a89b0!important;}
+[data-ui="workbench"] .settings-layout-workbench{
+  display:grid;
+  grid-template-columns:204px minmax(0,1fr);
+  min-height:0;
+  flex:1 1 auto;
+}
+[data-ui="workbench"] .settings-nav-workbench{
+  min-height:0;
+  padding:14px 10px;
+  border-right:1px solid #284056;
+  background:#0c1724;
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  overflow:auto;
+}
+[data-ui="workbench"] .settings-nav-btn{
+  width:100%;
+  display:grid;
+  grid-template-columns:30px minmax(0,1fr);
+  align-items:center;
+  gap:9px;
+  padding:9px 10px;
+  border:1px solid transparent!important;
+  border-radius:8px;
+  background:transparent!important;
+  color:#98b6ce!important;
+  text-align:left;
+  cursor:pointer;
+  transition:background .14s,border-color .14s,color .14s;
+}
+[data-ui="workbench"] .settings-nav-btn:hover{background:#152739!important;border-color:#2c4760!important;color:#e0f0ff!important;}
+[data-ui="workbench"] .settings-nav-btn.active{
+  background:linear-gradient(90deg,rgba(45,126,194,.28),rgba(45,126,194,.08))!important;
+  border-color:rgba(104,188,248,.48)!important;
+  color:#eef8ff!important;
+}
+[data-ui="workbench"] .settings-nav-num{
+  width:26px;height:26px;border-radius:7px;display:flex;align-items:center;justify-content:center;
+  background:#152638;border:1px solid #2a435a;color:#7ca1be;font:700 10px ui-monospace,Consolas,monospace;
+}
+[data-ui="workbench"] .settings-nav-btn.active .settings-nav-num{background:#205482;border-color:#5ba5de;color:#e6f5ff;}
+[data-ui="workbench"] .settings-nav-btn b{display:block;font-size:12px;font-weight:650;line-height:1.25;}
+[data-ui="workbench"] .settings-nav-btn small{display:block;margin-top:2px;font-size:10px;color:#6e8ea8;line-height:1.2;}
+[data-ui="workbench"] .settings-nav-btn.active small{color:#9cc9e8;}
+[data-ui="workbench"] .settings-scroll-workbench{
+  padding:16px 18px 22px;
+  scroll-behavior:smooth;
+  background:#101e2c;
+}
+[data-ui="workbench"] .settings-card-workbench{
+  margin:0 0 14px;
+  padding:0;
+  border:1px solid #2b455d;
+  border-radius:10px;
+  background:#142536;
+  overflow:hidden;
+  scroll-margin-top:12px;
+}
+[data-ui="workbench"] .settings-card-workbench:last-child{margin-bottom:0;border-bottom:1px solid #2b455d;}
+[data-ui="workbench"] .settings-section-head-workbench{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px 14px 10px;
+  border-bottom:1px solid #274056;
+  background:#182c40;
+}
+[data-ui="workbench"] .settings-section-index{
+  flex:0 0 auto;
+  padding:3px 7px;
+  border:1px solid #3c6080;
+  border-radius:6px;
+  background:#132638;
+  color:#8bc4eb;
+  font:700 10px ui-monospace,Consolas,monospace;
+}
+[data-ui="workbench"] .settings-section-head-workbench h3{
+  margin:0;
+  color:#e8f4ff;
+  font-size:13.5px;
+  font-weight:700;
+  letter-spacing:-.1px;
+}
+[data-ui="workbench"] .settings-section-head-workbench p{
+  margin:3px 0 0;
+  color:#88a9c4;
+  font-size:11px;
+  line-height:1.4;
+}
+[data-ui="workbench"] .settings-card-workbench .settings-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  padding:10px;
+}
+[data-ui="workbench"] .settings-card-workbench .settings-row{
+  min-height:54px;
+  margin:0;
+  padding:10px 12px;
+  border:1px solid #243b50;
+  border-radius:8px;
+  background:#11202f;
+  transition:background .14s ease,border-color .14s ease;
+}
+[data-ui="workbench"] .settings-card-workbench .settings-row:hover{background:#172b3e;border-color:#3a5d7b;box-shadow:none;}
+[data-ui="workbench"] .settings-card-workbench .settings-row-feature{
+  grid-column:1 / -1;
+  background:rgba(45,126,194,.12);
+  border-color:rgba(104,188,248,.34);
+  box-shadow:none;
+}
+[data-ui="workbench"] .settings-card-workbench .settings-row b{font-size:12px;font-weight:650;color:#e4f2ff;}
+[data-ui="workbench"] .settings-card-workbench .settings-row small{font-size:10.5px;color:#84a5bf;line-height:1.42;max-width:340px;margin-top:2px;}
+html[data-ui="workbench"] #settingsBackdrop .settings-card-workbench .settings-row select{
+  width:164px!important;min-width:164px!important;max-width:164px!important;flex:0 0 164px!important;box-sizing:border-box;height:30px;padding:4px 24px 4px 9px;border-radius:6px;background:#0c1824!important;border:1px solid #416380!important;color:#e0f0ff!important;font-size:11.5px;
+}
+[data-ui="workbench"] .settings-card-workbench .ui-switch-track{box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);}
+[data-ui="workbench"] .settings-action-btn{
+  border-radius:6px;padding:7px 14px;background:#1f3d58!important;border:1px solid #477196!important;color:#e2f2ff!important;font-size:11.5px;font-weight:600;cursor:pointer;
+}
+[data-ui="workbench"] .settings-action-btn:hover{background:#295276!important;border-color:#649ac7!important;}
+[data-ui="workbench"] .settings-manage-section #settingsResetBtn{
+  background:#552531!important;border-color:#9e495c!important;color:#ffccd4!important;
+}
+[data-ui="workbench"] .settings-manage-section #settingsResetBtn:hover{background:#6e2f3f!important;}
+[data-ui="workbench"] .settings-manage-section .settings-row:first-child:hover{background:rgba(217,104,95,.1);border-color:rgba(217,104,95,.36);}
+@media (max-width:780px){
+  [data-ui="workbench"] .settings-modal-workbench{width:min(96vw,700px);height:min(88vh,780px);}
+  [data-ui="workbench"] .settings-layout-workbench{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);}
+  [data-ui="workbench"] .settings-nav-workbench{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-right:0;border-bottom:1px solid #284056;padding:8px;}
+  [data-ui="workbench"] .settings-nav-btn{grid-template-columns:22px minmax(0,1fr);padding:7px;}
+  [data-ui="workbench"] .settings-nav-num{width:21px;height:21px;border-radius:5px;font-size:9px;}
+  [data-ui="workbench"] .settings-nav-btn small{display:none;}
+}
+@media (max-width:560px){
+  [data-ui="workbench"] .settings-card-workbench .settings-grid{grid-template-columns:minmax(0,1fr);}
+  [data-ui="workbench"] .settings-card-workbench .settings-row-feature{grid-column:auto;}
+  [data-ui="workbench"] .settings-nav-workbench{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+
+
+
+/* workbench: keep workbench Hearthstone proportions, but at the compact workbench height. */
+html[data-ui="workbench"] .auto-recommend-drawer{
+  width:min(680px,64vw)!important;
+}
+html[data-ui="workbench"] .auto-recommend-drawer .drawer-head{padding:10px 12px 9px!important;}
+html[data-ui="workbench"] .auto-recommend-drawer .drawer-title{font-size:13px!important;}
+html[data-ui="workbench"] .auto-recommend-drawer .drawer-sub{font-size:9px!important;line-height:1.35!important;max-width:560px;}
+html[data-ui="workbench"] .auto-recommend-drawer .drawer-content{padding:8px 10px 12px!important;}
+html[data-ui="workbench"] .auto-recommend-layout{gap:7px!important;}
+html[data-ui="workbench"] .auto-recommend-card{padding:7px!important;border-radius:8px!important;}
+html[data-ui="workbench"] .auto-recommend-card-head{gap:8px!important;margin-bottom:5px!important;}
+html[data-ui="workbench"] .auto-recommend-card-head.compact{margin-bottom:4px!important;}
+html[data-ui="workbench"] .auto-recommend-sub{margin-top:2px!important;font-size:8px!important;line-height:1.32!important;}
+html[data-ui="workbench"] .auto-recommend-count{padding:2px 6px!important;font-size:8px!important;}
+html[data-ui="workbench"] .auto-recommend-hand-panel{border:0!important;background:transparent!important;padding:2px 0!important;}
+html[data-ui="workbench"] .auto-recommend-hand{
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(5,123px);
+  justify-content:center;
+  align-items:start;
+  gap:8px;
+  min-height:172px;
+  padding:7px 2px 4px;
+  overflow:visible;
+}
+html[data-ui="workbench"] .tag-game-card{
+  --rarity-shadow:0 0 0 rgba(0,0,0,0);
+  --rarity-filter:drop-shadow(0 0 0 rgba(0,0,0,0));
+  width:112px;
+  min-width:112px;
+  max-width:112px;
+  height:168px;
+  min-height:168px;
+  aspect-ratio:2 / 3;
+  padding:4px 4px 5px;
+  border-width:1px;
+  border-radius:12px 12px 9px 9px;
+  box-shadow:var(--rarity-shadow),0 4px 10px rgba(0,0,0,.28);
+  filter:var(--rarity-filter);
+  transform-origin:center center;
+}
+html[data-ui="workbench"] .tag-game-card::before{display:none!important;}
+html[data-ui="workbench"] .tag-game-card:hover:not(:disabled){
+  transform:translateY(-2px) scale(1.015);
+  filter:brightness(1.04) var(--rarity-filter);
+  box-shadow:var(--rarity-shadow),0 7px 14px rgba(0,0,0,.34),0 0 9px rgba(var(--card-rgb),.20);
+}
+html[data-ui="workbench"] .tag-game-card.selected{
+  box-shadow:var(--rarity-shadow),0 0 0 2px rgba(168,85,247,.62),0 7px 14px rgba(69,20,109,.36);
+}
+html[data-ui="workbench"] .tag-game-card.applied{filter:saturate(.7) var(--rarity-filter);}
+/* Rarity is an exterior light, not a second frame. The category border remains intact. */
+html[data-ui="workbench"] .tag-game-card.rarity-rare:hover{
+  --rarity-shadow:0 0 7px rgba(72,157,255,.85),0 0 15px rgba(52,136,255,.48);
+  --rarity-filter:drop-shadow(0 0 3px rgba(121,193,255,.90)) drop-shadow(0 0 7px rgba(45,132,255,.64));
+}
+html[data-ui="workbench"] .tag-game-card.rarity-epic:hover{
+  --rarity-shadow:0 0 8px rgba(190,91,255,.90),0 0 17px rgba(154,60,237,.52);
+  --rarity-filter:drop-shadow(0 0 3px rgba(216,146,255,.94)) drop-shadow(0 0 8px rgba(159,65,238,.68));
+}
+html[data-ui="workbench"] .tag-game-card.rarity-unique:hover{
+  --rarity-shadow:0 0 8px rgba(255,216,71,.96),0 0 18px rgba(255,187,28,.56);
+  --rarity-filter:drop-shadow(0 0 3px rgba(255,238,144,.98)) drop-shadow(0 0 8px rgba(255,194,37,.72));
+}
+html[data-ui="workbench"] .tag-game-card-category{top:-5px;left:-5px;max-width:calc(100% - 22px);}
+html[data-ui="workbench"] .tag-game-card-category-icon{width:23px;height:23px;flex-basis:23px;border-width:1px;border-radius:7px 7px 9px 9px;}
+html[data-ui="workbench"] .tag-game-card-category-icon img{width:15px;height:15px;}
+html[data-ui="workbench"] .tag-game-card-category-label{max-width:72px;min-height:16px;margin-left:-2px;padding:2px 5px 2px 7px;border-radius:0 5px 5px 0;font-size:6.4px;}
+html[data-ui="workbench"] .tag-game-card-art-shell{flex:0 0 72px;min-height:72px;margin:1px 1px 0;border-width:1px;border-radius:10px 10px 5px 5px;}
+html[data-ui="workbench"] .tag-game-card-art-placeholder img{width:34px;height:34px;}
+html[data-ui="workbench"] .tag-game-card-name{
+  width:calc(100% - 10px);min-height:22px;margin:-9px auto 0;padding:3px 5px;border-width:1px;
+  font-size:8px;line-height:1.08;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 2px 4px rgba(0,0,0,.28);
+}
+html[data-ui="workbench"] .tag-game-card-body{
+  min-height:54px;margin:-3px 3px 0;padding:8px 5px 12px;border-width:1px;border-top-width:1px;border-radius:3px 3px 8px 8px;
+}
+html[data-ui="workbench"] .tag-game-card-kor{margin-bottom:2px;font-size:6.8px;line-height:1.15;}
+html[data-ui="workbench"] .tag-game-card-desc{-webkit-line-clamp:3;font-size:6.1px;line-height:1.25;}
+html[data-ui="workbench"] .tag-game-card-score{
+  right:5px;bottom:4px;min-width:31px;padding:2px 4px;border-radius:7px;
+  background:linear-gradient(160deg,rgba(var(--card-rgb),1),rgba(var(--card-rgb),.60));
+  font-size:7px;line-height:1;font-variant-numeric:tabular-nums;
+}
+html[data-ui="workbench"] .tag-game-card-score b{display:inline;margin:0;font-size:inherit;}
+html[data-ui="workbench"] .tag-game-card.selected::after,
+html[data-ui="workbench"] .tag-game-card.applied::after{right:4px;top:4px;padding:2px 4px;font-size:5.5px;}
+html[data-ui="workbench"] .auto-recommend-hand-footer{justify-content:flex-end;margin-top:3px;gap:7px;}
+html[data-ui="workbench"] .auto-recommend-status{order:1;text-align:right;font-size:8px!important;}
+html[data-ui="workbench"] .auto-recommend-primary{
+  order:2;margin-left:3px;min-width:112px;min-height:30px;padding:5px 11px;border:1px solid rgba(206,193,255,.88);
+  background:linear-gradient(135deg,#4f8cff 0%,#7d62ff 52%,#a66cff 100%);color:#fff;font-size:9px;
+  box-shadow:0 0 0 1px rgba(122,98,255,.20),0 5px 14px rgba(83,79,225,.34);
+}
+html[data-ui="workbench"] .auto-recommend-primary:hover:not(:disabled){filter:brightness(1.12);box-shadow:0 0 0 1px rgba(224,217,255,.34),0 7px 18px rgba(105,85,238,.45);}
+html[data-ui="workbench"] .auto-recommend-selected-panel{padding:7px!important;}
+html[data-ui="workbench"] .auto-recommend-tag-list{gap:5px!important;}
+html[data-ui="workbench"] .auto-recommend-actions{margin-top:6px!important;gap:6px!important;}
+/* Each card flashes independently. Old cards turn white, then the new card is revealed beneath a fading white layer. */
+html[data-ui="workbench"] .tag-game-card-flash{
+  position:absolute;z-index:70;inset:-1px;border-radius:inherit;background:#fff;opacity:0;pointer-events:none;
+  box-shadow:0 0 16px rgba(255,255,255,.96),inset 0 0 12px rgba(255,255,255,1);
+}
+html[data-ui="workbench"] .tag-game-card.draw-card-flash-out .tag-game-card-flash{
+  animation:card-flash-out 105ms ease-in forwards;
+  animation-delay:var(--card-flash-delay,0ms);
+}
+html[data-ui="workbench"] .tag-game-card.draw-card-flash-in .tag-game-card-flash{
+  animation:card-flash-in 430ms ease-out both;
+  animation-delay:var(--card-flash-delay,0ms);
+}
+@keyframes card-flash-out{from{opacity:0}to{opacity:1}}
+@keyframes card-flash-in{from{opacity:1}to{opacity:0}}
+@media (max-width:1180px){
+  html[data-ui="workbench"] .auto-recommend-drawer{width:min(650px,78vw)!important;}
+  html[data-ui="workbench"] .auto-recommend-hand{justify-content:start;overflow-x:auto;overflow-y:visible;padding-left:7px;padding-right:7px;}
+}
+
+
+
+/* workbench: +10% card size from workbench while preserving the 2:3 card ratio. */
+html[data-ui="workbench"] .auto-recommend-drawer{
+  width:min(730px,68vw)!important;
+}
+html[data-ui="workbench"] .auto-recommend-hand{
+  grid-template-columns:repeat(5,123px)!important;
+  gap:9px!important;
+  min-height:205px!important;
+  padding:20px 5px 7px!important;
+  overflow:visible!important;
+}
+html[data-ui="workbench"] .auto-recommend-hand-panel,
+html[data-ui="workbench"] .auto-recommend-layout{
+  overflow:visible;
+}
+
+html[data-ui="workbench"] .tag-game-card{
+  width:123px!important;
+  min-width:123px!important;
+  max-width:123px!important;
+  height:auto!important;
+  min-height:0!important;
+  aspect-ratio:2 / 3!important;
+  padding:5px 5px 6px!important;
+  border-radius:13px 13px 10px 10px!important;
+  transition:
+    transform .18s cubic-bezier(.2,.8,.2,1),
+    border-color .15s ease,
+    box-shadow .18s ease,
+    filter .18s ease!important;
+  transform-origin:center center!important;
+  will-change:transform;
+  z-index:1;
+}
+
+/* Strong 30% hover enlargement without changing the base layout footprint. */
+html[data-ui="workbench"] .tag-game-card:hover{
+  transform:translateY(-8px) scale(1.30)!important;
+  z-index:80!important;
+  filter:brightness(1.055) var(--rarity-filter)!important;
+  box-shadow:
+    var(--rarity-shadow),
+    0 14px 26px rgba(0,0,0,.48),
+    0 0 14px rgba(var(--card-rgb),.28)!important;
+}
+html[data-ui="workbench"] .tag-game-card:active{
+  transform:translateY(-5px) scale(1.26)!important;
+}
+
+/* Scale the category medal with the 10% larger card. */
+html[data-ui="workbench"] .tag-game-card-category{top:-6px!important;left:-6px!important;max-width:calc(100% - 25px)!important;}
+html[data-ui="workbench"] .tag-game-card-category-icon{
+  width:25px!important;height:25px!important;flex-basis:25px!important;border-radius:8px 8px 10px 10px!important;
+}
+html[data-ui="workbench"] .tag-game-card-category-icon img{width:17px!important;height:17px!important;}
+html[data-ui="workbench"] .tag-game-card-category-label{
+  max-width:80px!important;min-height:18px!important;padding:2px 6px 2px 8px!important;font-size:7px!important;
+}
+
+/* Keep the illustration dominant. */
+html[data-ui="workbench"] .tag-game-card-art-shell{
+  flex:0 0 80px!important;
+  min-height:80px!important;
+  margin:2px 1px 0!important;
+  border-radius:11px 11px 6px 6px!important;
+}
+html[data-ui="workbench"] .tag-game-card-art-placeholder img{width:38px!important;height:38px!important;}
+
+/* English title now overlaps the illustration only slightly. */
+html[data-ui="workbench"] .tag-game-card-name{
+  width:calc(100% - 10px)!important;
+  min-height:24px!important;
+  margin:-4px auto 0!important;
+  padding:3px 6px!important;
+  font-size:8.8px!important;
+  line-height:1.08!important;
+}
+
+/* Slightly shorter lower text box, but substantially larger Korean/description text. */
+html[data-ui="workbench"] .tag-game-card-body{
+  min-height:50px!important;
+  margin:-2px 3px 0!important;
+  padding:6px 5px 11px!important;
+}
+html[data-ui="workbench"] .tag-game-card-kor{
+  margin-bottom:2px!important;
+  font-size:8.9px!important; /* +30.9% from workbench 6.8px */
+  line-height:1.12!important;
+}
+html[data-ui="workbench"] .tag-game-card-desc{
+  -webkit-line-clamp:3!important;
+  font-size:8px!important; /* +31.1% from workbench 6.1px */
+  line-height:1.20!important;
+}
+html[data-ui="workbench"] .tag-game-card-score{
+  right:5px!important;bottom:4px!important;min-width:33px!important;padding:2px 4px!important;font-size:7.5px!important;
+}
+
+/* The selected badge is replaced by a dedicated red remove control. */
+html[data-ui="workbench"] .tag-game-card.selected::after{display:none!important;}
+html[data-ui="workbench"] .tag-game-card-remove{
+  display:none;
+  position:absolute;
+  z-index:95;
+  top:-7px;
+  right:-7px;
+  width:22px;
+  height:22px;
+  align-items:center;
+  justify-content:center;
+  border:2px solid rgba(255,233,233,.94);
+  border-radius:50%;
+  background:linear-gradient(145deg,#ff5b63,#c82333);
+  color:#fff;
+  font-size:15px;
+  font-weight:950;
+  line-height:1;
+  text-shadow:0 1px 2px rgba(0,0,0,.38);
+  box-shadow:0 3px 9px rgba(97,0,9,.48),0 0 0 1px rgba(100,0,0,.32);
+  cursor:pointer;
+}
+html[data-ui="workbench"] .tag-game-card.selected .tag-game-card-remove{display:flex;}
+html[data-ui="workbench"] .tag-game-card-remove:hover{
+  background:linear-gradient(145deg,#ff7a80,#e22e3e);
+  transform:scale(1.10);
+}
+
+/* Enlarged card detail dialog. */
+html[data-ui="workbench"] .tag-card-detail-dialog{
+  width:min(430px,92vw);
+  height:min(610px,90vh);
+  margin:auto;
+  padding:0;
+  border:1px solid rgba(174,186,205,.42);
+  border-radius:16px;
+  background:rgba(12,16,23,.96);
+  color:#fff;
+  overflow:hidden;
+  box-shadow:0 22px 70px rgba(0,0,0,.72);
+}
+html[data-ui="workbench"] .tag-card-detail-dialog::backdrop{
+  background:rgba(4,7,12,.76);
+  backdrop-filter:blur(3px);
+}
+html[data-ui="workbench"] .tag-card-detail-shell{
+  position:relative;
+  width:100%;
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+html[data-ui="workbench"] .tag-card-detail-close{
+  position:absolute;
+  z-index:20;
+  top:12px;
+  right:12px;
+  width:34px;
+  height:34px;
+  padding:0;
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:50%;
+  background:rgba(28,34,44,.92);
+  color:#fff;
+  font-size:23px;
+  line-height:1;
+  font-weight:700;
+  cursor:pointer;
+}
+html[data-ui="workbench"] .tag-card-detail-close:hover{background:#b92d3d;border-color:#ef7180;}
+html[data-ui="workbench"] .tag-card-detail-stage{
+  width:330px;
+  height:500px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+html[data-ui="workbench"] .tag-card-detail-scale{
+  width:123px;
+  height:184.5px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transform:scale(2.25);
+  transform-origin:center center;
+  filter:drop-shadow(0 16px 24px rgba(0,0,0,.40));
+}
+html[data-ui="workbench"] .tag-card-detail-preview-card{
+  pointer-events:none!important;
+  margin:0!important;
+}
+html[data-ui="workbench"] .tag-card-detail-preview-card:hover{
+  transform:none!important;
+  z-index:1!important;
+}
+html[data-ui="workbench"] .tag-card-detail-preview-card .tag-game-card-remove,
+html[data-ui="workbench"] .tag-card-detail-preview-card .tag-game-card-flash{
+  display:none!important;
+}
+
+@media (max-width:1180px){
+  html[data-ui="workbench"] .auto-recommend-drawer{width:min(710px,82vw)!important;}
+  html[data-ui="workbench"] .auto-recommend-hand{
+    justify-content:start!important;
+    overflow-x:auto!important;
+    overflow-y:visible!important;
+    padding-left:12px!important;
+    padding-right:12px!important;
+  }
+}
+
+
+
+/*
+  workbench sharp hover:
+  - Source card stays at its native 123×184.5 layout size.
+  - Hover preview is a separate native 160×240 layout, not transform-scaled.
+  - Only opacity is animated, so text/image rasterization stays crisp.
+*/
+html[data-ui="workbench"] .tag-game-card:not(.tag-card-hover-preview):hover,
+html[data-ui="workbench"] .tag-game-card:not(.tag-card-hover-preview):active{
+  transform:none!important;
+  z-index:1!important;
+}
+
+/* The real 130% card, rendered directly at 160×240. */
+html[data-ui="workbench"] .tag-card-hover-preview{
+  position:fixed!important;
+  z-index:2147483000!important;
+  width:160px!important;
+  min-width:160px!important;
+  max-width:160px!important;
+  height:240px!important;
+  min-height:240px!important;
+  aspect-ratio:auto!important;
+  margin:0!important;
+  padding:7px 7px 8px!important;
+  border-width:1px!important;
+  border-radius:17px 17px 13px 13px!important;
+  pointer-events:none!important;
+  opacity:0;
+  transform:none!important;
+  transition:opacity 120ms ease-out!important;
+  filter:brightness(1.045) var(--rarity-filter)!important;
+  box-shadow:
+    var(--rarity-shadow),
+    0 16px 30px rgba(0,0,0,.52),
+    0 0 16px rgba(var(--card-rgb),.24)!important;
+  contain:layout paint style;
+}
+html[data-ui="workbench"] .tag-card-hover-preview.visible{opacity:1;}
+
+/* 130% native-size internals — no CSS transform scaling. */
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-category{
+  top:-8px!important;
+  left:-8px!important;
+  max-width:calc(100% - 32px)!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-category-icon{
+  width:33px!important;
+  height:33px!important;
+  flex-basis:33px!important;
+  border-width:1px!important;
+  border-radius:10px 10px 13px 13px!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-category-icon img{
+  width:22px!important;
+  height:22px!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-category-label{
+  max-width:104px!important;
+  min-height:23px!important;
+  margin-left:-3px!important;
+  padding:3px 8px 3px 10px!important;
+  border-radius:0 7px 7px 0!important;
+  font-size:9.1px!important;
+  line-height:1.1!important;
+}
+
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-art-shell{
+  flex:0 0 104px!important;
+  min-height:104px!important;
+  margin:3px 1px 0!important;
+  border-width:1px!important;
+  border-radius:14px 14px 8px 8px!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-art{
+  image-rendering:auto!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-art-placeholder img{
+  width:49px!important;
+  height:49px!important;
+}
+
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-name{
+  width:calc(100% - 13px)!important;
+  min-height:31px!important;
+  margin:-5px auto 0!important;
+  padding:4px 8px!important;
+  border-width:1px!important;
+  font-size:11.4px!important;
+  line-height:1.08!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 3px 6px rgba(0,0,0,.30)!important;
+}
+
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-body{
+  min-height:65px!important;
+  margin:-3px 4px 0!important;
+  padding:8px 7px 14px!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-kor{
+  margin-bottom:3px!important;
+  font-size:11.6px!important;
+  line-height:1.12!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-desc{
+  -webkit-line-clamp:3!important;
+  font-size:10.4px!important;
+  line-height:1.20!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-score{
+  right:7px!important;
+  bottom:5px!important;
+  min-width:43px!important;
+  padding:3px 5px!important;
+  font-size:9.8px!important;
+}
+
+/* Remove interactive/temporary controls from hover copy. */
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-remove,
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-flash{
+  display:none!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview.selected::after{display:none!important;}
+
+
+
+/* Selected cards: status only. Removal lives in the purple selected-tag list. */
+html[data-ui="workbench"] .tag-game-card.selected::after{
+  content:"✓"!important;
+  display:flex!important;
+  position:absolute!important;
+  z-index:110!important;
+  top:5px!important;
+  right:5px!important;
+  width:20px!important;
+  height:20px!important;
+  padding:0!important;
+  align-items:center!important;
+  justify-content:center!important;
+  border:1px solid rgba(246,236,255,.92)!important;
+  border-radius:50%!important;
+  background:linear-gradient(145deg,#a855f7,#6b21a8)!important;
+  color:#fff!important;
+  font-size:13px!important;
+  font-weight:1000!important;
+  line-height:1!important;
+  box-shadow:0 2px 7px rgba(45,10,69,.50)!important;
+  pointer-events:none!important;
+}
+/* Red remove control is gone from card DOM; keep old CSS inert as a safety net. */
+html[data-ui="workbench"] .tag-game-card-remove{display:none!important;}
+
+/* Purple selected tags are also detail-card launchers. */
+html[data-ui="workbench"] .auto-recommend-temp-chip{
+  cursor:pointer!important;
+  transition:filter .12s ease,border-color .12s ease,background .12s ease!important;
+}
+html[data-ui="workbench"] .auto-recommend-temp-chip:hover,
+html[data-ui="workbench"] .auto-recommend-temp-chip:focus-visible{
+  filter:brightness(1.10);
+  border-color:#d8b4fe!important;
+  outline:none;
+}
+html[data-ui="workbench"] .auto-recommend-temp-label{
+  min-width:0;
+}
+
+/* A plain small ×: no box, no filled hover background. */
+html[data-ui="workbench"] .auto-recommend-temp-remove{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:auto!important;
+  height:auto!important;
+  min-width:0!important;
+  min-height:0!important;
+  margin-left:1px!important;
+  padding:0 1px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:none!important;
+  box-shadow:none!important;
+  color:rgba(255,255,255,.68)!important;
+  font-size:14px!important;
+  font-weight:800!important;
+  line-height:1!important;
+  cursor:pointer!important;
+  transition:color .12s ease,opacity .12s ease!important;
+}
+html[data-ui="workbench"] .auto-recommend-temp-remove:hover,
+html[data-ui="workbench"] .auto-recommend-temp-remove:focus-visible{
+  background:none!important;
+  color:#ffb4bc!important;
+  opacity:1!important;
+  outline:none!important;
+}
+
+/*
+  Hover-card category badge:
+  move it slightly down/right *inside* the card and shrink it.
+  This keeps the original upper-left visual language without crossing the card/overlay boundary.
+*/
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-category{
+  top:5px!important;
+  left:5px!important;
+  right:auto!important;
+  bottom:auto!important;
+  max-width:104px!important;
+  filter:drop-shadow(0 2px 3px rgba(0,0,0,.34))!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-category-icon{
+  width:28px!important;
+  height:28px!important;
+  flex-basis:28px!important;
+  border-width:1px!important;
+  border-radius:8px 8px 10px 10px!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-category-icon img{
+  width:18px!important;
+  height:18px!important;
+}
+html[data-ui="workbench"] .tag-card-hover-preview .tag-game-card-category-label{
+  max-width:78px!important;
+  min-height:20px!important;
+  margin-left:-3px!important;
+  padding:3px 6px 3px 8px!important;
+  border-radius:0 6px 6px 0!important;
+  font-size:7.8px!important;
+  line-height:1.08!important;
+}
+
+/* The standalone detail card behaves exactly like a visual card, never as a control. */
+html[data-ui="workbench"] .tag-card-standalone-visual{
+  pointer-events:none!important;
+}
+
+
+
+/*
+  workbench:
+  Tag deletion is handled by right-clicking the tag box itself.
+  Existing hidden remover nodes stay in DOM only as internal action hooks.
+*/
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip > .assembly-remove,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip > .x,
+html[data-ui="workbench"] #autoRecommendTagList .auto-recommend-temp-remove{
+  display:none!important;
+}
+
+/* Make the interaction discoverable without adding another icon. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip,
+html[data-ui="workbench"] #autoRecommendTagList .auto-recommend-temp-chip{
+  cursor:context-menu;
+}
+html[data-ui="workbench"] #autoRecommendHand .tag-game-card.selected{
+  cursor:context-menu;
+}
+
+
+
+html[data-ui="workbench"] #allCardsOpenBtn[hidden]{display:none!important;}
+html[data-ui="workbench"] .all-cards-rail-btn{
+  font-size:9px!important;
+  font-weight:900!important;
+  letter-spacing:-.2px!important;
+}
+html[data-ui="workbench"] .all-cards-drawer{
+  width:min(930px,82vw)!important;
+}
+html[data-ui="workbench"] .all-cards-layout{
+  display:flex!important;
+  flex-direction:column;
+  gap:9px;
+  overflow:hidden!important;
+}
+html[data-ui="workbench"] .all-cards-toolbar{
+  flex:0 0 auto;
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+html[data-ui="workbench"] #allCardsSearch{
+  flex:1 1 auto;
+  min-width:0;
+  height:34px;
+  padding:0 11px;
+  border:1px solid #394657;
+  border-radius:7px;
+  background:#171d26;
+  color:#eef4fb;
+  outline:none;
+}
+html[data-ui="workbench"] #allCardsSearch:focus{
+  border-color:#687a92;
+  box-shadow:0 0 0 2px rgba(111,135,166,.14);
+}
+html[data-ui="workbench"] .all-cards-count{
+  flex:0 0 auto;
+  color:#aab8c9;
+  font-size:11px;
+  font-variant-numeric:tabular-nums;
+}
+html[data-ui="workbench"] .all-cards-help{
+  flex:0 0 auto;
+  color:#8797aa;
+  font-size:10px;
+  line-height:1.45;
+}
+html[data-ui="workbench"] .all-cards-grid{
+  flex:1 1 auto;
+  min-height:0;
+  overflow:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,123px);
+  grid-auto-rows:max-content;
+  justify-content:center;
+  align-content:start;
+  gap:16px 13px;
+  padding:12px 12px 24px;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+html[data-ui="workbench"] .all-cards-grid .all-card-list-item{
+  position:relative!important;
+  width:123px!important;
+  min-width:123px!important;
+  max-width:123px!important;
+  height:auto!important;
+  aspect-ratio:2/3!important;
+  cursor:pointer!important;
+}
+html[data-ui="workbench"] .all-cards-grid .all-card-list-item[hidden]{
+  display:none!important;
+}
+html[data-ui="workbench"] .all-cards-empty{
+  grid-column:1/-1;
+  padding:30px 12px;
+  color:#91a0b2;
+  text-align:center;
+  font-size:12px;
+}
+
+
+
+/* Selection feedback: no X/check badge. Preserve category color, add an unmistakable purple selection ring. */
+html[data-ui="workbench"] .tag-game-card.selected::after{
+  display:none!important;
+  content:none!important;
+}
+html[data-ui="workbench"] .tag-game-card.selected{
+  border-color:#d8b4fe!important;
+  outline:2px solid rgba(192,132,252,.96)!important;
+  outline-offset:1px!important;
+  box-shadow:
+    var(--rarity-shadow),
+    inset 0 0 0 2px rgba(168,85,247,.30),
+    0 0 0 3px rgba(126,34,206,.17),
+    0 7px 15px rgba(69,20,109,.38)!important;
+}
+
+/* The + is the only detail-view affordance and exists only while a hover card is active. */
+html[data-ui="workbench"] .tag-card-hover-detail-button{
+  position:fixed;
+  z-index:2147483640;
+  width:27px;
+  height:27px;
+  padding:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid rgba(255,255,255,.88);
+  border-radius:50%;
+  background:rgba(20,26,35,.94);
+  color:#fff;
+  font-size:21px;
+  font-weight:800;
+  line-height:1;
+  box-shadow:0 3px 9px rgba(0,0,0,.48);
+  cursor:pointer;
+  opacity:0;
+  transition:opacity 90ms ease,background 100ms ease,border-color 100ms ease;
+}
+html[data-ui="workbench"] .tag-card-hover-detail-button.visible{opacity:1;}
+html[data-ui="workbench"] .tag-card-hover-detail-button:hover{
+  background:#6d28d9;
+  border-color:#e9d5ff;
+}
+
+/* Wide traceable detail dialog. */
+html[data-ui="workbench"] .tag-card-detail-dialog{
+  width:min(930px,94vw)!important;
+  height:min(650px,92vh)!important;
+  max-width:none!important;
+}
+html[data-ui="workbench"] .tag-card-detail-shell{
+  display:block!important;
+  padding:42px 18px 18px!important;
+  overflow:hidden!important;
+}
+html[data-ui="workbench"] .tag-card-detail-main{
+  width:100%;
+  height:100%;
+  display:grid;
+  grid-template-columns:310px minmax(0,1fr);
+  gap:20px;
+  min-height:0;
+}
+html[data-ui="workbench"] .tag-card-detail-card-pane{
+  min-width:0;
+  border-right:1px solid rgba(255,255,255,.10);
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:28px 16px 16px 4px;
+  overflow:hidden;
+}
+html[data-ui="workbench"] .tag-card-detail-stage{
+  width:270px!important;
+  height:470px!important;
+  display:flex!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
+}
+html[data-ui="workbench"] .tag-card-detail-scale{
+  width:123px!important;
+  height:184.5px!important;
+  transform:scale(2.05)!important;
+  transform-origin:top center!important;
+  margin-top:10px!important;
+}
+html[data-ui="workbench"] .tag-card-detail-info{
+  min-width:0;
+  min-height:0;
+  overflow:auto;
+  padding:2px 8px 20px 0;
+}
+html[data-ui="workbench"] .tag-card-detail-info-head{
+  padding:0 42px 12px 0;
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+html[data-ui="workbench"] .tag-card-detail-tag-title{
+  font-size:22px;
+  font-weight:850;
+  line-height:1.15;
+  color:#f5f7fb;
+  overflow-wrap:anywhere;
+}
+html[data-ui="workbench"] .tag-card-detail-tag-subtitle{
+  margin-top:5px;
+  color:#a9b6c7;
+  font-size:11px;
+  line-height:1.45;
+}
+html[data-ui="workbench"] .tag-card-detail-metrics{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:7px;
+  padding:12px 0;
+}
+html[data-ui="workbench"] .tag-card-detail-metrics>div{
+  min-width:0;
+  padding:8px 9px;
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:8px;
+  background:rgba(255,255,255,.035);
+}
+html[data-ui="workbench"] .tag-card-detail-metrics span{
+  display:block;
+  color:#8595a8;
+  font-size:9px;
+  line-height:1.2;
+}
+html[data-ui="workbench"] .tag-card-detail-metrics b{
+  display:block;
+  margin-top:4px;
+  color:#f0f4fa;
+  font-size:12px;
+  font-variant-numeric:tabular-nums;
+}
+html[data-ui="workbench"] .tag-card-detail-section{
+  margin-top:10px;
+}
+html[data-ui="workbench"] .tag-card-detail-section-title{
+  display:flex;
+  align-items:baseline;
+  gap:7px;
+  margin-bottom:6px;
+  color:#e5ebf3;
+  font-size:12px;
+  font-weight:800;
+}
+html[data-ui="workbench"] .tag-card-detail-section-title span{
+  color:#7f8da0;
+  font-size:9px;
+  font-weight:500;
+}
+html[data-ui="workbench"] .tag-card-related-list{
+  display:grid;
+  gap:4px;
+}
+html[data-ui="workbench"] .tag-card-related-row{
+  display:grid;
+  grid-template-columns:22px minmax(120px,1fr) 132px 58px;
+  align-items:center;
+  gap:7px;
+  min-height:38px;
+  padding:5px 7px;
+  border:1px solid rgba(255,255,255,.065);
+  border-radius:7px;
+  background:rgba(255,255,255,.025);
+}
+html[data-ui="workbench"] .tag-card-related-row .rank{
+  display:flex;
+  width:20px;height:20px;
+  align-items:center;justify-content:center;
+  border-radius:50%;
+  background:#252f3d;
+  color:#aebacd;
+  font-size:9px;
+  font-weight:800;
+}
+html[data-ui="workbench"] .tag-card-related-row .name{
+  min-width:0;
+}
+html[data-ui="workbench"] .tag-card-related-row .name b,
+html[data-ui="workbench"] .tag-card-related-row .name small{
+  display:block;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+html[data-ui="workbench"] .tag-card-related-row .name b{font-size:10px;color:#edf2f8;}
+html[data-ui="workbench"] .tag-card-related-row .name small{font-size:8px;color:#8796aa;margin-top:2px;}
+html[data-ui="workbench"] .tag-card-related-row .prob{
+  display:grid;
+  gap:1px;
+  color:#78889c;
+  font-size:8px;
+  font-variant-numeric:tabular-nums;
+}
+html[data-ui="workbench"] .tag-card-related-row .lift{
+  justify-self:end;
+  color:#c4b5fd;
+  font-size:11px;
+  font-weight:850;
+  font-variant-numeric:tabular-nums;
+}
+html[data-ui="workbench"] .tag-card-detail-empty{
+  padding:10px;
+  color:#7d8da1;
+  font-size:9px;
+  border:1px dashed rgba(255,255,255,.09);
+  border-radius:7px;
+}
+@media(max-width:780px){
+  html[data-ui="workbench"] .tag-card-detail-dialog{height:min(760px,94vh)!important;}
+  html[data-ui="workbench"] .tag-card-detail-main{
+    grid-template-columns:1fr;
+    grid-template-rows:310px minmax(0,1fr);
+  }
+  html[data-ui="workbench"] .tag-card-detail-card-pane{
+    border-right:0;
+    border-bottom:1px solid rgba(255,255,255,.10);
+    padding-top:8px;
+  }
+  html[data-ui="workbench"] .tag-card-detail-scale{transform:scale(1.45)!important;}
+  html[data-ui="workbench"] .tag-card-detail-stage{height:285px!important;}
+  html[data-ui="workbench"] .tag-card-detail-metrics{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+
+
+
+/* Category identity now colors the card itself, not only the border. */
+html[data-ui="workbench"] .tag-game-card{
+  background:
+    radial-gradient(circle at 50% 8%,rgba(255,255,255,.22),transparent 32%),
+    linear-gradient(
+      155deg,
+      rgba(var(--card-rgb),.94) 0%,
+      rgba(var(--card-rgb),.68) 38%,
+      rgba(var(--card-rgb),.48) 72%,
+      rgba(var(--card-rgb),.36) 100%
+    )!important;
+}
+
+/* Keep the parchment readability, but tint it with the card category. */
+html[data-ui="workbench"] .tag-game-card-name{
+  background:
+    linear-gradient(rgba(var(--card-rgb),.16),rgba(var(--card-rgb),.16)),
+    linear-gradient(180deg,#f3e0ad 0%,#d5b36f 52%,#a98046 100%)!important;
+}
+html[data-ui="workbench"] .tag-game-card-body{
+  background:
+    linear-gradient(rgba(var(--card-rgb),.14),rgba(var(--card-rgb),.14)),
+    linear-gradient(180deg,rgba(239,232,218,.98),rgba(203,191,168,.98))!important;
+}
+
+/* Selected state: bright green outline, independent from rarity/category colors. */
+html[data-ui="workbench"] .tag-game-card.selected{
+  border-color:#b7ffcf!important;
+  outline:2px solid rgba(111,255,157,.98)!important;
+  outline-offset:1px!important;
+  box-shadow:
+    var(--rarity-shadow),
+    inset 0 0 0 2px rgba(75,255,137,.22),
+    0 0 0 3px rgba(34,197,94,.18),
+    0 0 12px rgba(78,255,139,.42),
+    0 7px 15px rgba(0,0,0,.36)!important;
+}
+
+/*
+  Detail +:
+  - absent / fully transparent unless a hover card exists
+  - centered on the English title plaque
+  - semi-transparent while visible
+  - becomes clearer only when the pointer is directly on it
+*/
+html[data-ui="workbench"] .tag-card-hover-detail-button{
+  width:27px!important;
+  height:27px!important;
+  border-color:rgba(255,255,255,.62)!important;
+  background:rgba(20,26,35,.56)!important;
+  color:rgba(255,255,255,.90)!important;
+  opacity:0!important;
+  backdrop-filter:blur(2px);
+  box-shadow:0 2px 7px rgba(0,0,0,.30)!important;
+  transition:
+    opacity 90ms ease,
+    background 100ms ease,
+    border-color 100ms ease,
+    color 100ms ease!important;
+}
+html[data-ui="workbench"] .tag-card-hover-detail-button.visible{
+  opacity:.56!important;
+}
+html[data-ui="workbench"] .tag-card-hover-detail-button.visible:hover,
+html[data-ui="workbench"] .tag-card-hover-detail-button.visible:focus-visible{
+  opacity:.92!important;
+  background:rgba(19,82,48,.82)!important;
+  border-color:rgba(190,255,212,.95)!important;
+  color:#fff!important;
+}
+
+/* Ensure old badge-based selected state never resurfaces. */
+html[data-ui="workbench"] .tag-game-card.selected::after{
+  display:none!important;
+  content:none!important;
+}
+
+
+
+/* Brighter category-theme cards: retain the category hue, lift it toward white. */
+html[data-ui="workbench"] .tag-game-card{
+  background:
+    linear-gradient(145deg,rgba(255,255,255,.42) 0%,rgba(255,255,255,.18) 28%,rgba(255,255,255,.04) 64%),
+    rgb(var(--card-rgb))!important;
+}
+html[data-ui="workbench"] .tag-game-card::after{
+  background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0))!important;
+}
+
+/* Detail card area + index navigation. */
+html[data-ui="workbench"] .tag-card-detail-dialog{
+  width:min(1180px,96vw)!important;
+  height:min(790px,94vh)!important;
+}
+html[data-ui="workbench"] .tag-card-detail-main{
+  grid-template-columns:300px minmax(0,1fr)!important;
+}
+html[data-ui="workbench"] .tag-card-detail-card-pane{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:13px!important;
+  padding:24px 14px 16px 4px!important;
+}
+html[data-ui="workbench"] .tag-card-detail-stage{
+  flex:0 0 440px!important;
+  width:270px!important;
+  height:440px!important;
+}
+html[data-ui="workbench"] .tag-card-detail-nav{
+  flex:0 0 auto;
+  display:grid;
+  grid-template-columns:34px minmax(76px,auto) 34px;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  min-height:30px;
+  padding:3px 5px;
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:999px;
+  background:rgba(255,255,255,.035);
+}
+html[data-ui="workbench"] .tag-card-detail-nav-btn{
+  width:30px;
+  height:24px;
+  min-width:0;
+  padding:0;
+  border:0;
+  border-radius:999px;
+  background:transparent;
+  color:#bdc9d8;
+  font-size:12px;
+  cursor:pointer;
+}
+html[data-ui="workbench"] .tag-card-detail-nav-btn:hover:not(:disabled){
+  background:rgba(255,255,255,.09);
+  color:#fff;
+}
+html[data-ui="workbench"] .tag-card-detail-nav-btn:disabled{
+  opacity:.22;
+  cursor:default;
+}
+html[data-ui="workbench"] .tag-card-detail-index{
+  min-width:72px;
+  text-align:center;
+  color:#d9e2ed;
+  font-size:11px;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+}
+
+/* TOP10 is now a native card grid instead of text rows. */
+html[data-ui="workbench"] .tag-card-related-list{
+  display:grid!important;
+  grid-template-columns:repeat(auto-fill,123px)!important;
+  justify-content:start!important;
+  align-items:start!important;
+  gap:12px 10px!important;
+  padding:8px 2px 10px!important;
+}
+html[data-ui="workbench"] .tag-card-related-card-wrap{
+  position:relative;
+  width:123px;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+html[data-ui="workbench"] .tag-card-related-card{
+  position:relative!important;
+  width:123px!important;
+  min-width:123px!important;
+  max-width:123px!important;
+  height:auto!important;
+  aspect-ratio:2/3!important;
+  cursor:default!important;
+}
+html[data-ui="workbench"] .tag-card-related-card-rank{
+  position:absolute;
+  z-index:25;
+  top:-7px;
+  left:-6px;
+  min-width:24px;
+  height:19px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 5px;
+  border:1px solid rgba(255,255,255,.24);
+  border-radius:999px;
+  background:rgba(17,23,31,.91);
+  color:#dce6f1;
+  font-size:8px;
+  font-weight:900;
+  box-shadow:0 2px 6px rgba(0,0,0,.32);
+}
+html[data-ui="workbench"] .tag-card-related-card-stats{
+  display:grid;
+  gap:1px;
+  padding:0 3px;
+  color:#748499;
+  font-size:7.5px;
+  line-height:1.25;
+  font-variant-numeric:tabular-nums;
+}
+html[data-ui="workbench"] .tag-card-detail-section-title{
+  position:sticky;
+  top:-2px;
+  z-index:3;
+  padding:5px 0 4px;
+  background:#0f141c;
+}
+
+/* One selected-state rule for hand, detail, debug and TOP10 cards. */
+html[data-ui="workbench"] .tag-game-card.selected{
+  border-color:#c5ffd8!important;
+  outline:2px solid rgba(106,255,153,.98)!important;
+  outline-offset:1px!important;
+  box-shadow:
+    var(--rarity-shadow),
+    inset 0 0 0 2px rgba(80,255,137,.24),
+    0 0 0 3px rgba(45,220,102,.18),
+    0 0 14px rgba(85,255,143,.48),
+    0 7px 15px rgba(0,0,0,.32)!important;
+}
+
+/* Modern rounded Chromium scrollbar everywhere. */
+html[data-ui="workbench"],
+html[data-ui="workbench"] *{
+  scrollbar-width:thin;
+  scrollbar-color:rgba(151,164,181,.45) transparent;
+}
+html[data-ui="workbench"] *::-webkit-scrollbar{
+  width:10px;
+  height:10px;
+}
+html[data-ui="workbench"] *::-webkit-scrollbar-track{
+  background:transparent;
+}
+html[data-ui="workbench"] *::-webkit-scrollbar-thumb{
+  min-height:34px;
+  border:3px solid transparent;
+  border-radius:999px;
+  background:rgba(151,164,181,.44);
+  background-clip:padding-box;
+}
+html[data-ui="workbench"] *::-webkit-scrollbar-thumb:hover{
+  background:rgba(177,190,207,.68);
+  background-clip:padding-box;
+}
+html[data-ui="workbench"] *::-webkit-scrollbar-corner{
+  background:transparent;
+}
+
+@media(max-width:900px){
+  html[data-ui="workbench"] .tag-card-detail-dialog{
+    width:min(96vw,760px)!important;
+  }
+  html[data-ui="workbench"] .tag-card-detail-main{
+    grid-template-columns:1fr!important;
+    grid-template-rows:330px minmax(0,1fr)!important;
+  }
+  html[data-ui="workbench"] .tag-card-detail-card-pane{
+    border-right:0!important;
+    border-bottom:1px solid rgba(255,255,255,.10)!important;
+    display:grid!important;
+    grid-template-columns:220px auto!important;
+    justify-content:center!important;
+    align-items:center!important;
+    gap:10px!important;
+    padding:8px!important;
+  }
+  html[data-ui="workbench"] .tag-card-detail-stage{
+    width:210px!important;
+    height:300px!important;
+  }
+  html[data-ui="workbench"] .tag-card-detail-scale{
+    transform:scale(1.45)!important;
+  }
+  html[data-ui="workbench"] .tag-card-related-list{
+    grid-template-columns:repeat(auto-fill,123px)!important;
+    justify-content:center!important;
+  }
+}
+
+
+
+/* Summary metric cards were removed in workbench. */
+html[data-ui="workbench"] .tag-card-detail-metrics{
+  display:none!important;
+}
+
+/* TOP10: exact 5 columns × 2 rows on the desktop detail panel. */
+html[data-ui="workbench"] .tag-card-related-list{
+  display:grid!important;
+  grid-template-columns:repeat(5,123px)!important;
+  grid-template-rows:repeat(2,max-content)!important;
+  grid-auto-flow:row!important;
+  justify-content:start!important;
+  align-items:start!important;
+  gap:13px 12px!important;
+  padding:8px 2px 10px!important;
+}
+
+/* Rank pills (#1, #2...) are no longer part of the UI. */
+html[data-ui="workbench"] .tag-card-related-card-rank{
+  display:none!important;
+}
+
+/* Keep P(B|A) and P(B) on one aligned row beneath each card. */
+html[data-ui="workbench"] .tag-card-related-card-stats{
+  display:grid!important;
+  grid-template-columns:1fr 1fr!important;
+  align-items:center!important;
+  gap:5px!important;
+  padding:0 2px!important;
+  color:#8594a7!important;
+  font-size:7.2px!important;
+  line-height:1.2!important;
+  white-space:nowrap!important;
+  font-variant-numeric:tabular-nums!important;
+}
+html[data-ui="workbench"] .tag-card-related-card-stats span{
+  min-width:0;
+}
+html[data-ui="workbench"] .tag-card-related-card-stats span:last-child{
+  text-align:right;
+}
+html[data-ui="workbench"] .tag-card-related-card-stats b{
+  color:#a9b7c8;
+  font-weight:700;
+}
+
+/* The removed metrics free vertical space, so bring the related section upward. */
+html[data-ui="workbench"] .tag-card-detail-info-head{
+  padding-bottom:9px!important;
+}
+html[data-ui="workbench"] .tag-card-detail-section{
+  margin-top:8px!important;
+}
+
+/* On narrow screens, fall back to an adaptive grid instead of forcing 5 columns. */
+@media(max-width:900px){
+  html[data-ui="workbench"] .tag-card-related-list{
+    grid-template-columns:repeat(auto-fill,123px)!important;
+    grid-template-rows:none!important;
+    justify-content:center!important;
+  }
+}
+
+
+
+html[data-ui="workbench"] .tag-card-related-list{
+  grid-template-columns:repeat(5,138px)!important;
+  gap:14px 13px!important;
+  justify-content:center!important;
+  padding:9px 8px 12px!important;
+  overflow:visible!important;
+}
+html[data-ui="workbench"] .tag-card-related-card-wrap{
+  width:138px!important;
+}
+html[data-ui="workbench"] .tag-card-related-card{
+  width:138px!important;
+  min-width:138px!important;
+  max-width:138px!important;
+  aspect-ratio:2/3!important;
+}
+html[data-ui="workbench"] .tag-card-related-card .tag-game-card-art-shell{
+  flex-basis:90px!important;
+  min-height:90px!important;
+}
+html[data-ui="workbench"] .tag-card-related-card .tag-game-card-name{
+  min-height:26px!important;
+  font-size:9.3px!important;
+}
+html[data-ui="workbench"] .tag-card-related-card .tag-game-card-body{
+  min-height:57px!important;
+}
+html[data-ui="workbench"] .tag-card-related-card .tag-game-card-kor{
+  font-size:9.3px!important;
+}
+html[data-ui="workbench"] .tag-card-related-card .tag-game-card-desc{
+  font-size:8.2px!important;
+}
+html[data-ui="workbench"] .tag-card-related-card-stats{
+  width:138px!important;
+  grid-template-columns:1fr 1fr!important;
+  gap:7px!important;
+  padding:0 1px!important;
+  font-size:7.6px!important;
+}
+@media(max-width:1120px){
+  html[data-ui="workbench"] .tag-card-related-list{
+    grid-template-columns:repeat(5,128px)!important;
+    gap:12px 9px!important;
+    padding-left:2px!important;
+    padding-right:2px!important;
+  }
+  html[data-ui="workbench"] .tag-card-related-card-wrap,
+  html[data-ui="workbench"] .tag-card-related-card,
+  html[data-ui="workbench"] .tag-card-related-card-stats{
+    width:128px!important;
+    min-width:128px!important;
+    max-width:128px!important;
+  }
+}
+@media(max-width:900px){
+  html[data-ui="workbench"] .tag-card-related-list{
+    grid-template-columns:repeat(auto-fill,minmax(123px,138px))!important;
+    justify-content:center!important;
+  }
+}
+
+
+
+/* ========================= workbench category-card workbench ========================= */
+
+/* Recommendation + icon selector gain ~10% width; assembly becomes more compact. */
+html[data-ui="workbench"] .workbench-grid{
+  grid-template-columns:minmax(575px,1.87fr) minmax(280px,.85fr)!important;
+  grid-template-rows:minmax(0,1fr) auto!important;
+  column-gap:9px!important;
+  row-gap:5px!important;
+  overflow:hidden!important;
+  align-items:stretch!important;
+}
+
+html[data-ui="workbench"] .category-recommend-card{
+  grid-column:1!important;
+  grid-row:1!important;
+  margin:0!important;
+  min-width:0!important;
+  border-radius:12px!important;
+  transition:background .18s ease,border-color .18s ease,box-shadow .18s ease!important;
+}
+
+/* Whole recommendation area adopts the active category tint. */
+html[data-ui="workbench"] .category-recommend-card.category-themed,
+html[data-ui="workbench"] .category-recommend-card.block-filter-active{
+  border-color:rgba(var(--recommend-accent-rgb),.58)!important;
+  background:
+    linear-gradient(180deg,
+      rgba(var(--recommend-accent-rgb),.145),
+      rgba(var(--recommend-accent-rgb),.052) 27%,
+      rgba(18,23,30,.94) 72%)!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.035),
+    inset 0 0 40px rgba(var(--recommend-accent-rgb),.052),
+    0 8px 24px rgba(0,0,0,.13)!important;
+}
+
+/* Header/search blends into category theme instead of remaining a dark rectangle. */
+html[data-ui="workbench"] .category-recommend-card .recommend-work-head{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:8px!important;
+  margin:0 0 6px!important;
+  padding:5px 6px!important;
+  border:1px solid rgba(var(--recommend-accent-rgb),.18)!important;
+  border-radius:10px!important;
+  background:rgba(var(--recommend-accent-rgb),.045)!important;
+}
+html[data-ui="workbench"] .category-recommend-card .recommend-work-title{
+  color:rgb(var(--recommend-accent-rgb))!important;
+  text-shadow:0 1px 8px rgba(var(--recommend-accent-rgb),.16);
+}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-box{
+  width:145px!important;
+  flex:0 0 145px!important;
+  border-color:rgba(var(--recommend-accent-rgb),.35)!important;
+  background:rgba(var(--recommend-accent-rgb),.075)!important;
+  color:#d7e3ef!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.025)!important;
+}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-box:focus-within{
+  border-color:rgba(var(--recommend-accent-rgb),.74)!important;
+  background:rgba(var(--recommend-accent-rgb),.115)!important;
+  box-shadow:0 0 0 2px rgba(var(--recommend-accent-rgb),.09)!important;
+}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-icon{
+  color:rgba(230,241,252,.74)!important;
+}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-input{
+  color:#f1f5fa!important;
+}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-input::placeholder{
+  color:rgba(216,226,239,.52)!important;
+}
+
+/* Assembly is deliberately narrower/denser. */
+html[data-ui="workbench"] .assembly-work-card{
+  grid-column:2!important;
+  grid-row:1 / span 2!important;
+  margin:0!important;
+  min-width:0!important;
+  padding:8px!important;
+  border-radius:10px!important;
+}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-board{
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-auto-flow:row!important;
+  grid-auto-rows:auto!important;
+  width:100%!important;
+  gap:4px!important;
+}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-board > .assembly-block{
+  grid-column:1!important;
+  grid-row:auto!important;
+  min-width:0!important;
+}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-row{
+  grid-template-columns:clamp(68px,29%,88px) minmax(0,1fr)!important;
+  gap:4px!important;
+}
+html[data-ui="workbench"] .assembly-panel-head{
+  gap:5px!important;
+  margin-bottom:5px!important;
+}
+html[data-ui="workbench"] .assembly-auto-actions{
+  margin-left:auto!important;
+  display:flex!important;
+  align-items:center!important;
+  gap:5px!important;
+}
+html[data-ui="workbench"] .assembly-translation-switch{
+  flex:0 0 auto!important;
+  margin:0!important;
+}
+html[data-ui="workbench"] .panel-mode-tabs{
+  gap:2px!important;
+  padding:2px!important;
+}
+html[data-ui="workbench"] .panel-mode-btn{
+  min-height:26px!important;
+  padding:4px 7px!important;
+  font-size:10.5px!important;
+  white-space:nowrap;
+}
+
+/* Persistent category selector below recommendation. */
+html[data-ui="workbench"] .assembly-category-sidebar{
+  grid-column:1!important;
+  grid-row:2!important;
+  position:static!important;
+  display:block!important;
+  width:auto!important;
+  min-width:0!important;
+  max-width:none!important;
+  height:auto!important;
+  margin:0!important;
+  padding:6px 8px!important;
+  border:1px solid rgba(var(--recommend-accent-rgb,135,151,170),.30)!important;
+  border-radius:11px!important;
+  background:
+    linear-gradient(180deg,
+      rgba(var(--recommend-accent-rgb,135,151,170),.085),
+      rgba(20,25,32,.82))!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.025)!important;
+  overflow:hidden!important;
+  transition:background .18s ease,border-color .18s ease!important;
+}
+html[data-ui="workbench"] .assembly-category-sidebar-head{display:none!important;}
+html[data-ui="workbench"] .assembly-category-sidebar-buttons{
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:7px!important;
+  width:100%!important;
+  overflow-x:auto!important;
+  overflow-y:hidden!important;
+  padding:0!important;
+  scrollbar-width:thin;
+}
+html[data-ui="workbench"] .assembly-category-rail-btn{
+  flex:0 0 33px!important;
+  width:33px!important;
+  height:33px!important;
+  min-width:33px!important;
+  min-height:33px!important;
+  border-radius:9px!important;
+  opacity:.74;
+  transition:opacity .12s ease,transform .12s ease,box-shadow .12s ease,border-color .12s ease!important;
+}
+html[data-ui="workbench"] .assembly-category-rail-btn:hover{
+  opacity:1;
+  transform:translateY(-1px);
+}
+html[data-ui="workbench"] .assembly-category-rail-btn.active{
+  opacity:1!important;
+  border-color:rgba(255,255,255,.78)!important;
+  box-shadow:
+    0 0 0 2px rgba(var(--recommend-accent-rgb),.20),
+    0 0 12px rgba(var(--recommend-accent-rgb),.28)!important;
+}
+html[data-ui="workbench"] .assembly-category-rail-btn .category-icon-img{
+  width:21px!important;
+  height:21px!important;
+}
+
+/* Subcategory pills use only as much width as they need, filled from the left. */
+html[data-ui="workbench"] .recommend-tab-bar{
+  flex:0 0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  flex-wrap:wrap;
+  gap:6px;
+  min-height:38px;
+  overflow:visible;
+  margin:0 0 5px;
+  padding:6px 7px;
+  border:1px solid rgba(var(--recommend-accent-rgb),.15);
+  border-radius:11px;
+  background:rgba(var(--recommend-accent-rgb),.040);
+}
+html[data-ui="workbench"] .recommend-tab{
+  flex:0 0 auto!important;
+  min-width:0!important;
+  min-height:29px;
+  padding:5px 11px;
+  border:1px solid rgba(var(--recommend-accent-rgb),.24);
+  border-radius:999px;
+  background:rgba(var(--recommend-accent-rgb),.055);
+  color:#aeb9c7;
+  font-size:10.5px;
+  font-weight:760;
+  white-space:nowrap;
+  cursor:pointer;
+  box-shadow:none;
+}
+html[data-ui="workbench"] .recommend-tab:hover{
+  color:#f4f8fd;
+  border-color:rgba(var(--recommend-accent-rgb),.48);
+  background:rgba(var(--recommend-accent-rgb),.12);
+}
+html[data-ui="workbench"] .recommend-tab.active{
+  color:#fff;
+  border-color:rgba(var(--recommend-accent-rgb),.80);
+  background:rgba(var(--recommend-accent-rgb),.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.08),
+    0 0 10px rgba(var(--recommend-accent-rgb),.12);
+}
+html[data-ui="workbench"] .recommend-tab-meta{
+  flex:0 0 auto;
+  min-height:17px;
+  margin:0 4px 4px;
+  color:#9facbd;
+  font-size:9.5px;
+  line-height:17px;
+}
+
+/* Hide obsolete text-list controls. */
+html[data-ui="workbench"] .category-recommend-card .recommend-legend,
+html[data-ui="workbench"] .category-recommend-card #characterRecommendControls,
+html[data-ui="workbench"] .category-recommend-card #categoryFilterButtons,
+html[data-ui="workbench"] .category-recommend-card .recommend-filter-row{
+  display:none!important;
+}
+
+/* Card field also participates in the category tint. */
+html[data-ui="workbench"] .category-recommend-card #categoryRecommendTags{
+  flex:1 1 0!important;
+  display:block!important;
+  min-height:0!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  margin:0!important;
+  padding:12px 8px 18px!important;
+  border:1px solid rgba(var(--recommend-accent-rgb),.12)!important;
+  border-radius:11px!important;
+  background:
+    linear-gradient(180deg,
+      rgba(var(--recommend-accent-rgb),.030),
+      rgba(10,14,20,.11))!important;
+  scrollbar-gutter:stable;
+}
+
+/* Existing footer blends with the same theme instead of appearing as a separate dark rectangle. */
+html[data-ui="workbench"] .category-recommend-card .recommend-footer{
+  flex:0 0 auto;
+  margin-top:5px!important;
+  padding:5px 2px 0!important;
+  border-top:1px solid rgba(var(--recommend-accent-rgb),.16)!important;
+  background:transparent!important;
+}
+html[data-ui="workbench"] .category-recommend-card .category-more-btn{
+  border-color:rgba(var(--recommend-accent-rgb),.28)!important;
+  border-radius:999px!important;
+  background:rgba(var(--recommend-accent-rgb),.075)!important;
+  color:#dce6f2!important;
+}
+
+/* Original card component, four cards per row. */
+html[data-ui="workbench"] .card-browser-grid{
+  display:grid;
+  grid-template-columns:repeat(4,123px);
+  gap:14px 13px;
+  align-items:start;
+  justify-content:center;
+  width:100%;
+  min-width:0;
+}
+html[data-ui="workbench"] .card-browser-empty{
+  grid-column:1 / -1;
+  min-height:120px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:22px;
+  color:#8996a7;
+  font-size:11px;
+  text-align:center;
+}
+
+/* Recommendation-card score: white text with a subtle black outline. */
+html[data-ui="workbench"] .card-browser-grid .tag-game-card-score{
+  color:#fff!important;
+  text-shadow:
+    -1px 0 0 rgba(0,0,0,.78),
+     1px 0 0 rgba(0,0,0,.78),
+     0 -1px 0 rgba(0,0,0,.78),
+     0  1px 0 rgba(0,0,0,.78),
+     0  1px 2px rgba(0,0,0,.72)!important;
+}
+
+/* Same selected state as the recommendation-hand cards: strong green outline. */
+html[data-ui="workbench"] .card-browser-grid .tag-game-card.selected{
+  border-color:#c5ffd8!important;
+  outline:2px solid rgba(106,255,153,.98)!important;
+  outline-offset:1px!important;
+  box-shadow:
+    var(--rarity-shadow),
+    inset 0 0 0 2px rgba(80,255,137,.24),
+    0 0 0 3px rgba(45,220,102,.18),
+    0 0 14px rgba(85,255,143,.48),
+    0 7px 15px rgba(0,0,0,.32)!important;
+}
+
+/* Character dictionary remains a normal right-side drawer. */
+html[data-ui="workbench"] .character-dictionary-sidebar-layout{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:6px!important;
+  min-height:0!important;
+  height:100%!important;
+}
+html[data-ui="workbench"] .character-dictionary-drawer .character-dictionary-tools{
+  flex:0 0 auto;
+  padding:0!important;
+}
+html[data-ui="workbench"] .character-dictionary-drawer .character-dictionary-query{
+  width:100%!important;
+}
+html[data-ui="workbench"] .character-dictionary-drawer .character-dictionary-status{
+  flex:0 0 auto;
+  padding:0 1px 3px!important;
+}
+html[data-ui="workbench"] .character-dictionary-drawer .character-dictionary-results{
+  flex:1 1 0!important;
+  height:auto!important;
+  min-height:0!important;
+  padding:0 2px 4px 0!important;
+  overflow:auto!important;
+}
+
+@media(max-width:1500px){
+  html[data-ui="workbench"] .workbench-grid{
+    grid-template-columns:minmax(555px,1.87fr) minmax(270px,.85fr)!important;
+  }
+}
+
+
+
+html[data-ui="workbench"] .assembly-work-card{position:relative;}
+html[data-ui="workbench"] .assembly-auto-actions{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-end!important;
+}
+html[data-ui="workbench"] .assembly-bottom-actions{
+  flex:0 0 auto;
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  min-height:26px;
+  padding:4px 1px 0;
+}
+html[data-ui="workbench"] .prompt-copy-mini{
+  min-width:0!important;
+  min-height:22px!important;
+  height:22px!important;
+  padding:2px 8px!important;
+  border:1px solid rgba(90,166,183,.45)!important;
+  border-radius:6px!important;
+  background:rgba(62,128,145,.18)!important;
+  color:#aee3ed!important;
+  font-size:9.5px!important;
+  font-weight:750!important;
+  box-shadow:none!important;
+}
+html[data-ui="workbench"] .prompt-copy-mini:hover{
+  border-color:rgba(117,204,221,.78)!important;
+  background:rgba(70,150,168,.30)!important;
+  color:#e6fbff!important;
+}
+html[data-ui="workbench"] .recommendation-filter-row > .assembly-row-label,
+html[data-ui="workbench"] .assembly-block-head-main{cursor:pointer;}
+html[data-ui="workbench"] .recommendation-filter-row > .assembly-row-label:hover,
+html[data-ui="workbench"] .assembly-block-head-main:hover{
+  color:#fff;
+  background:rgba(var(--block-accent-rgb,114,161,255),.07);
+  border-radius:6px;
+}
+html[data-ui="workbench"] .recommend-tab-bar:empty{display:none!important;}
+
+
+
+html[data-ui="workbench"] .workbench-grid{
+  grid-template-rows:minmax(0,1fr)!important;
+}
+html[data-ui="workbench"] .category-recommend-card{
+  grid-row:1!important;
+  overflow:hidden!important;
+}
+html[data-ui="workbench"] .assembly-work-card{
+  grid-row:1!important;
+}
+
+/* 1st level: category tabs, moved from the bottom into the recommendation box. */
+html[data-ui="workbench"] .category-recommend-card .assembly-category-sidebar{
+  position:static!important;
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  height:auto!important;
+  margin:0 0 -1px!important;
+  padding:0 5px!important;
+  border:0!important;
+  border-bottom:1px solid rgba(var(--recommend-accent-rgb),.30)!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
+}
+html[data-ui="workbench"] .category-recommend-card .assembly-category-sidebar-buttons{
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:flex-end!important;
+  justify-content:flex-start!important;
+  gap:3px!important;
+  width:100%!important;
+  overflow-x:auto!important;
+  overflow-y:hidden!important;
+  padding:4px 0 0!important;
+  scrollbar-width:thin;
+}
+html[data-ui="workbench"] .category-recommend-card .assembly-category-rail-btn{
+  position:relative;
+  flex:0 0 38px!important;
+  width:38px!important;
+  height:35px!important;
+  min-width:38px!important;
+  min-height:35px!important;
+  margin:2px 0 0!important;
+  padding:6px!important;
+  border:1px solid rgba(255,255,255,.10)!important;
+  border-bottom-color:rgba(var(--recommend-accent-rgb),.30)!important;
+  border-radius:9px 9px 0 0!important;
+  background:linear-gradient(180deg,rgba(125,135,153,.22),rgba(65,72,84,.24))!important;
+  opacity:.72!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035)!important;
+  transform:none!important;
+}
+html[data-ui="workbench"] .category-recommend-card .assembly-category-rail-btn:hover{
+  opacity:1!important;
+  background:linear-gradient(180deg,rgba(var(--recommend-accent-rgb),.18),rgba(var(--recommend-accent-rgb),.08))!important;
+}
+html[data-ui="workbench"] .category-recommend-card .assembly-category-rail-btn.active{
+  height:39px!important;
+  min-height:39px!important;
+  margin-top:0!important;
+  opacity:1!important;
+  border-color:rgba(var(--recommend-accent-rgb),.66)!important;
+  border-bottom-color:rgba(27,33,42,.96)!important;
+  background:linear-gradient(180deg,rgba(var(--recommend-accent-rgb),.36),rgba(var(--recommend-accent-rgb),.15))!important;
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,.08),
+    0 -3px 10px rgba(var(--recommend-accent-rgb),.10)!important;
+  z-index:2;
+}
+html[data-ui="workbench"] .category-recommend-card .assembly-category-rail-btn .category-icon-img{
+  width:21px!important;
+  height:21px!important;
+}
+html[data-ui="workbench"] .category-recommend-card .primary-all-tab{
+  flex-basis:48px!important;
+  width:48px!important;
+  min-width:48px!important;
+  color:#dce6ff!important;
+}
+html[data-ui="workbench"] .category-recommend-card .primary-all-label{
+  display:block;
+  font-size:10px;
+  font-weight:850;
+  letter-spacing:.45px;
+}
+
+/* 2nd level: category tabs with the all tab pinned to the right. */
+html[data-ui="workbench"] .recommend-tab-bar{
+  flex:0 0 auto!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  flex-wrap:wrap!important;
+  gap:5px!important;
+  min-height:38px!important;
+  overflow:visible!important;
+  margin:0 0 6px!important;
+  padding:7px 7px 6px!important;
+  border:1px solid rgba(var(--recommend-accent-rgb),.18)!important;
+  border-radius:0 0 11px 11px!important;
+  background:linear-gradient(180deg,rgba(var(--recommend-accent-rgb),.085),rgba(var(--recommend-accent-rgb),.025))!important;
+}
+html[data-ui="workbench"] .recommend-tab{
+  flex:0 0 auto!important;
+  min-width:0!important;
+  min-height:28px!important;
+  padding:5px 11px!important;
+  border:1px solid rgba(var(--recommend-accent-rgb),.22)!important;
+  border-radius:9px!important;
+  background:linear-gradient(180deg,rgba(133,143,162,.18),rgba(79,87,101,.15))!important;
+  color:#aeb9c8!important;
+  font-size:10.5px!important;
+  font-weight:760!important;
+  white-space:nowrap!important;
+  cursor:pointer!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.025)!important;
+}
+html[data-ui="workbench"] .recommend-tab:hover{
+  color:#f5f9ff!important;
+  border-color:rgba(var(--recommend-accent-rgb),.48)!important;
+  background:rgba(var(--recommend-accent-rgb),.12)!important;
+}
+html[data-ui="workbench"] .recommend-tab.active{
+  color:#fff!important;
+  border-color:rgba(var(--recommend-accent-rgb),.74)!important;
+  background:linear-gradient(180deg,rgba(var(--recommend-accent-rgb),.30),rgba(var(--recommend-accent-rgb),.15))!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.08),
+    0 2px 8px rgba(var(--recommend-accent-rgb),.12)!important;
+}
+html[data-ui="workbench"] .secondary-all{
+  font-weight:850!important;
+}
+
+/* The old lower icon lane no longer consumes a workbench row. */
+html[data-ui="workbench"] .workbench-grid > .assembly-category-sidebar{
+  grid-column:auto!important;
+  grid-row:auto!important;
+}
+
+/* Keep result field visually connected to the double-tab header. */
+html[data-ui="workbench"] .category-recommend-card #categoryRecommendTags{
+  border-radius:10px!important;
+}
+
+/* No obsolete status/meta strip. */
+html[data-ui="workbench"] .recommend-tab-meta{display:none!important;}
+
+
+
+/* 1st level: exactly one row, width distributed across the available panel. */
+html[data-ui="workbench"] .category-recommend-card .assembly-category-sidebar-buttons{
+  display:grid!important;
+  grid-template-columns:repeat(var(--primary-tab-count,15),minmax(0,1fr))!important;
+  align-items:end!important;
+  gap:2px!important;
+  width:100%!important;
+  overflow:hidden!important;
+  padding:4px 0 0!important;
+}
+html[data-ui="workbench"] .category-recommend-card .assembly-category-rail-btn,
+html[data-ui="workbench"] .category-recommend-card .primary-all-tab{
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  flex:none!important;
+  padding:5px 3px!important;
+}
+html[data-ui="workbench"] .category-recommend-card .assembly-category-rail-btn .category-icon-img{
+  width:19px!important;
+  height:19px!important;
+  max-width:100%!important;
+}
+html[data-ui="workbench"] .category-recommend-card .primary-all-label{
+  font-size:9px!important;
+}
+
+/* 2nd level: same tab language as level 1; rounded top, straight bottom edge. */
+html[data-ui="workbench"] .recommend-tab-bar{
+  align-items:flex-end!important;
+  gap:3px!important;
+  padding:4px 6px 0!important;
+  margin:0 0 6px!important;
+  border:0!important;
+  border-bottom:1px solid rgba(var(--recommend-accent-rgb),.30)!important;
+  border-radius:0!important;
+  background:rgba(var(--recommend-accent-rgb),.035)!important;
+}
+html[data-ui="workbench"] .recommend-tab{
+  min-height:30px!important;
+  padding:5px 10px!important;
+  margin:2px 0 -1px!important;
+  border:1px solid rgba(255,255,255,.11)!important;
+  border-bottom-color:rgba(var(--recommend-accent-rgb),.30)!important;
+  border-radius:9px 9px 0 0!important;
+  background:linear-gradient(180deg,rgba(125,135,153,.20),rgba(65,72,84,.20))!important;
+  color:#aeb9c8!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.03)!important;
+}
+html[data-ui="workbench"] .recommend-tab.active{
+  min-height:34px!important;
+  margin-top:0!important;
+  color:#fff!important;
+  border-color:rgba(var(--recommend-accent-rgb),.70)!important;
+  border-bottom-color:rgba(27,33,42,.96)!important;
+  background:linear-gradient(180deg,rgba(var(--recommend-accent-rgb),.34),rgba(var(--recommend-accent-rgb),.14))!important;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.07)!important;
+  z-index:2;
+}
+
+/* Empty assembly elements stay absent. */
+html[data-ui="workbench"] .assembly-block:empty,
+html[data-ui="workbench"] .assembly-row:has(.assembly-empty-value){
+  display:none!important;
+}
+
+
+
+html[data-ui="workbench"] [data-people-theme="male"]{--recommend-accent-rgb:66,84,151!important;}
+html[data-ui="workbench"] [data-people-theme="female"]{--recommend-accent-rgb:235,132,177!important;}
+html[data-ui="workbench"] [data-people-theme="neutral"]{--recommend-accent-rgb:145,151,163!important;}
+html[data-ui="workbench"] .recommend-tab[data-people-theme="male"]{background:rgba(66,84,151,.45)!important;border-color:#6578b8!important;}
+html[data-ui="workbench"] .recommend-tab[data-people-theme="female"]{background:rgba(235,132,177,.3)!important;border-color:#eb84b1!important;}
+html[data-ui="workbench"] .recommend-tab[data-people-theme="neutral"]{background:rgba(145,151,163,.24)!important;border-color:#9197a3!important;}
+html[data-ui="workbench"] .category-recommend-card.search-active{border-color:#6ed7df!important;box-shadow:0 0 0 2px rgba(110,215,223,.18),0 0 18px rgba(110,215,223,.12)!important;}
+html[data-ui="workbench"] .category-recommend-card.search-active #categoryRecommendSearchInput{border-color:#6ed7df!important;background:#143138!important;box-shadow:0 0 0 2px rgba(110,215,223,.15)!important;}
+html[data-ui="workbench"] .category-recommend-card.search-active .recommend-work-title{color:#8ae8eb!important;}
+html[data-ui="workbench"] .category-recommend-card.search-active #categoryRecommendTags{background:rgba(110,215,223,.045)!important;}
+html[data-ui="workbench"] .browser-card[data-hover-expand="false"]:hover,
+html[data-ui="workbench"] .browser-card[data-hover-expand="false"]:active,
+html[data-ui="workbench"] #tagCardDetailDialog .tag-game-card:hover,
+html[data-ui="workbench"] #tagCardDetailDialog .tag-game-card:active{transform:none!important;}
+html[data-ui="workbench"] .browser-card-detail-button{position:absolute;right:5px;bottom:5px;width:23px;height:23px;display:grid;place-items:center;background:#202635;border:1px solid #9aa9c1;border-radius:50%;z-index:5;color:white;font-size:18px;cursor:pointer;}
+html[data-ui="workbench"] .browser-card-detail-button:focus-visible{outline:2px solid #8ae8eb;}
+html[data-ui="workbench"] #tagCardDetailDialog{overflow:hidden!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-info{overflow-y:auto!important;overflow-x:hidden!important;scrollbar-gutter:stable;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-related-list{overflow-x:hidden;}
+
+
+
+
+  #recognizedPromptPreview .assembly-block.cat-misc {
+    --block-accent-rgb: 164, 170, 186 !important;
+    background: linear-gradient(180deg, rgba(78,84,98,.22), rgba(32,35,42,.97)) !important;
+    border-color: rgba(164,170,186,.42) !important;
+    border-style: dashed !important;
+  }
+  #recognizedPromptPreview .assembly-block.cat-misc .assembly-block-title {
+    letter-spacing: .02em;
+  }
+  #recognizedPromptPreview .assembly-block.cat-misc .assembly-misc-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: flex-start;
+    padding: 3px 1px 1px;
+  }
+  #recognizedPromptPreview .assembly-block.cat-misc .assembly-block-head {
+    margin-bottom: 4px !important;
+    padding-bottom: 3px !important;
+  }
+  #recognizedPromptPreview .assembly-block.cat-misc .assembly-chip {
+    margin: 0 !important;
+  }
+
+ /* Compact recommendation groups. */
+  .category-recommend-card .recommend-group-list { gap:5px !important; }
+  .category-recommend-card .recommend-subgroup-box {
+    padding:5px !important;
+    border-radius:7px !important;
+  }
+  .category-recommend-card .recommend-subgroup-title {
+    margin:-5px -5px 4px !important;
+    padding:4px 6px !important;
+    font-size:10.4px !important;
+  }
+  .category-recommend-card .recommend-subgroup-tags { gap:4px !important; }
+
+html[data-ui="workbench"] .auto-recommend-drawer{
+  width:min(680px,64vw)!important;
+}
+html[data-ui="workbench"] .auto-recommend-drawer .drawer-head{padding:10px 12px 9px!important;}
+html[data-ui="workbench"] .auto-recommend-drawer .drawer-title{font-size:13px!important;}
+html[data-ui="workbench"] .auto-recommend-drawer .drawer-sub{font-size:9px!important;line-height:1.35!important;max-width:560px;}
+html[data-ui="workbench"] .auto-recommend-drawer .drawer-content{padding:8px 10px 12px!important;}
+html[data-ui="workbench"] .auto-recommend-layout{gap:7px!important;}
+html[data-ui="workbench"] .auto-recommend-card{padding:7px!important;border-radius:8px!important;}
+html[data-ui="workbench"] .auto-recommend-card-head{gap:8px!important;margin-bottom:5px!important;}
+html[data-ui="workbench"] .auto-recommend-card-head.compact{margin-bottom:4px!important;}
+html[data-ui="workbench"] .auto-recommend-sub{margin-top:2px!important;font-size:8px!important;line-height:1.32!important;}
+html[data-ui="workbench"] .auto-recommend-count{padding:2px 6px!important;font-size:8px!important;}
+html[data-ui="workbench"] .auto-recommend-hand-panel{border:0!important;background:transparent!important;padding:2px 0!important;}
+html[data-ui="workbench"] .auto-recommend-hand{
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(5,123px);
+  justify-content:center;
+  align-items:start;
+  gap:8px;
+  min-height:172px;
+  padding:7px 2px 4px;
+  overflow:visible;
+}
+
+.recommend-title-group{display:flex;align-items:center;gap:6px;min-width:0}
+#recommendHelpAnchor .assembly-info-wrap{position:relative;display:inline-flex}
+#recommendHelpAnchor .assembly-info-anchor{position:relative!important;left:auto!important;top:auto!important;transform:none!important}
+#recommendHelpAnchor .assembly-info-btn{width:17px!important;height:17px!important;min-width:17px!important;border:1px solid #99a7ba!important;border-radius:50%!important;font:italic 11px Georgia,serif!important;color:#dce5f2!important;background:transparent!important;display:inline-flex;align-items:center;justify-content:center;padding:0!important}
+#recommendHelpAnchor .assembly-info-btn::before,#recommendHelpAnchor .assembly-info-btn::after{display:none!important}
+html[data-ui="workbench"] .recommend-work-head{min-height:30px!important;gap:6px!important;padding:4px 6px!important}
+html[data-ui="workbench"] .category-recommend-card{padding:5px!important}
+html[data-ui="workbench"] .recommend-tab-bar{gap:4px!important;padding:4px 2px!important}
+html[data-ui="workbench"] .recommend-tab{padding:3px 7px!important;min-height:22px!important;font-size:10px!important}
+#recognizedPromptPreview .assembly-block.cat-misc{grid-column:1/-1!important}
+#recognizedPromptPreview .assembly-row{grid-template-columns:minmax(58px,68px) minmax(0,1fr)!important;min-height:22px!important;padding:1px 2px!important}
+#recognizedPromptPreview .assembly-row-label{padding-left:0!important;gap:0!important;min-width:0!important}
+#recognizedPromptPreview .assembly-row-label::before,#recognizedPromptPreview .assembly-row-label::after{display:none!important}
+#recognizedPromptPreview .assembly-row-label-text{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere!important}
+#recognizedPromptPreview .assembly-row-values{min-width:0!important;flex-wrap:wrap!important;overflow:visible!important;padding:0 0 0 5px!important;gap:3px!important;row-gap:2px!important}
+#recognizedPromptPreview .assembly-chip{max-width:100%!important;min-height:18px!important;padding:1px 5px!important;font-size:10.2px!important}
+#recognizedPromptPreview .assembly-chip>span:first-child{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere!important}
+
+
+
+/* Subtle category rule beside the menu, matching the original subgroup accents. */
+html[data-ui="workbench"] .category-recommend-card{border-left:2px solid rgba(var(--recommend-accent-rgb),.62)!important}
+html[data-ui="workbench"] .recommend-tab{border-left:2px solid rgba(var(--recommend-accent-rgb),.62)!important}
+#recognizedPromptPreview .assembly-block.cat-genitals{--cat-rgb:205,92,159!important;--block-accent-rgb:205,92,159!important;border-color:rgba(205,92,159,.42)!important;background:linear-gradient(180deg,rgba(205,92,159,.14),rgba(23,25,33,.96))!important}
+#recognizedPromptPreview .assembly-block.cat-genitals .assembly-row{--row-rgb:205,92,159!important}
+#recognizedPromptPreview .assembly-block.cat-genitals .assembly-block-head{border-color:rgba(205,92,159,.3)!important}
+html[data-ui="workbench"] .assembly-category-rail-btn[data-category-key="people"]{background-image:none!important;background-color:rgba(145,151,163,.24)!important}
+html[data-ui="workbench"] .tag-game-card[data-people-theme]{background-image:none!important;background-color:rgb(var(--card-rgb))!important}
+/* The center control is quiet until the pointer reaches it. */
+html[data-ui="workbench"] .browser-card-detail-button{left:50%!important;top:50%!important;right:auto!important;bottom:auto!important;transform:translate(-50%,-50%)!important;width:22px!important;height:22px!important;min-width:22px!important;min-height:22px!important;opacity:0;pointer-events:none;background:rgba(25,30,40,.74)!important;border:1px solid rgba(230,236,245,.62)!important;font-size:16px!important;line-height:1!important;box-shadow:0 2px 5px rgba(0,0,0,.35)!important;transition:opacity .12s ease,background .12s ease}
+html[data-ui="workbench"] .browser-card:hover .browser-card-detail-button,html[data-ui="workbench"] .browser-card:focus-within .browser-card-detail-button{opacity:.25;pointer-events:auto}
+html[data-ui="workbench"] .browser-card .browser-card-detail-button:hover,html[data-ui="workbench"] .browser-card .browser-card-detail-button:focus-visible{opacity:.95;background:rgba(32,41,55,.95)!important}
+html[data-ui="workbench"] .tag-card-hover-detail-button{width:22px!important;height:22px!important;min-width:22px!important;min-height:22px!important;font-size:16px!important}
+html[data-ui="workbench"] .tag-card-hover-detail-button.visible{opacity:.25!important}
+html[data-ui="workbench"] .tag-card-hover-detail-button.visible:hover,html[data-ui="workbench"] .tag-card-hover-detail-button.visible:focus-visible{opacity:.95!important;background:rgba(32,41,55,.95)!important}
+#recommendHelpAnchor{margin-left:5px}
+#recommendHelpAnchor .assembly-info-btn{width:12px!important;height:12px!important;min-width:12px!important;color:#f0cf67!important;border-color:#d0b251!important;font:600 8px/1 Arial,sans-serif!important;letter-spacing:0!important}
+/* Selected tags are raised pills, with separate score and weight controls. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip,html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.recommended,html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.discouraged,html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.temporary-recommendation-tag{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:3px 7px!important;border:1px solid rgba(155,175,205,.46)!important;border-radius:9px!important;background:linear-gradient(180deg,#424e60 0%,#303a49 50%,#252e3b 100%)!important;color:#eef3fa!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(0,0,0,.2),0 2px 3px rgba(0,0,0,.3)!important;text-decoration:none!important;transform:none!important}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip:hover{border-color:#9caec6!important;filter:brightness(1.1)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 2px 5px rgba(0,0,0,.35)!important}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .weight-edit-label:hover{color:#fff!important;text-decoration:none!important}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-score,html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .tag-weight-badge{flex:0 0 auto;font-size:9px!important;font-variant-numeric:tabular-nums;letter-spacing:0!important;white-space:nowrap!important}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .tag-weight-badge{color:#b9c8dd;cursor:pointer;padding:1px 3px;border-radius:4px;background:rgba(0,0,0,.2)}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-score,html[data-ui="workbench"] .tag-game-card .tag-game-card-score b{text-shadow:-1px 0 rgba(0,0,0,.78),1px 0 rgba(0,0,0,.78),0 -1px rgba(0,0,0,.78),0 1px rgba(0,0,0,.78),0 1px 2px rgba(0,0,0,.72)!important}
+
+
+
+/* Use the row tone or its block accent without a self-referencing custom property. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-row,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-misc-cloud{border-left:2px solid rgba(var(--row-rgb,var(--cat-rgb,var(--block-accent-rgb,160,174,198))),.62)!important}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.recommended,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.discouraged,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.temporary-recommendation-tag{border-color:#729f87!important;background:linear-gradient(180deg,#608b72 0%,#426e55 48%,#315641 100%)!important;color:#f2fff6!important;box-shadow:inset 0 1px 0 rgba(223,255,234,.3),inset 0 -1px 0 rgba(0,0,0,.15),0 2px 4px rgba(0,0,0,.28)!important}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip:hover{border-color:#b0dfbd!important;filter:brightness(1.13)!important}
+#recommendHelpAnchor .assembly-info-btn{font-size:0!important;background:transparent!important}
+/* Search is an independent neutral control, with its own focus and searching states. */
+html[data-ui="workbench"] .category-recommend-card .recommend-search-box{width:158px!important;flex:0 1 158px!important;min-width:90px;padding:5px 9px!important;gap:7px!important;border:1px solid #718198!important;border-radius:8px!important;background:linear-gradient(180deg,#283442,#1b2531)!important;color:#e7edf6!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 2px 5px rgba(0,0,0,.22)!important}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-box:focus-within{border-color:#8bd6e1!important;background:#243947!important;box-shadow:0 0 0 2px rgba(139,214,225,.18)!important}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-icon{color:#bdcbdc!important;font-size:15px!important;line-height:1}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-box #categoryRecommendSearchInput{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;outline:none!important;color:#f3f7fc!important;padding:0!important;min-width:0;width:100%;font-size:11px!important}
+html[data-ui="workbench"] .category-recommend-card .recommend-search-input::placeholder{color:#a7b5c7!important}
+html[data-ui="workbench"] .category-recommend-card.search-active .recommend-search-box{border-color:#8bd6e1!important;box-shadow:0 0 0 2px rgba(139,214,225,.16)!important}
+/* Keep the centered control above the title plaque, score and card decoration. */
+html[data-ui="workbench"] .tag-game-card .browser-card-detail-button{z-index:200!important;isolation:isolate}
+
+
+
+#recognizedPromptPreview .assembly-row .assembly-row-label{padding-left:7px!important}
+#recognizedPromptPreview .assembly-block .assembly-misc-cloud{padding-left:7px!important}
+html[data-ui="workbench"] .category-recommend-card .recommend-tab{padding-left:13px!important}
+/* Compact slate badges: flatter faces, smaller corners and a restrained top highlight. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.recommended,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.discouraged,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.temporary-recommendation-tag{border:1px solid #5f7087!important;border-radius:5px!important;background:linear-gradient(180deg,#354256,#2c3748)!important;color:#eff4fc!important;padding:3px 7px!important;box-shadow:inset 0 1px 0 rgba(223,236,255,.12),0 1px 2px rgba(0,0,0,.25)!important}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip:hover{border-color:#a2b4cd!important;filter:brightness(1.08)!important;box-shadow:inset 0 1px 0 rgba(223,236,255,.18),0 2px 4px rgba(0,0,0,.28)!important}
+html[data-ui="workbench"] .tag-weight-badge,
+html[data-ui="workbench"] .tag-weight-badge.weight-high,
+html[data-ui="workbench"] .tag-weight-badge.weight-low,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .tag-weight-badge{color:#ff8794!important}
+html[data-ui="workbench"] .browser-card .browser-card-detail-button:hover,
+html[data-ui="workbench"] .browser-card .browser-card-detail-button:focus-visible,
+html[data-ui="workbench"] .tag-card-hover-detail-button.visible:hover,
+html[data-ui="workbench"] .tag-card-hover-detail-button.visible:focus-visible{background:rgba(19,82,48,.94)!important;border-color:#beffd4!important;color:#fff!important;opacity:.95!important}
+
+
+
+#recognizedPromptPreview .assembly-board{grid-auto-flow:row!important}
+html[data-ui="workbench"] .card-browser-grid{grid-template-columns:repeat(auto-fill,123px)!important;gap:14px 13px!important}
+html[data-ui="workbench"] .auto-recommend-hand{grid-template-columns:repeat(5,123px)!important;min-height:205px!important}
+html[data-ui="workbench"] .card-browser-grid .tag-game-card,
+html[data-ui="workbench"] .auto-recommend-hand .tag-game-card{width:123px!important;min-width:123px!important;max-width:123px!important;height:auto!important;min-height:0!important;aspect-ratio:2/3!important}
+html[data-ui="workbench"] .browser-card:hover,
+html[data-ui="workbench"] .browser-card:active{transform:none!important}
+@media(max-width:700px){html[data-ui="workbench"] .auto-recommend-hand{grid-template-columns:repeat(auto-fit,123px)!important}}
+
+
+
+/* Frame color is independent of the picture and text, so dimming never compounds. */
+html[data-ui="workbench"] .tag-game-card,
+html[data-ui="workbench"] .tag-game-card:hover{background:transparent!important;filter:var(--rarity-filter)!important}
+html[data-ui="workbench"] .tag-game-card:not(.selected),
+html[data-ui="workbench"] .tag-game-card:not(.selected):hover{border-color:transparent!important}
+html[data-ui="workbench"] .tag-game-card-frame{
+  position:absolute;inset:-1px;z-index:0;pointer-events:none;border-radius:inherit;
+  border:1px solid rgba(var(--card-rgb),.82);
+  background:radial-gradient(circle at 50% 8%,rgba(255,255,255,.22),transparent 32%),linear-gradient(155deg,rgba(var(--card-rgb),.94),rgba(var(--card-rgb),.68) 38%,rgba(var(--card-rgb),.48) 72%,rgba(var(--card-rgb),.36));
+  filter:brightness(.7) saturate(.7);transition:filter 240ms ease;
+}
+html[data-ui="workbench"] .tag-game-card[data-people-theme] .tag-game-card-frame{background:rgb(var(--card-rgb))}
+html[data-ui="workbench"] .tag-game-card:hover>.tag-game-card-frame,
+html[data-ui="workbench"] .tag-game-card:focus-within>.tag-game-card-frame,
+html[data-ui="workbench"] .tag-game-card.selected>.tag-game-card-frame{filter:brightness(1) saturate(1)}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-art-shell{z-index:1}
+/* Reuse the existing icon placeholder as an opaque cover over loaded pictures. */
+html[data-ui="workbench"] .tag-game-card .tag-game-card-art-placeholder{
+  display:flex!important;z-index:2;background:#252e3b;opacity:1;transition:opacity 240ms ease;pointer-events:none;
+}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-art-placeholder img{opacity:.3;filter:none}
+/* Visibility mode and dictionary grade are independent gates. */
+html[data-ui="workbench"] body[data-tag-image-visibility="hover"] .tag-game-card.has-art:hover .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body[data-tag-image-visibility="hover"] .tag-card-hover-preview.has-art[data-pointer-hover="true"] .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body[data-tag-image-visibility="selected"] .tag-game-card.has-art.selected .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body[data-tag-image-visibility="selected"] .tag-game-card.has-art:hover .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body[data-tag-image-visibility="selected"] .tag-card-hover-preview.has-art[data-pointer-hover="true"] .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body[data-tag-image-visibility="all"] .tag-game-card.has-art .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body:not([data-tag-image-visibility="none"]) #autoRecommendHand .tag-game-card.has-art .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body:not([data-tag-image-visibility="none"]) #allCardsGrid .tag-game-card.has-art .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body:not([data-tag-image-visibility="none"]) #tagCardDetailDialog .tag-game-card.has-art .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body:not([data-tag-image-visibility="none"]) .tag-game-card.has-art[data-image-context="always"] .tag-game-card-art-placeholder{opacity:0}
+/* These gates override hover, selection, dialogs and catalog exceptions. */
+html[data-ui="workbench"] body .tag-game-card[data-image-allowed="false"] .tag-game-card-art-placeholder,
+html[data-ui="workbench"] body[data-tag-image-visibility="none"] .tag-game-card .tag-game-card-art-placeholder{opacity:1!important;transition:none!important}
+/* Larger copy with a fine light edge against the existing parchment face. */
+html[data-ui="workbench"] .tag-game-card .tag-game-card-body{min-height:60px!important;padding:5px 5px 15px!important}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-desc{font-size:10px!important;line-height:1.25!important;-webkit-line-clamp:2!important;text-shadow:-.35px 0 rgba(255,255,255,.7),.35px 0 rgba(255,255,255,.7),0 -.35px rgba(255,255,255,.7),0 .35px rgba(255,255,255,.7)!important}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-kor{font-size:10.5px!important;line-height:1.15!important;text-shadow:0 0 1px rgba(255,255,255,.8)!important}
+@media(prefers-reduced-motion:reduce){html[data-ui="workbench"] .tag-game-card-frame,html[data-ui="workbench"] .tag-game-card .tag-game-card-art-placeholder{transition:none}}
+
+
+
+html[data-ui="workbench"] .tag-card-detail-info-head{padding-bottom:16px!important;}
+html[data-ui="workbench"] .tag-card-detail-description{margin-top:12px;padding:13px 15px;border:1px solid #43536a;border-radius:8px;background:#1a2330;min-height:116px;}
+html[data-ui="workbench"] .tag-card-detail-description-title{font-size:11px;font-weight:700;color:#9eb4ce;margin-bottom:8px;}
+html[data-ui="workbench"] .tag-card-detail-description-text{margin:0;color:#e1eaf4;font-size:13px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;}
+.tag-removal-holding{position:relative;}
+.tag-removal-hold-progress{position:absolute;z-index:210;left:4px;right:4px;bottom:3px;height:5px;background:rgba(255,53,74,.16);overflow:hidden;pointer-events:none;border-radius:999px;}
+.tag-removal-hold-progress::before{content:"";display:block;width:0;height:100%;background:#ff354a;border-radius:999px;animation:tag-removal-hold-fill 600ms linear forwards;}
+.tag-removal-hold-progress[data-action="add"]::before{background:#5fb3a3;}
+@keyframes tag-removal-hold-fill{to{width:100%;}}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-preview-card{pointer-events:auto!important;cursor:pointer;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-related-card:hover,
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-related-card:active{transform:scale(var(--detail-tile-scale))!important;}
+
+
+
+html[data-ui="workbench"] .tag-game-card .tag-game-card-kor{font-size:12.5px!important;line-height:1.2!important;word-break:keep-all;overflow-wrap:normal;text-wrap:balance;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-desc{text-align:center!important;word-break:keep-all!important;overflow-wrap:normal!important;hyphens:none;text-wrap:balance;-webkit-line-clamp:3!important;line-height:1.25!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-body{min-height:90px!important;padding:4px 5px 18px!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-art-shell{flex:1 1 auto!important;min-height:0!important;}
+.tag-description-reference{color:#6fb6ff;font-weight:700;}
+html[data-ui="workbench"] .tag-card-detail-dialog{width:min(1180px,96vw)!important;height:min(790px,94vh)!important;overflow:hidden!important;--detail-tile-width:123px;--detail-tile-scale:1;--detail-main-scale:2.05;}
+html[data-ui="workbench"] .tag-card-detail-shell{height:100%;padding:36px 16px 12px!important;overflow:hidden!important;}
+html[data-ui="workbench"] .tag-card-detail-main{display:grid!important;grid-template-columns:300px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;gap:16px!important;min-height:0;}
+html[data-ui="workbench"] .tag-card-detail-card-pane{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;gap:10px!important;padding:0 14px 0 0!important;min-height:0;overflow:visible!important;}
+html[data-ui="workbench"] .tag-card-detail-stage{width:100%!important;height:440px!important;flex:0 1 auto!important;min-height:0;justify-content:center!important;align-items:flex-start!important;}
+html[data-ui="workbench"] .tag-card-detail-scale{width:123px!important;height:184.5px!important;margin:0!important;transform:scale(var(--detail-main-scale))!important;transform-origin:top center!important;}
+html[data-ui="workbench"] .tag-card-detail-preview-card{width:123px!important;min-width:123px!important;max-width:123px!important;height:184.5px!important;min-height:0!important;}
+html[data-ui="workbench"] .tag-card-detail-nav{align-self:center;min-height:26px;padding:1px 5px;}
+html[data-ui="workbench"] .tag-card-detail-description{margin:8px 0 0!important;padding:9px 12px!important;min-height:0!important;}
+html[data-ui="workbench"] .tag-card-detail-description-title{margin-bottom:4px!important;font-size:10px;}
+html[data-ui="workbench"] .tag-card-detail-description-text{font-size:12px!important;line-height:1.5!important;word-break:keep-all;overflow-wrap:normal!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-info{display:grid!important;grid-template-rows:auto minmax(0,1fr)!important;gap:6px;overflow:visible!important;scrollbar-gutter:auto!important;padding:0!important;min-height:0;}
+html[data-ui="workbench"] .tag-card-detail-info-head{padding:0 0 7px!important;}
+html[data-ui="workbench"] .tag-card-detail-tag-title{font-size:19px!important;padding-right:38px;}
+html[data-ui="workbench"] .tag-card-detail-section{display:flex;flex-direction:column;min-height:0;margin:0!important;}
+html[data-ui="workbench"] .tag-card-detail-section-title{position:static!important;flex:none;margin:0!important;padding:2px 0 5px!important;}
+html[data-ui="workbench"] .tag-card-related-list{flex:1;min-height:0;grid-template-columns:repeat(5,minmax(0,1fr))!important;grid-template-rows:repeat(2,calc(var(--detail-tile-width)*1.5 + 14px))!important;gap:10px!important;padding:4px!important;justify-content:normal!important;justify-items:center;align-content:start;overflow:visible!important;}
+html[data-ui="workbench"] .tag-card-related-card-wrap{position:relative;width:var(--detail-tile-width)!important;height:calc(var(--detail-tile-width)*1.5 + 14px)!important;gap:0!important;}
+html[data-ui="workbench"] .tag-card-related-card{position:absolute!important;top:0;left:0;width:123px!important;min-width:123px!important;max-width:123px!important;height:184.5px!important;min-height:0!important;aspect-ratio:2/3!important;transform:scale(var(--detail-tile-scale))!important;transform-origin:top left!important;}
+html[data-ui="workbench"] .tag-card-related-card-stats{position:absolute;bottom:0;left:0;width:100%!important;min-height:10px;font-size:7px!important;gap:3px!important;}
+@media(max-width:900px){
+ html[data-ui="workbench"] .tag-card-detail-main{grid-template-columns:minmax(120px,24vw) minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;gap:10px!important;}
+ html[data-ui="workbench"] .tag-card-detail-card-pane{display:flex!important;border-right:1px solid rgba(255,255,255,.1)!important;border-bottom:0!important;padding:0 8px 0 0!important;}
+ html[data-ui="workbench"] .tag-card-detail-stage{width:100%!important;height:440px!important;}
+ html[data-ui="workbench"] .tag-card-detail-description-text{font-size:11.5px!important;}
+ html[data-ui="workbench"] .tag-card-detail-tag-title{font-size:16px!important;}
+}
+
+
+
+html[data-ui="workbench"] #RecommendTabBar{align-items:center;}
+html[data-ui="workbench"] #RecommendTabBar .recommend-tab.secondary-category-tab{font-size:9px!important;min-height:19px!important;padding:2px 8px!important;opacity:.86;}
+html[data-ui="workbench"] #RecommendTabBar .recommend-tab.secondary-category-tab.active{opacity:1;}
+html[data-ui="workbench"] #RecommendTabBar .recommend-expand-tabs{flex:none;width:27px;height:25px;min-width:0;padding:0;border:1px solid #536174;border-radius:5px;background:#26303d;color:#d5e0ed;font-size:15px;line-height:1;}
+html[data-ui="workbench"] #RecommendTabBar .recommend-expand-tabs:hover{border-color:#9eb6d2;background:#354256;}
+
+
+
+html[data-ui="workbench"] #RecommendTabBar{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;align-items:start!important;}
+html[data-ui="workbench"] #RecommendTabBar .recommend-tab-options{display:flex;flex-wrap:wrap;align-items:center;gap:4px;min-width:0;}
+html[data-ui="workbench"] #RecommendTabBar > .secondary-all{grid-column:2;grid-row:1;justify-self:end;align-self:start;white-space:nowrap;}
+
+
+
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.unknown-dictionary-tag,html[data-ui="workbench"] #promptPreview .auto-tag-chip.unknown-dictionary-tag,.unknown-dictionary-tag{color:#ffae45!important;}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip.unknown-dictionary-tag .weight-edit-label,html[data-ui="workbench"] #promptPreview .auto-tag-chip.unknown-dictionary-tag .weight-edit-label,.unknown-dictionary-tag .auto-recommend-temp-label,.unknown-dictionary-tag .assembly-main-label,.unknown-dictionary-tag .auto-main-label,.unknown-dictionary-tag .tag-weight-name,.unknown-dictionary-tag .tag-game-card-name,.unknown-dictionary-tag .tag-game-card-kor,.unknown-dictionary-tag .auto-recommend-temp-tag{color:#ffae45!important;}

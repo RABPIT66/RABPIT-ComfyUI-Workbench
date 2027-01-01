@@ -1,0 +1,95 @@
+/* Fixed, compact pose controls; the existing fields and buttons are retained. */
+#poseDock{flex:none;min-width:0;border-bottom:1px solid #35495e;background:#182233;z-index:16;}
+html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox.pose-control-box{position:static!important;inset:auto!important;display:grid!important;grid-template-columns:1.25fr 1fr 1fr!important;flex-direction:row!important;width:100%!important;max-width:none!important;gap:0!important;margin:0!important;padding:5px 7px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;}
+html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox .example-meta-row{display:flex!important;flex-direction:column!important;align-items:stretch!important;border:0!important;border-right:1px solid #35495e!important;padding:0 7px!important;margin:0!important;gap:2px!important;min-width:0!important;}
+html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox .example-meta-row:last-child{border-right:0!important;}
+html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox .example-meta-key{font-size:10.8px!important;line-height:13.2px!important;color:#77baff!important;}
+html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox .example-angle-value-control{display:flex!important;align-items:center!important;gap:4px!important;min-width:0!important;}
+html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox .example-meta-value{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;overflow-wrap:normal!important;font-size:10px!important;line-height:18px!important;text-align:center!important;min-width:0!important;flex:1!important;}
+html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox #exampleMetaPose{text-align:left!important;}
+html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox .example-angle-step{width:18px!important;min-width:18px!important;height:18px!important;min-height:18px!important;flex:none!important;padding:0!important;}
+html[data-ui="workbench"] #examplePane.ip-mode>#poseDock{display:none!important;}
+#exampleViewport{position:absolute;top:0;bottom:38px;left:var(--source-inset,0px);right:0;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;}
+html[data-ui="workbench"] #exampleStage #exampleViewport #exampleImg{position:static!important;max-width:none!important;max-height:none!important;flex:none;pointer-events:auto;}
+html[data-ui="workbench"] #imageWorkspace #exampleStage{padding:0!important;}
+html[data-ui="workbench"] #exampleToggles{left:auto;right:8px;justify-content:flex-end;max-width:calc(100% - 16px);}
+#hudMenuDock{position:absolute;left:8px;top:0;bottom:0;width:84px;overflow:visible;display:block;pointer-events:none;padding:0 2px 3px 0;box-sizing:border-box;cursor:default;}
+html[data-ui="workbench"] #hudMenuDock .hud-callout{position:absolute;left:0;pointer-events:auto;flex:none;box-sizing:border-box;max-width:80px!important;margin:0;}
+html[data-ui="workbench"] #examplePane .pose-choice-list{top:calc(45px + 42px);}
+@media(max-width:900px){html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox.pose-control-box{padding:4px 2px!important;}html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox .example-meta-row{padding:0 4px!important;}html[data-ui="workbench"] #imageWorkspace #poseDock #exampleMetaBox .example-meta-value{font-size:9px!important;}}
+
+#examplePlane{position:absolute;left:calc(-1 * var(--source-inset,0px));top:0;width:calc(100% + var(--source-inset,0px));height:calc(100% + 38px);pointer-events:none;}
+/* The original sliding fold panel, mirrored from the right edge to the left edge. */
+html[data-ui="workbench"] #exampleStage #sourceSlide{left:24px;right:auto;top:8px;z-index:16;}
+html[data-ui="workbench"] #exampleStage #sourceSlide.is-closed{transform:translateX(calc(-100% - 32px));pointer-events:none;}
+html[data-ui="workbench"] #exampleStage #sourceSlide #sourceViewer[hidden]{display:flex!important;}
+
+html[data-ui="workbench"] .deck-translation-toggle .ui-switch-track{flex:0 0 25px!important;box-sizing:border-box!important;}
+html[data-ui="workbench"] .deck-translation-toggle input:checked+.ui-switch-track .ui-switch-knob{left:calc(100% - 11px)!important;transform:none!important;}
+#settingsManage #noDepthToggleWrap{margin:0;padding:10px;justify-content:space-between;font-size:11px;}
+#comfyQuick .count-controls input[type=number]{appearance:textfield;-moz-appearance:textfield;}
+#comfyQuick .count-controls input[type=number]::-webkit-inner-spin-button,
+#comfyQuick .count-controls input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+
+/* : selected-tag boxes, shared without changing their geometry. */
+html[data-ui="workbench"] #discardPanel{flex:none;min-width:0;}
+html[data-ui="workbench"] #discardPanel .auto-recommend-card-head{margin-bottom:7px;}
+html[data-ui="workbench"] #discardTagList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;list-style:none;padding:0;margin:0;}
+html[data-ui="workbench"] #discardTagList .selected-tag-row{min-width:0;background:linear-gradient(100deg,rgba(var(--deck-color),.17),#172638 68%)!important;border-color:rgba(var(--deck-color),.35)!important;border-left:3px solid rgba(var(--deck-color),.9)!important;}
+html[data-ui="workbench"] #discardTagList .selected-deck-empty{grid-column:1/-1;}
+.tag-light{position:fixed;inset:auto;margin:0;padding:0;border:1px solid #d3f1ff;border-radius:7px;background:linear-gradient(125deg,#c1eaffbb,#fff,#a0c9ff99);box-shadow:0 0 12px #c7ecff,0 0 28px #76b7ff88;z-index:2147483647;pointer-events:none;transform-origin:center;}
+.tag-light::backdrop{display:none;}
+html[data-ui="workbench"] .selected-tag-row.tag-arriving{opacity:0;pointer-events:none;}
+html[data-ui="workbench"] .selected-tag-row.tag-burning{animation:tag-burn 185ms ease-in forwards;pointer-events:none;}
+@keyframes tag-burn{0%{filter:brightness(1);clip-path:inset(0);}35%{filter:brightness(2.4) sepia(1) saturate(5);box-shadow:inset -16px 0 12px #ffb750;}100%{filter:brightness(4) sepia(1) saturate(6);clip-path:inset(0 100% 0 0);opacity:0;}}
+@media(prefers-reduced-motion:reduce){.tag-light{display:none!important}html[data-ui="workbench"] .selected-tag-row.tag-burning{animation:none!important}}
+
+
+/* : stable tray scrolling, latest-selection cue, and restrained score emphasis. */
+html[data-ui="workbench"] #workspaceCards{overflow-anchor:none;}
+html[data-ui="workbench"] #discardPanel .auto-recommend-card-head{display:flex;align-items:center;justify-content:space-between;}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.latest-tag{border-color:#62ff78!important;box-shadow:inset 0 0 0 1px #62ff7833,0 0 5px #30ff6666!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-kor{font-size:10.68px!important;line-height:1.15!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-desc{font-size:9.612px!important;line-height:1.2!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-body{min-height:68px!important;padding:4px 5px 18px!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-score,html[data-ui="workbench"] .tag-game-card .tag-game-card-score b{font-size:11.25px!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-score[data-score-tone="high"]{color:#2989e6!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-score[data-score-tone="low"]{color:#d73549!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-score[data-score-tone] b{color:inherit!important;}
+html[data-ui="workbench"] .selected-tag-row.tag-burning{animation-duration:240.5ms!important;}
+html[data-ui="workbench"] .dictionary-image-card .dictionary-card-korean{font-size:10.8px!important;max-height:29px;}
+html[data-ui="workbench"] .dictionary-image-card .dictionary-card-description{font-size:9.72px!important;line-height:1.3;}
+/* Card copy stays crisp without a light outline. */
+html[data-ui="workbench"] .tag-game-card :is(.tag-game-card-desc,.tag-game-card-kor,.tag-game-card-name){text-shadow:none!important;-webkit-text-stroke:0!important;font-weight:700!important;}
+html[data-ui="workbench"] .dictionary-image-card :is(.dictionary-card-korean,.dictionary-card-description){text-shadow:none!important;-webkit-text-stroke:0!important;font-weight:700!important;}
+/* Detail navigation uses the same compact category tabs as the dictionary. */
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-main{grid-template-columns:300px minmax(0,1fr)!important;min-height:0!important;overflow:hidden!important;}
+.tag-card-category-nav{display:flex;flex-direction:column;align-items:stretch;gap:4px;min-height:0;overflow:auto;padding:4px;scrollbar-width:thin;border-right:1px solid #3c5266;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-category-nav button{flex:none;text-align:center!important;white-space:normal;padding:7px 5px;border:1px solid transparent;border-radius:4px;background:transparent;color:rgb(var(--category-accent,126,142,162))!important;font-size:11px;cursor:pointer;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-category-nav button.active{background:rgba(var(--category-accent,126,142,162),.14)!important;color:rgb(var(--category-accent,126,142,162))!important;border-color:rgba(var(--category-accent,126,142,162),.65)!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-card-pane{padding:0 14px 0 0!important;box-sizing:border-box;min-height:0!important;overflow:visible;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-info{display:block!important;overflow-y:auto!important;overflow-x:hidden!important;scrollbar-width:thin;scrollbar-gutter:stable;padding-right:6px!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-related-list{height:280px!important;min-height:280px!important;overflow:visible!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-section{min-height:310px!important;}
+@media(max-width:900px){html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-main{grid-template-columns:minmax(120px,24vw) minmax(0,1fr)!important;gap:8px!important;}}
+/* The same folder-create control sits next to each scope's use control. */
+html[data-ui="workbench"] #wildcardPanel :is(#wcNewScope,.wc-new-folder){width:33px!important;min-width:33px!important;height:24px!important;min-height:24px!important;padding:3px!important;border:1px solid #526779!important;border-radius:4px!important;background:#253747!important;color:#adc3d4!important;display:inline-flex;align-items:center;justify-content:center;flex:none;}
+#wildcardPanel :is(#wcNewScope,.wc-new-folder) svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;}
+html[data-ui="workbench"] #wildcardPanel .wc-insert{height:24px!important;min-height:24px!important;}
+
+html[data-ui="workbench"] #wildcardPanel .wc-insert.is-added{cursor:pointer!important;}
+
+/* Add the category rail to the original detail footprint without shrinking the main card. */
+html[data-ui="workbench"] #tagCardDetailDialog{width:min(1276px,96vw)!important;max-width:96vw!important;}
+html[data-ui="workbench"] .tag-game-card:not(.tag-card-detail-preview-card) .tag-game-card-body{display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:stretch!important;box-sizing:border-box;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-copy{width:100%;flex:none;min-width:0;}
+html[data-ui="workbench"] .tag-game-card .single-line-copy .tag-game-card-copy{transform:translateY(calc(-1 * var(--card-copy-lift,7px)));}
+@media(prefers-reduced-motion:reduce){html[data-ui="workbench"] .tag-game-card-flash{animation:none!important;opacity:0!important;}}
+
+/* The navigator is an added rail beside the original detail layout. */
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-shell{display:grid!important;grid-template-columns:80px minmax(0,1fr);gap:16px!important;box-sizing:border-box;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-card-pane{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;gap:10px!important;padding:0 14px 0 0!important;min-height:0;overflow:visible!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-preview-card .tag-game-card-body{display:block!important;}
+html[data-ui="workbench"] #workspaceCards #autoRecommendHand{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:18px!important;min-height:232px!important;}
+.template-go-icon path{fill:currentColor!important;stroke:none!important;}
+@media(max-width:900px){html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-shell{grid-template-columns:60.8px minmax(0,1fr);gap:8px!important;}html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-card-pane{padding:0 8px 0 0!important;}}

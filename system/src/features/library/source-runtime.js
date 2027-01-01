@@ -1,0 +1,11 @@
+(()=>{'use strict';if(!window.__taggerCoreReady)return;const $=id=>document.getElementById(id);
+// A shared setting rendered as the same switch in both generation headers.
+const inputs=[];function updateFollow(){for(const input of inputs)input.checked=userSettings.followGeneration!==false;}
+function makeFollow(parent,existing){const label=existing||document.createElement('label');label.className='ui-switch generation-follow';label.innerHTML='<span class="ui-switch-label">생성 완료시 이동</span><input type="checkbox" role="switch" aria-label="생성 완료시 이동"><span class="ui-switch-track"><span class="ui-switch-knob"></span></span>';const input=label.querySelector('input');inputs.push(input);input.onchange=()=>{userSettings.followGeneration=input.checked;updateFollow();persistUserSettings();};if(!existing)parent.append(label);return label;}
+const head=$('generatedImageDialog').querySelector('.image-dialog-head'),follow=makeFollow(head);follow.remove();updateFollow();
+// Update just the current character rows, including removal through the selected-tag deck.
+function refreshCharacters(){const selected=new Set((window.__workspaceLayout?.outputTokens()||[]).map(raw=>normalizeTag(window.__tagWeights.decode(raw).tag)));for(const button of $('characterDictionaryViewer').querySelectorAll('.dictionary-result[data-dictionary-tag]')){const active=selected.has(normalizeTag(button.dataset.dictionaryTag));if(button.classList.contains('selected')!==active)button.classList.toggle('selected',active);button.setAttribute('aria-pressed',String(active));}}
+let queued=false;function queue(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;refreshCharacters();});}const render=renderPrompt;renderPrompt=function(){const value=render.apply(this,arguments);queue();updateFollow();return value;};new MutationObserver(queue).observe($('selectedDeckList'),{childList:true,subtree:true});new MutationObserver(queue).observe($('characterDictionaryViewer').querySelector('.character-dictionary-results'),{childList:true,subtree:true});window.__refreshCharacters=refreshCharacters;
+
+for(const id of ['openFolderBtn','newTagDocument']){$(id).classList.add('workspace-tool-button');$(id).classList.remove('active','nav-selected');}
+})();

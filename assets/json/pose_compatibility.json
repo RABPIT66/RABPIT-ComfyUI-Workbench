@@ -1,0 +1,4022 @@
+[
+  {
+    "code": "S110_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S110_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S120_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S130_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S140_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S210_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S220_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S230_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S310_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S310_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S310_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S310_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S320_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S330_A11",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S330_A12",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S330_A13",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S330_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S330_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S330_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S330_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S330_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S330_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S330_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S330_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S330_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S420_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S420_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S420_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S420_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S420_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S420_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S420_A31",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S420_A32",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S420_A33",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S420_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S420_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S420_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S440_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S111_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S112_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S114_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S115_A11",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S115_A12",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S115_A13",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S115_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S115_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S115_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S115_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S115_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S115_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S115_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S115_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S115_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S430_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S430_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S121_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S123_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S124_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S125_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S125_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S126_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S126_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S126_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S126_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A31",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S127_A32",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S127_A33",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S127_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S127_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S129_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S131_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A13",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S131_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S131_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S132_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S133_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S134_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S135_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S135_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S136_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S136_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S136_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S136_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S141_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S141_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S142_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S142_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S143_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S143_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S143_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S143_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S240_A11",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S240_A12",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S240_A13",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S240_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S240_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S240_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S240_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S240_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S240_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S240_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S240_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S240_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S311_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S311_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S311_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S311_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S312_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S312_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S312_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S312_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S331_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S331_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S321_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S321_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S321_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S321_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S321_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S321_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S321_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S321_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S321_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S321_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S321_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S321_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S322_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S410_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "S510_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S510_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S520_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S530_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S530_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S530_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S530_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S540_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S550_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S560_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S570_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S570_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "S570_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "S570_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X250_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X250_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X260_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X260_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X260_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X260_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X110_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X130_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X210_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X211_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X211_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X212_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X212_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X212_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X212_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X220_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X220_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X221_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X221_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X222_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X230_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X230_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X240_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X270_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X280_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X310_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A21",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A22",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A23",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X320_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X330_A11",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A12",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A13",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A21",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A22",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A23",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A31",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A32",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A33",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A41",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A42",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X330_A43",
+    "verdict": "",
+    "compatibility": "unreviewed"
+  },
+  {
+    "code": "X410_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X410_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X410_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X410_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X410_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X410_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X410_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X410_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X410_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X410_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X410_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X410_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X420_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X420_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X420_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X420_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A11",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A12",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A13",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A21",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X430_A22",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X430_A23",
+    "verdict": "x",
+    "compatibility": "호환불가"
+  },
+  {
+    "code": "X430_A31",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A32",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A33",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A41",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A42",
+    "verdict": "p",
+    "compatibility": "ok"
+  },
+  {
+    "code": "X430_A43",
+    "verdict": "p",
+    "compatibility": "ok"
+  }
+]

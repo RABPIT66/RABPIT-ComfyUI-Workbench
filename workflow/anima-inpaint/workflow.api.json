@@ -1,0 +1,480 @@
+{
+  "5": {
+    "inputs": {
+      "clip_name": "qwen_3_06b_base.safetensors",
+      "type": "stable_diffusion",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "CLIP 로드"
+    }
+  },
+  "6": {
+    "inputs": {
+      "vae_name": "qwen_image_vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "VAE 로드"
+    }
+  },
+  "8": {
+    "inputs": {
+      "text": "worst quality, low quality, score_1, score_2, score_3, artist name, watermark, signature, username, lowres, jpeg artifacts, bad anatomy, bad proportions, extra heads, extra arms, extra legs, malformed limbs, disconnected limbs, bad hands, extra fingers, missing fingers, fused fingers, poorly drawn face",
+      "clip": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "네거티브"
+    }
+  },
+  "16": {
+    "inputs": {
+      "samples": [
+        "101",
+        0
+      ],
+      "vae": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE 디코드"
+    }
+  },
+  "17": {
+    "inputs": {
+      "filename_prefix": "inpaint",
+      "images": [
+        "176",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "이미지 저장"
+    }
+  },
+  "54": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "포지티브"
+    }
+  },
+  "101": {
+    "inputs": {
+      "seed": 92202477529815,
+      "steps": 30,
+      "cfg": 5.5,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "109",
+        0
+      ],
+      "positive": [
+        "54",
+        0
+      ],
+      "negative": [
+        "8",
+        0
+      ],
+      "latent_image": [
+        "107",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "102": {
+    "inputs": {
+      "unet_name": "WAI-ANIMAInt8Mxfp8.safetensors",
+      "weight_dtype": "fp8_e4m3fn"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "확산 모델 로드"
+    }
+  },
+  "106": {
+    "inputs": {
+      "pixels": [
+        "169",
+        0
+      ],
+      "vae": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE 인코드"
+    }
+  },
+  "107": {
+    "inputs": {
+      "samples": [
+        "106",
+        0
+      ],
+      "mask": [
+        "129",
+        0
+      ]
+    },
+    "class_type": "SetLatentNoiseMask",
+    "_meta": {
+      "title": "잠재 데이터에 노이즈 마스크 설정"
+    }
+  },
+  "109": {
+    "inputs": {
+      "strength": 0.9,
+      "start_percent": 0,
+      "end_percent": 1,
+      "model": [
+        "102",
+        0
+      ],
+      "model_patch": [
+        "113",
+        0
+      ],
+      "image": [
+        "169",
+        0
+      ],
+      "mask": [
+        "129",
+        0
+      ]
+    },
+    "class_type": "AnimaLLLiteApply",
+    "_meta": {
+      "title": "Anima LLLite 적용"
+    }
+  },
+  "113": {
+    "inputs": {
+      "name": "anima-lllite-inpainting-v2.safetensors"
+    },
+    "class_type": "ModelPatchLoader",
+    "_meta": {
+      "title": "모델 패치 로더"
+    }
+  },
+  "125": {
+    "inputs": {
+      "image": "mask.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "인페인트 마스크 로드"
+    }
+  },
+  "128": {
+    "inputs": {
+      "channel": "red",
+      "image": [
+        "175",
+        0
+      ]
+    },
+    "class_type": "ImageToMask",
+    "_meta": {
+      "title": "이미지를 마스크로 변환"
+    }
+  },
+  "129": {
+    "inputs": {
+      "expand": 2,
+      "tapered_corners": true,
+      "mask": [
+        "128",
+        0
+      ]
+    },
+    "class_type": "GrowMask",
+    "_meta": {
+      "title": "마스크 확장"
+    }
+  },
+  "138": {
+    "inputs": {
+      "image": "source.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "원본 이미지 로드"
+    }
+  },
+  "153": {
+    "inputs": {
+      "crop_region": [
+        "161",
+        0
+      ],
+      "image": [
+        "138",
+        0
+      ]
+    },
+    "class_type": "ImageCropV2",
+    "_meta": {
+      "title": "이미지 자르기"
+    }
+  },
+  "157": {
+    "inputs": {
+      "crop_region": [
+        "161",
+        0
+      ],
+      "image": [
+        "125",
+        0
+      ]
+    },
+    "class_type": "ImageCropV2",
+    "_meta": {
+      "title": "이미지 자르기"
+    }
+  },
+  "158": {
+    "inputs": {
+      "x": [
+        "163",
+        0
+      ],
+      "y": [
+        "164",
+        0
+      ],
+      "resize_source": false,
+      "destination": [
+        "138",
+        0
+      ],
+      "source": [
+        "16",
+        0
+      ]
+    },
+    "class_type": "ImageCompositeMasked",
+    "_meta": {
+      "title": "마스크된 이미지 합성"
+    }
+  },
+  "161": {
+    "inputs": {
+      "x": [
+        "163",
+        0
+      ],
+      "y": [
+        "164",
+        0
+      ],
+      "width": [
+        "165",
+        0
+      ],
+      "height": [
+        "166",
+        0
+      ]
+    },
+    "class_type": "PrimitiveBoundingBox",
+    "_meta": {
+      "title": "바운딩 박스"
+    }
+  },
+  "163": {
+    "inputs": {
+      "value": 700
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "position_x"
+    }
+  },
+  "164": {
+    "inputs": {
+      "value": 500
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "position_y"
+    }
+  },
+  "165": {
+    "inputs": {
+      "value": 1020
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "width"
+    }
+  },
+  "166": {
+    "inputs": {
+      "value": 580
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "height"
+    }
+  },
+  "169": {
+    "inputs": {
+      "switch": [
+        "174",
+        0
+      ],
+      "on_false": [
+        "172",
+        0
+      ],
+      "on_true": [
+        "153",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "스위치"
+    }
+  },
+  "172": {
+    "inputs": {
+      "resize_type": "scale total pixels",
+      "resize_type.megapixels": 0.4,
+      "scale_method": "area",
+      "input": [
+        "138",
+        0
+      ]
+    },
+    "class_type": "ResizeImageMaskNode",
+    "_meta": {
+      "title": "이미지/마스크 크기 조정"
+    }
+  },
+  "173": {
+    "inputs": {
+      "resize_type": "scale total pixels",
+      "resize_type.megapixels": 0.4,
+      "scale_method": "area",
+      "input": [
+        "125",
+        0
+      ]
+    },
+    "class_type": "ResizeImageMaskNode",
+    "_meta": {
+      "title": "이미지/마스크 크기 조정"
+    }
+  },
+  "174": {
+    "inputs": {
+      "value": false
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "crop active"
+    }
+  },
+  "175": {
+    "inputs": {
+      "switch": [
+        "174",
+        0
+      ],
+      "on_false": [
+        "173",
+        0
+      ],
+      "on_true": [
+        "157",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "스위치"
+    }
+  },
+  "176": {
+    "inputs": {
+      "switch": [
+        "174",
+        0
+      ],
+      "on_false": [
+        "177",
+        0
+      ],
+      "on_true": [
+        "158",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "스위치"
+    }
+  },
+  "177": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "width": [
+        "178",
+        0
+      ],
+      "height": [
+        "178",
+        1
+      ],
+      "crop": "disabled",
+      "image": [
+        "16",
+        0
+      ]
+    },
+    "class_type": "ImageScale",
+    "_meta": {
+      "title": "이미지 확대"
+    }
+  },
+  "178": {
+    "inputs": {
+      "image": [
+        "138",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "이미지 크기 가져오기"
+    }
+  }
+}

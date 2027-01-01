@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "uiGraph": "workflow.ui.json",
+  "id": "example-anima-int8-turbo",
+  "name": "ANIMA",
+  "builtin": true,
+  "revision": 1,
+  "seedModes": {
+    "6:seed": "randomize"
+  },
+  "bindings": {
+    "positive": [
+      {
+        "node": "4",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "negative": [
+      {
+        "node": "5",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "output": [
+      {
+        "node": "9",
+        "input": "filename_prefix",
+        "expectedClass": "SaveImage"
+      }
+    ],
+    "width": [
+      {
+        "node": "7",
+        "input": "width",
+        "expectedClass": "EmptyLatentImage"
+      }
+    ],
+    "height": [
+      {
+        "node": "7",
+        "input": "height",
+        "expectedClass": "EmptyLatentImage"
+      }
+    ],
+    "scale": [],
+    "sampler": [
+      {
+        "node": "6",
+        "input": "",
+        "expectedClass": "KSampler"
+      }
+    ],
+    "image": [],
+    "mask": []
+  },
+  "run": {
+    "width": 1024,
+    "height": 1024,
+    "scale": 100,
+    "savePath": "image_temp/0",
+    "sizeOverride": false,
+    "pathOverride": false,
+    "seedPolicy": "template"
+  },
+  "editor": "tags",
+  "adapter": "bindings",
+  "builtinGraphRevision": 3,
+  "graph": "workflow.api.json",
+  "modelNote": "## ANIMA\n\n### 모델 다운로드\n\n#### diffusion_models\n\n- **기본**: [anima-base-v1.0.safetensors](https://huggingface.co/circlestone-labs/Anima/tree/main/split_files/diffusion_models)\n- **터보 / 커뮤니티 선택 프리셋**: `anima-turbo-v1.2.safetensors`, `anima-turbo-v1.2b.safetensors`, [WAI-ANIMAInt8Mxfp8.safetensors](https://civitai.com/models/2758727/wai-anima-int8-mxfp8)\n\n#### text_encoders\n\n- [qwen_3_06b_base.safetensors](https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/text_encoders/qwen_3_06b_base.safetensors)\n\n#### vae\n\n- [qwen_image_vae.safetensors](https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/vae/qwen_image_vae.safetensors)\n\n#### loras (선택 · `turbo lora` 토글 사용 시)\n\n- [anima-turbo-lora-v0.2.safetensors](https://huggingface.co/circlestone-labs/Anima-Official-LoRAs/blob/main/anima-turbo-lora-v0.2.safetensors)\n\n### 모델 저장 위치\n\n```text\nComfyUI/\n└── models/\n    ├── diffusion_models/\n    │   ├── anima-base-v1.0.safetensors\n    │   ├── anima-turbo-v1.2.safetensors        (선택)\n    │   ├── anima-turbo-v1.2b.safetensors       (선택)\n    │   └── WAI-ANIMAInt8Mxfp8.safetensors      (선택)\n    ├── text_encoders/\n    │   └── qwen_3_06b_base.safetensors\n    ├── vae/\n    │   └── qwen_image_vae.safetensors\n    └── loras/\n        └── anima-turbo-lora-v0.2.safetensors   (turbo lora 토글 사용 시)\n```\n\n확산 모델은 `ComfyUI 고급 설정 → 노드 연결`의 **확산 모델 (UNETLoader)** 드롭다운 또는 `더보기`에서 언제든 바꿀 수 있습니다."
+}

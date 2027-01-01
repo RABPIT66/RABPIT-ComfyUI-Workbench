@@ -1,0 +1,21 @@
+
+(()=>{
+'use strict';if(!window.__taggerCoreReady)return;
+const $=id=>document.getElementById(id),api=window.__workflow,presets=[[768,1344],[832,1216],[896,1152],[1024,1024],[1152,896],[1216,832],[1344,768]];
+function nearest(ratio){ratio=Number.isFinite(ratio)&&ratio>0?ratio:1;return presets.reduce((best,p)=>Math.abs(Math.log(ratio/(p[0]/p[1])))<Math.abs(Math.log(ratio/(best[0]/best[1])))?p:best,presets[0]);}
+function valid(p,role){const b=p.bindings[role]?.[0];return !!b?.node&&!!b.input&&typeof p.graph[b.node]?.inputs[b.input]==='number';}
+function apply(p,freeze=false){const r=p.run;const frozen=r.sizeFrozen&&Array.isArray(r.sizeBase)&&presets.some(size=>size[0]===r.sizeBase[0]&&size[1]===r.sizeBase[1]);if(frozen){[r.width,r.height]=r.sizeBase;r.sizeOverride=valid(p,'width')&&valid(p,'height');return;}const modes=['auto',...presets.map(p=>p.join('x'))];if(!modes.includes(r.sizePreset))r.sizePreset=r.sizeOverride?nearest(Number(r.width)/Number(r.height)).join('x'):'auto';if(r.sizeMultiplier>1.5)r.sizeMultiplier=1.5;if(!Number.isFinite(r.sizeMultiplier)||r.sizeMultiplier<.25||r.sizeMultiplier>1.5||!Number.isInteger(r.sizeMultiplier*4))r.sizeMultiplier=1;
+ const size=r.sizePreset==='auto'?nearest(previewImg.naturalWidth/previewImg.naturalHeight):r.sizePreset.split('x').map(Number);[r.width,r.height]=size;r.sizeOverride=valid(p,'width')&&valid(p,'height');if(freeze){r.sizeBase=[...size];r.sizeFrozen=true;}else{delete r.sizeBase;delete r.sizeFrozen;}
+}
+window.__size={apply,nearest,presets:presets.map(size=>[...size])};
+const fields=$('wfWidth').closest('.wf-size-fields'),legacy=document.createElement('div');legacy.className='size-legacy';legacy.hidden=true;legacy.append($('wfWidth'),$('wfHeight'));fields.replaceChildren();fields.innerHTML='<label>이미지 크기<select id="sizePreset" aria-label="이미지 크기"></select></label><label>배율<select id="sizeMultiplier" aria-label="이미지 배율"></select></label><p id="sizeResolved" aria-live="polite"></p>';fields.append(legacy);
+const preset=$('sizePreset'),multiplier=$('sizeMultiplier');for(const [value,label]of [['auto','원본 배율'],...presets.map(p=>[p.join('x'),p.join(' × ')])]){const option=document.createElement('option');option.value=value;option.textContent=label;preset.append(option);}for(let n=1;n<=6;n++){const option=document.createElement('option');option.value=String(n/4);option.textContent='x'+(n/4).toFixed(2);multiplier.append(option);}
+function refresh(){const p=api.current();delete p.run.sizeFrozen;delete p.run.sizeBase;apply(p);const r=p.run,enabled=valid(p,'width')&&valid(p,'height');preset.value=r.sizePreset;multiplier.value=String(r.sizeMultiplier);preset.disabled=multiplier.disabled=!enabled;$('wfWidth').value=r.width;$('wfHeight').value=r.height;$('wfSizeOverride').checked=r.sizeOverride;const s=api.sizes(p);$('sizeResolved').textContent=enabled?r.width+' × '+r.height+'\n→ '+s.width+' × '+s.height:'이미지 너비·높이 노드를 연결하세요.';}
+for(const [el,key]of [[preset,'sizePreset'],[multiplier,'sizeMultiplier']])el.onchange=()=>{api.current().run[key]=el===multiplier?Number(el.value):el.value;delete api.current().run.sizeFrozen;refresh();api.save();};
+window.addEventListener('workflow-profile-updated',refresh);$('wfBindings').addEventListener('change',refresh);new MutationObserver(refresh).observe($('comfyQuick'),{attributes:true,attributeFilter:['hidden']});previewImg.addEventListener('load',refresh);
+// The reference square stays the coordinate system for portrait outputs.
+// Landscape outputs fit inside it vertically, so points share that shorter content rectangle.
+function keypointRect(){const r=exampleImg.getBoundingClientRect(),image=$('exampleGeneratedImage'),landscape=image&&!image.hidden&&image.complete&&image.naturalWidth>image.naturalHeight&&image.naturalHeight>0,factor=landscape?Math.min(1,image.naturalHeight/image.naturalWidth):1;const left=r.left,top=r.top+r.height*(1-factor)/2,width=r.width,height=r.height*factor;return {x:left,y:top,left,top,right:left+width,bottom:top+height,width,height};}
+window.__imageGeometry={keypointRect};$('exampleGeneratedImage').addEventListener('load',()=>window.__example.syncImage());refresh();window.__imageUIViewport.fit();window.__example.syncImage();
+})();
+

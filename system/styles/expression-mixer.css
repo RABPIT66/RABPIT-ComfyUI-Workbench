@@ -1,0 +1,1385 @@
+/* Expression Mixer — Auto-First Left-Canvas Studio + Categorized Moods + Large Full-Face Previews + Stacked Compact Sliders */
+
+html[data-ui="workbench"] #expressionMixerOpenBtn.active {
+  background: linear-gradient(180deg, rgba(32, 108, 152, 0.72), rgba(22, 74, 110, 0.85)) !important;
+  border-color: rgba(88, 208, 255, 0.72) !important;
+  color: #e6f8ff !important;
+}
+
+/* =========================================================================
+   RIGHT DECK: `표정 자동` Toggle (Next to `태그 번역`) + Special `자동 표정` Block (#4)
+   ========================================================================= */
+html[data-ui="workbench"] .selected-deck-head {
+  flex-wrap: wrap !important;
+  row-gap: 4px !important;
+  column-gap: 6px !important;
+}
+html[data-ui="workbench"] .deck-auto-expr-toggle {
+  margin-left: auto !important;
+  white-space: nowrap;
+  gap: 5px !important;
+}
+html[data-ui="workbench"] .deck-auto-expr-toggle .ui-switch-label {
+  font-size: 9.5px !important;
+}
+html[data-ui="workbench"] .deck-auto-expr-toggle .ui-switch-track {
+  width: 25px !important;
+  height: 14px !important;
+  flex: 0 0 25px !important;
+}
+html[data-ui="workbench"] .deck-auto-expr-toggle .ui-switch-knob {
+  width: 10px !important;
+  height: 10px !important;
+}
+html[data-ui="workbench"] .deck-auto-expr-toggle input:checked + .ui-switch-track .ui-switch-knob {
+  left: calc(100% - 12px) !important;
+}
+html[data-ui="workbench"] .deck-auto-expr-toggle.is-on .ui-switch-label {
+  color: #7ef5d8;
+}
+html[data-ui="workbench"] .deck-translation-toggle {
+  margin-left: 0 !important;
+}
+
+/* System Auto-Expression Tag Rows inside #selectedDeckList (⚡ + Emerald Green) */
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.auto-expr-tag-row {
+  border-color: rgba(64, 214, 168, 0.72) !important;
+  background: linear-gradient(90deg, rgba(16, 66, 56, 0.82), rgba(18, 46, 54, 0.72)) !important;
+  box-shadow: inset 0 0 0 1px rgba(110, 245, 206, 0.14), 0 0 8px rgba(46, 204, 158, 0.16);
+}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.auto-expr-tag-row:hover {
+  border-color: #6ef5ce !important;
+  background: linear-gradient(90deg, rgba(20, 82, 68, 0.90), rgba(22, 58, 66, 0.82)) !important;
+}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.auto-expr-tag-row .selected-tag-index {
+  color: #6ee7c4 !important;
+}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.auto-expr-tag-row .selected-tag-name {
+  color: #c7fff0 !important;
+}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.auto-expr-tag-row .auto-expr-bolt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 3px;
+  font-size: 10px;
+  line-height: 1;
+  color: #5ef2c8;
+  text-shadow: 0 0 6px rgba(94, 242, 200, 0.55);
+  flex: none;
+}
+
+/* Main Mood Tag Row in #selectedDeckList — Highlighted Anchor + Top 3 Quick Switcher */
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.mood-main-tag-row {
+  flex-wrap: wrap !important;
+  height: auto !important;
+  min-height: 28px !important;
+  max-height: none !important;
+  padding-top: 3px !important;
+  padding-bottom: 4px !important;
+  border-color: rgba(245, 190, 76, 0.78) !important;
+  box-shadow: inset 2px 0 0 #fbbf24, 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.mood-main-tag-row.auto-expr-tag-row {
+  border-color: rgba(72, 224, 178, 0.88) !important;
+  box-shadow: inset 2px 0 0 #5ef2c8, 0 2px 10px rgba(46, 204, 158, 0.22);
+}
+html[data-ui="workbench"] #selectedDeckList .mood-main-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 13px;
+  padding: 0 4px;
+  margin-right: 4px;
+  border-radius: 3px;
+  background: rgba(251, 191, 36, 0.24);
+  border: 1px solid rgba(251, 191, 36, 0.62);
+  color: #fde68a;
+  font-size: 8.5px;
+  font-weight: 800;
+  line-height: 1;
+  vertical-align: middle;
+}
+html[data-ui="workbench"] #selectedDeckList .auto-expr-tag-row .mood-main-badge {
+  background: rgba(56, 212, 166, 0.24);
+  border-color: rgba(94, 234, 212, 0.65);
+  color: #9fffe8;
+}
+html[data-ui="workbench"] #selectedDeckList .deck-mood-top3 {
+  order: 99 !important;
+  flex: 1 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 3px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(148, 178, 206, 0.16);
+  position: relative;
+  z-index: 3;
+}
+html[data-ui="workbench"] #selectedDeckList .deck-mood-top3-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 30%;
+  min-width: 0;
+  gap: 3px;
+  height: 19px !important;
+  min-height: 19px !important;
+  padding: 0 4px !important;
+  border-radius: 4px !important;
+  border: 1px solid rgba(120, 156, 188, 0.30) !important;
+  background: rgba(14, 24, 36, 0.78) !important;
+  color: #a9c4dc !important;
+  font: 600 9px/1 sans-serif !important;
+  cursor: pointer;
+  overflow: hidden;
+}
+html[data-ui="workbench"] #selectedDeckList .deck-mood-top3-btn b {
+  font-size: 8px;
+  color: #7ea4c4;
+  flex: none;
+}
+html[data-ui="workbench"] #selectedDeckList .deck-mood-top3-btn span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #selectedDeckList .deck-mood-top3-btn:hover {
+  border-color: rgba(126, 214, 255, 0.62) !important;
+  color: #eef7ff !important;
+}
+html[data-ui="workbench"] #selectedDeckList .deck-mood-top3-btn.active {
+  border-color: #fbbf24 !important;
+  background: rgba(138, 92, 18, 0.56) !important;
+  color: #fff6db !important;
+}
+html[data-ui="workbench"] #selectedDeckList .auto-expr-tag-row .deck-mood-top3-btn.active {
+  border-color: #5eead4 !important;
+  background: rgba(20, 96, 80, 0.68) !important;
+  color: #e6fffb !important;
+}
+html[data-ui="workbench"] #selectedDeckList .deck-mood-top3-btn.active b {
+  color: inherit;
+}
+
+/* Mixer Top Main Mood Header + Top 3 Switcher Bar */
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-bar {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 4px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  flex: 0 0 auto !important;
+}
+.expr-mood-bar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.expr-mood-main-badge {
+  font-size: 10px;
+  font-weight: 800;
+  color: #fde68a;
+  letter-spacing: -0.2px;
+}
+.expr-mood-bar-hint {
+  font-size: 9px;
+  color: #7c97b3;
+}
+.expr-top5-bar {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 3px;
+}
+.expr-top5-bar[hidden] {
+  display: none !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-top3-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 23px !important;
+  min-height: 23px !important;
+  padding: 0 4px !important;
+  border-radius: 5px !important;
+  border: 1px solid #2d4156 !important;
+  background: #121c28 !important;
+  color: #a9c3dc !important;
+  font: 600 9px/1 sans-serif !important;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.12s, background 0.12s, color 0.12s;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-top3-btn:hover {
+  border-color: #5ca9e0 !important;
+  background: #1a2d40 !important;
+  color: #eaf6ff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-top3-btn.active {
+  border-color: #5eead4 !important;
+  background: rgba(20, 86, 74, 0.64) !important;
+  color: #e8fffb !important;
+  box-shadow: inset 0 0 0 1px rgba(94, 234, 212, 0.25);
+}
+.expr-top3-rank {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: rgba(120, 160, 196, 0.18);
+  color: #9cc4e4;
+  font-size: 8.5px;
+  font-weight: 800;
+}
+.expr-top3-btn.active .expr-top3-rank {
+  background: rgba(94, 234, 212, 0.28);
+  color: #b8fff2;
+}
+.expr-top3-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+}
+.expr-top3-score {
+  flex: none;
+  font-size: 8.5px;
+  font-variant-numeric: tabular-nums;
+  color: #7ea8c9;
+}
+.expr-top3-btn.active .expr-top3-score {
+  color: #9fffe8;
+}
+
+/* =========================================================================
+   EXACT LEFT-CANVAS-ONLY DRAWER (#imagePane width, 0px overlap on tag area!)
+   ========================================================================= */
+html[data-ui="workbench"] #expressionMixerDrawer {
+  box-sizing: border-box;
+  position: fixed;
+  left: var(--rail-edge, 68px) !important;
+  top: 30px;
+  bottom: 0;
+  width: var(--expr-drawer-width, min(540px, calc(100vw - var(--rail-edge, 68px)))) !important;
+  max-width: var(--expr-drawer-width, min(540px, calc(100vw - var(--rail-edge, 68px)))) !important;
+  z-index: 62;
+  display: none;
+  flex-direction: column;
+  background: #131b24;
+  color: #dce8f5;
+  border-right: 1px solid #30445b;
+  box-shadow: 8px 0 24px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+html[data-ui="workbench"] #expressionMixerDrawer.open {
+  display: flex;
+  animation: lora-slide 0.16s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-ui="workbench"] #expressionMixerDrawer.open {
+    animation: none;
+  }
+}
+
+/* Header with 2 Tabs: 자동 표정 | 수동 표정 */
+.expr-head {
+  flex: 0 0 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 0 9px;
+  background: linear-gradient(180deg, #1b2736, #141d28);
+  border-bottom: 1px solid #2a3b50;
+}
+.expr-head-title {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #c5f0ff;
+  white-space: nowrap;
+}
+
+.expr-mode-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 7px;
+  background: #0d141d;
+  border: 1px solid #2a3c50;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mode-tab {
+  height: 23px;
+  padding: 0 10px;
+  border-radius: 5px;
+  border: 1px solid transparent !important;
+  background: transparent !important;
+  color: #87a0ba !important;
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mode-tab[data-tab="auto"].active {
+  background: rgba(24, 92, 142, 0.72) !important;
+  border-color: rgba(88, 206, 255, 0.72) !important;
+  color: #eefaff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mode-tab[data-tab="manual"].active {
+  background: rgba(164, 96, 16, 0.65) !important;
+  border-color: rgba(251, 191, 36, 0.78) !important;
+  color: #fff6dc !important;
+}
+
+.expr-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 23px;
+  min-width: 23px;
+  padding: 0 6px;
+  border-radius: 5px;
+  border: 1px solid #35485e !important;
+  background: #1b2634 !important;
+  color: #c8def5 !important;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-icon-btn:hover {
+  background: #25364a !important;
+  border-color: #5b82ab !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-icon-btn.close {
+  font-size: 14px;
+  color: #f4b4b0 !important;
+}
+
+/* Main Body */
+.expr-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 8px 9px;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+/* =========================================================================
+   TOP MOOD BAR: Single Categorized Mood Picker (NO - / 중 / + buttons!) (#1)
+   ========================================================================= */
+.expr-mood-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  flex-shrink: 0;
+}
+.expr-mood-picker {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-trigger {
+  width: 100%;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 7px;
+  border: 1px solid #32465c !important;
+  background: #101721 !important;
+  color: #cfe3f8 !important;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-trigger:hover {
+  background: #172333 !important;
+  border-color: #5787b8 !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-trigger.active {
+  border-color: rgba(88, 198, 255, 0.72) !important;
+  background: rgba(22, 68, 110, 0.52) !important;
+  color: #f2faff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-trigger.is-lift {
+  border-color: rgba(74, 214, 174, 0.72) !important;
+  background: rgba(18, 72, 62, 0.48) !important;
+  color: #e6fff7 !important;
+}
+.expr-mood-trigger-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow: hidden;
+}
+.expr-mood-trigger-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.expr-lift-badge {
+  flex: 0 0 auto;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(56, 212, 166, 0.22);
+  color: #7ef5cf;
+  border: 1px solid rgba(74, 214, 174, 0.5);
+}
+.expr-lift-badge:empty {
+  display: none;
+}
+.expr-mood-caret {
+  flex: 0 0 auto;
+  font-size: 10px;
+  color: #8cb6dc;
+  transition: transform 0.14s ease;
+}
+.expr-mood-picker.menu-open .expr-mood-caret {
+  transform: rotate(180deg);
+}
+
+/* Categorized Mood Dropdown (9 Categories, Individual Mood Items — NO -/중/+!) */
+.expr-mood-dropdown {
+  position: absolute;
+  top: 34px;
+  left: 0;
+  right: 0;
+  max-height: 460px;
+  overflow-y: auto;
+  z-index: 48;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 8px;
+  background: #131c28;
+  border: 1px solid #3f6082;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.78);
+  scrollbar-width: thin;
+}
+.expr-mood-picker.menu-open .expr-mood-dropdown {
+  display: flex;
+}
+
+.expr-mood-dd-top {
+  display: flex;
+  gap: 4px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #26384c;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-dd-topbtn {
+  flex: 1 1 0;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 5px;
+  border: 1px solid #2e4258 !important;
+  background: #101721 !important;
+  color: #b7d0e8 !important;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-dd-topbtn:hover {
+  border-color: #5b93c4 !important;
+  color: #ffffff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-dd-topbtn.active {
+  background: rgba(20, 82, 74, 0.72) !important;
+  border-color: #5eead4 !important;
+  color: #e6fffb !important;
+}
+
+.expr-mood-cat {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 4px 5px;
+  border-radius: 6px;
+  background: rgba(20, 30, 44, 0.72);
+  border: 1px solid #223244;
+}
+.expr-mood-cat-title {
+  font-size: 9.5px;
+  font-weight: 800;
+  color: #7eb4de;
+  letter-spacing: -0.1px;
+  padding: 0 2px;
+}
+.expr-mood-cat-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.expr-mood-item-wrap {
+  display: inline-flex;
+  align-items: stretch;
+  border-radius: 5px;
+  overflow: hidden;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-item-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 23px;
+  padding: 0 7px;
+  border-radius: 5px 0 0 5px !important;
+  border: 1px solid #2d4056 !important;
+  border-right: none !important;
+  background: #101721 !important;
+  color: #cce0f4 !important;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-item-btn:hover {
+  background: #1c2c40 !important;
+  border-color: #5ea0d6 !important;
+  color: #ffffff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-item-btn.active {
+  background: #1f68a6 !important;
+  border-color: #6bd4ff !important;
+  color: #ffffff !important;
+  font-weight: 700;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-add-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  min-width: 20px;
+  height: 23px;
+  padding: 0 !important;
+  border-radius: 0 5px 5px 0 !important;
+  border: 1px solid #2d4056 !important;
+  background: #141e2b !important;
+  color: #8cb2d4 !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  cursor: pointer;
+  line-height: 1;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-add-btn:hover {
+  background: #20344c !important;
+  border-color: #5ea0d6 !important;
+  color: #ffffff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mood-add-btn.is-manual {
+  background: rgba(164, 112, 34, 0.56) !important;
+  border-color: #f59e0b !important;
+  color: #fef3c7 !important;
+}
+.expr-mood-item-lift {
+  font-size: 9px;
+  font-weight: 800;
+  color: #6ee7c0;
+}
+.expr-mood-item-lift:empty {
+  display: none;
+}
+
+/* Manual Multi-Mood Chips Row (shown below dropdown whenever user has 1+ manual mood tags) */
+.expr-manual-moods-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 1px 0;
+}
+.expr-manual-moods-bar[hidden] {
+  display: none !important;
+}
+.expr-manual-moods-lbl {
+  font-size: 9.5px;
+  font-weight: 800;
+  color: #eab676;
+  letter-spacing: -0.1px;
+  padding-right: 2px;
+}
+.expr-manual-mood-chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(217, 161, 93, 0.48);
+  background: rgba(120, 78, 28, 0.28);
+  overflow: hidden;
+}
+.expr-manual-mood-chip.is-focus {
+  border-color: #fbbf24;
+  background: rgba(160, 102, 24, 0.46);
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-manual-mood-name {
+  height: 19px !important;
+  min-height: 19px !important;
+  padding: 0 5px 0 7px !important;
+  border: none !important;
+  background: transparent !important;
+  color: #fde6bd !important;
+  font-size: 9.5px !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-manual-mood-rm {
+  height: 19px !important;
+  min-height: 19px !important;
+  padding: 0 6px 0 3px !important;
+  border: none !important;
+  background: transparent !important;
+  color: #e6b87a !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  cursor: pointer;
+  line-height: 1;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-manual-mood-rm:hover {
+  color: #ff9c9c !important;
+}
+
+/* =========================================================================
+   MAIN STAGE:
+     - Wide (>=440px): 2-col (Left: Canvas + Compact Stacked Sliders | Right: Tall Full-Height Visual Combos!)
+     - Narrow (320px~439px): Vertical (Top: Sleek Canvas | Middle: Tall Expanded 2-Col Large Face Cards | Bottom: Compact Stacked Sliders!)
+   ========================================================================= */
+.expr-main-area {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(198px, 0.88fr) minmax(228px, 1.12fr);
+  gap: 8px;
+  align-items: stretch;
+}
+.expr-left-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Hero Canvas Card */
+.expr-hero-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px;
+  border-radius: 10px;
+  background: radial-gradient(circle at 50% 42%, rgba(36, 64, 92, 0.54), #0e151e 78%);
+  border: 1.5px solid rgba(72, 206, 255, 0.36);
+  min-width: 0;
+  flex: 0 0 auto;
+}
+#expressionMixerDrawer.tab-manual .expr-hero-center {
+  background: radial-gradient(circle at 50% 42%, rgba(86, 58, 22, 0.42), #12141a 78%);
+  border-color: rgba(251, 191, 36, 0.56);
+}
+
+.expr-canvas-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 214px;
+  aspect-ratio: 1 / 1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(118, 178, 228, 0.44);
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.42);
+  user-select: none;
+  flex-shrink: 0;
+}
+#expressionMixerDrawer.tab-manual .expr-canvas-wrap {
+  border-color: rgba(251, 191, 36, 0.52);
+}
+
+.expr-canvas-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.expr-chibi-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+  transition: opacity 0.08s ease;
+}
+.expr-chibi-layer.layer-base { z-index: 1; transition: none; }
+.expr-chibi-layer.layer-skin-shade { z-index: 2; mix-blend-mode: multiply; }
+.expr-chibi-layer.layer-skin-blush { z-index: 3; mix-blend-mode: multiply; }
+.expr-chibi-layer.layer-mouth { z-index: 4; transition: none; }
+.expr-chibi-layer.layer-brow { z-index: 5; transition: none; }
+.expr-chibi-layer.layer-detail { z-index: 6; }
+.expr-chibi-layer.layer-tears { z-index: 7; }
+.expr-chibi-layer.layer-sweat { z-index: 8; }
+.expr-chibi-layer.layer-breath { z-index: 9; }
+.expr-chibi-layer.layer-motion { z-index: 10; }
+.expr-chibi-layer.is-empty { opacity: 0 !important; }
+
+.expr-chibi-fx-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Active Effects Overlay (Top-Left of Canvas) */
+.expr-canvas-fx-overlay {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  max-width: 100px;
+  max-height: 136px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.expr-canvas-fx-overlay::-webkit-scrollbar {
+  display: none;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-fx-vitem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  max-width: 98px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  border: 1px solid rgba(92, 210, 145, 0.72) !important;
+  background: rgba(16, 46, 32, 0.78) !important;
+  backdrop-filter: blur(5px);
+  color: #e4ffef !important;
+  font-size: 8.5px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-fx-vitem.manual {
+  border-color: rgba(240, 178, 88, 0.8) !important;
+  background: rgba(58, 36, 14, 0.8) !important;
+  color: #fff3de !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-fx-vitem.muted {
+  border-color: rgba(120, 140, 162, 0.55) !important;
+  background: rgba(22, 30, 40, 0.64) !important;
+  color: #a4b5c8 !important;
+  text-decoration: line-through;
+}
+.expr-fx-vitem-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.expr-fx-vitem-x {
+  flex: 0 0 auto;
+  font-size: 9.5px;
+  opacity: 0.85;
+}
+
+.expr-hero-caption {
+  width: 100%;
+  height: 16px;
+  line-height: 16px;
+  text-align: center;
+  font-size: 10px;
+  color: #9bb8d4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.expr-hero-caption b {
+  color: #e4f6ff;
+  font-weight: 700;
+}
+#expressionMixerDrawer.tab-manual .expr-hero-caption b {
+  color: #fde68a;
+}
+
+/* =========================================================================
+   RIGHT / EXPANDED VISUAL COMBOS PANEL (#2: Larger Full-Face Cards, Extended Downward!)
+   ========================================================================= */
+.expr-right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 7px;
+  border-radius: 10px;
+  background: #17202c;
+  border: 1px solid #28384c;
+  min-width: 0;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+.expr-part-steppers {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 6px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid rgba(72, 168, 224, 0.24);
+}
+.expr-part-step-row {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  align-items: center;
+  gap: 7px;
+  height: 22px;
+}
+.expr-slider-name.is-part {
+  color: #8cc4eb;
+}
+.expr-inline-stepper {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+  height: 22px;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-step-arrow {
+  flex: 0 0 22px;
+  height: 22px;
+  padding: 0;
+  border-radius: 5px;
+  border: 1px solid #30475e !important;
+  background: #142230 !important;
+  color: #a5cbe8 !important;
+  font-size: 9px;
+  line-height: 1;
+  cursor: pointer;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-step-arrow:hover {
+  background: #1f3952 !important;
+  border-color: #5ca9e0 !important;
+  color: #ffffff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-step-val {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 5px;
+  border: 1px solid #2b3f54 !important;
+  background: #0f1822 !important;
+  color: #cfe3f6 !important;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-step-val.active {
+  border-color: #4db4f0 !important;
+  background: rgba(29, 86, 134, 0.48) !important;
+  color: #ffffff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-step-val.is-auto {
+  border-color: rgba(74, 214, 174, 0.72) !important;
+  background: rgba(18, 72, 60, 0.58) !important;
+  color: #a8ffea !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-slider-val-btn.is-auto {
+  border-color: rgba(74, 214, 174, 0.72) !important;
+  background: rgba(18, 72, 60, 0.62) !important;
+  color: #a8ffea !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-range.is-auto {
+  accent-color: #3ee0b2;
+}
+
+.expr-col-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  height: 18px;
+  border-bottom: 1px solid #243345;
+  padding-bottom: 4px;
+  flex-shrink: 0;
+}
+.expr-col-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #8cc4eb;
+}
+#expressionMixerDrawer.tab-manual .expr-col-badge {
+  color: #fcd34d;
+}
+.expr-col-meta {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: #7c97b3;
+}
+
+.expr-tab-pane {
+  display: none;
+  flex: 1 1 auto;
+  min-height: 0;
+  flex-direction: column;
+}
+#expressionMixerDrawer.tab-auto .expr-tab-pane[data-pane="auto"] {
+  display: flex;
+}
+#expressionMixerDrawer.tab-manual .expr-tab-pane[data-pane="manual"] {
+  display: flex;
+}
+
+/* LARGE 2-Column Visual Face Grid — Mouth 100% Unclipped, Tall Scrollable Area! (#2) */
+.expr-rec-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 132px;
+  align-content: start;
+  gap: 6px;
+  overflow-y: auto;
+  padding-right: 2px;
+  scrollbar-width: thin;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-rec-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 132px;
+  padding: 2px;
+  border-radius: 8px;
+  border: 1.5px solid #2b3d52 !important;
+  background: #101720 !important;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.1s, transform 0.1s, box-shadow 0.1s;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-rec-card:hover {
+  border-color: #5ca9e0 !important;
+  transform: translateY(-1px);
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-rec-card.active {
+  border-color: #5cc8ff !important;
+  box-shadow: 0 0 0 1px rgba(92, 200, 255, 0.55), 0 3px 10px rgba(36, 130, 198, 0.35);
+}
+
+.expr-rec-thumb {
+  position: relative;
+  width: 100%;
+  height: 110px;
+  flex: 0 0 110px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #ffffff;
+  pointer-events: none;
+}
+.expr-rec-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Full face framing from eyebrows through chin: 100% of mouth visible, NEVER clipped! */
+  transform: scale(1.1);
+  transform-origin: 50% 80%;
+  display: block;
+}
+.expr-rec-img.layer-base { z-index: 1; }
+.expr-rec-img.layer-skin-shade { z-index: 2; mix-blend-mode: multiply; }
+.expr-rec-img.layer-blush { z-index: 3; mix-blend-mode: multiply; }
+.expr-rec-img.layer-mouth { z-index: 4; }
+.expr-rec-img.layer-brow { z-index: 5; }
+.expr-rec-img.layer-detail { z-index: 6; }
+.expr-rec-img.layer-tears { z-index: 7; }
+.expr-rec-img.layer-sweat { z-index: 8; }
+.expr-rec-img.layer-breath { z-index: 9; }
+.expr-rec-img.layer-motion { z-index: 10; }
+
+.expr-rec-rank {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  z-index: 5;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(13, 21, 32, 0.74);
+  color: #cbe6ff;
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 15px;
+  text-align: center;
+}
+.expr-rec-card.active .expr-rec-rank {
+  background: #1f7cc4;
+  color: #ffffff;
+}
+.expr-rec-cap {
+  height: 16px;
+  flex: 0 0 16px;
+  line-height: 16px;
+  padding: 0 3px;
+  font-size: 9px;
+  font-weight: 600;
+  color: #9ab6d1;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.expr-rec-card.active .expr-rec-cap {
+  color: #bfeaff;
+  font-weight: 700;
+}
+
+/* MANUAL TAB: Clean User Part Steppers */
+.expr-manual-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 6px 2px 2px;
+  flex: 1 1 auto;
+}
+.expr-m-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.expr-m-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 700;
+  color: #fcd34d;
+}
+.expr-m-sub {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: #8f9eb0;
+}
+.expr-m-stepper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 29px;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-m-arrow {
+  flex: 0 0 26px;
+  height: 29px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid rgba(245, 158, 11, 0.5) !important;
+  background: rgba(56, 38, 14, 0.72) !important;
+  color: #fde68a !important;
+  font-size: 10px;
+  cursor: pointer;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-m-arrow:hover {
+  background: rgba(168, 98, 14, 0.85) !important;
+  border-color: #fcd34d !important;
+  color: #ffffff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-m-val {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 29px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(245, 158, 11, 0.44) !important;
+  background: #11151d !important;
+  color: #f5ebd6 !important;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-m-val.active {
+  border-color: #fbbf24 !important;
+  background: rgba(140, 82, 12, 0.52) !important;
+  color: #ffffff !important;
+}
+.expr-manual-note {
+  margin-top: auto;
+  font-size: 9.5px;
+  line-height: 1.45;
+  color: #8d9cad;
+  padding-top: 6px;
+  border-top: 1px solid #2a3340;
+}
+
+/* =========================================================================
+   COMPACT VERTICALLY STACKED SLIDERS (#3: Slim 22px inline rows stacked vertically!)
+   ========================================================================= */
+.expr-fx-dock {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 7px 8px;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #16202c, #121a24);
+  border: 1px solid rgba(68, 178, 232, 0.24);
+  flex-shrink: 0;
+}
+
+.expr-slider-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.expr-slider-row {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) 36px;
+  align-items: center;
+  gap: 7px;
+  height: 21px;
+}
+.expr-slider-name {
+  font-size: 10px;
+  font-weight: 700;
+  color: #8ca7c2;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-slider-val-btn {
+  height: 19px;
+  padding: 0 4px;
+  border-radius: 4px;
+  border: 1px solid #29394d !important;
+  background: #101720 !important;
+  color: #7d96b0 !important;
+  font-size: 9.5px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-slider-val-btn.active {
+  border-color: rgba(88, 200, 255, 0.65) !important;
+  background: rgba(24, 78, 124, 0.55) !important;
+  color: #9ce6ff !important;
+}
+
+html[data-ui="workbench"] #expressionMixerDrawer input[type="range"].expr-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 14px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+html[data-ui="workbench"] #expressionMixerDrawer input[type="range"].expr-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: #253447;
+}
+html[data-ui="workbench"] #expressionMixerDrawer input[type="range"].expr-range.active::-webkit-slider-runnable-track {
+  background: linear-gradient(90deg, #246da8, #4ec6ff);
+}
+html[data-ui="workbench"] #expressionMixerDrawer input[type="range"].expr-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: #cde8ff;
+  border: 2px solid #2478b8;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Collapsible Extra Effects Section */
+.expr-extra-details {
+  border-top: 1px solid #233245;
+  padding-top: 4px;
+}
+.expr-extra-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #7d98b4;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  padding: 1px 2px;
+}
+.expr-extra-summary::-webkit-details-marker {
+  display: none;
+}
+.expr-extra-summary:hover {
+  color: #cde6ff;
+}
+.expr-extra-summary-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.expr-extra-caret {
+  display: inline-block;
+  font-size: 8.5px;
+  transition: transform 0.14s ease;
+}
+.expr-extra-details[open] .expr-extra-caret {
+  transform: rotate(90deg);
+}
+.expr-extra-count {
+  font-size: 8.5px;
+  font-weight: 800;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: rgba(240, 178, 88, 0.22);
+  color: #fcd34d;
+}
+.expr-extra-count:empty {
+  display: none;
+}
+
+.expr-extra-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 5px;
+}
+.expr-extra-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.expr-extra-bar-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: #748fa9;
+  min-width: 28px;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mini-chip {
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #2f4054 !important;
+  background: #141d28 !important;
+  color: #9bb4cd !important;
+  font-size: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mini-chip:hover:not(:disabled) {
+  border-color: #5584b3 !important;
+  color: #e4f4ff !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mini-chip:disabled {
+  opacity: 0.34;
+  cursor: not-allowed;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mini-chip.on {
+  border-color: rgba(226, 166, 86, 0.76) !important;
+  background: rgba(124, 84, 34, 0.48) !important;
+  color: #fff0d8 !important;
+}
+html[data-ui="workbench"] #expressionMixerDrawer .expr-mini-chip.auto-on {
+  border-color: rgba(92, 188, 132, 0.72) !important;
+  background: rgba(38, 108, 70, 0.48) !important;
+  color: #e0ffed !important;
+}
+
+/* =========================================================================
+   NARROW #imagePane MODE (320px~439px):
+     - Sleek Hero Canvas on Top (152px)
+     - Tall Expanded 2-Col LARGE Face Thumbnails in Middle (flex: 1 -> fills ~390px!)
+     - Ultra-Compact Vertically Stacked Sliders at Bottom (~118px)
+   ========================================================================= */
+#expressionMixerDrawer.is-narrow .expr-head {
+  padding: 0 7px;
+  gap: 4px;
+}
+#expressionMixerDrawer.is-narrow .expr-head-title {
+  font-size: 11px;
+}
+#expressionMixerDrawer.is-narrow .expr-mode-tab {
+  padding: 0 8px;
+  font-size: 10px;
+}
+#expressionMixerDrawer.is-narrow .expr-body {
+  gap: 6px;
+  padding: 7px 8px;
+}
+#expressionMixerDrawer.is-narrow .expr-main-area {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+#expressionMixerDrawer.is-narrow .expr-left-stack {
+  display: contents;
+}
+#expressionMixerDrawer.is-narrow .expr-hero-center {
+  order: 1;
+  padding: 5px;
+  gap: 3px;
+}
+#expressionMixerDrawer.is-narrow .expr-canvas-wrap {
+  width: 154px;
+  max-width: 154px;
+  height: 154px;
+}
+#expressionMixerDrawer.is-narrow .expr-right-panel {
+  order: 2;
+  flex: 1 1 auto;
+  min-height: 240px;
+  padding: 6px;
+  gap: 5px;
+}
+#expressionMixerDrawer.is-narrow .expr-fx-dock {
+  order: 3;
+  padding: 6px 8px;
+}
+#expressionMixerDrawer.is-narrow .expr-rec-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 132px;
+  gap: 6px;
+}
+#expressionMixerDrawer.is-narrow .expr-rec-card {
+  height: 132px;
+}
+#expressionMixerDrawer.is-narrow .expr-rec-thumb {
+  height: 110px;
+  flex: 0 0 110px;
+}

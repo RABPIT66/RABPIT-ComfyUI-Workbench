@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(__dirname,'../src/features/generation/wd-batch-model.js'),'utf8'),c);
+const parse=text=>String(text||'').split(/[,\n]+/).map(s=>s.trim()).filter(Boolean),decode=raw=>{const m=raw.match(/^\((.*):([\d.]+)\)$/);return {tag:m?m[1]:raw};},normalize=t=>t.toLowerCase().replace(/_/g,' ').replace(/\s+/g,' ').trim();
+const model=c.window.TaggerWDBatchModel.create({parse,decode,normalize});
+const result={text:'ignored',scores:[{tag:'blue_hair',score:.8},{tag:'watermark',score:.99},{tag:'solo',score:.9},{tag:'hidden',score:.2}]};
+assert.deepEqual([...model.compose(result,{prefix:'(best_quality:1.2), solo',exclude:'watermark\nblue hair'})],['(best_quality:1.2)','solo']);
+assert.deepEqual([...model.compose(result,{prefix:'solo, best_quality',exclude:'best quality',threshold:.85})],['solo','watermark']);
+assert([...model.compose(result,{threshold:.1})].includes('hidden'));
+assert.deepEqual([...model.compose({text:'solo, solo, smile'},{exclude:'SOLO'})],['smile']);
+assert.equal(model.key('(blue_hair:1.3)'),model.key('blue hair'));
+console.log('PASS prefix order and weights, exclusions, underscore/space matching, score filtering, deduplication and legacy result fallback');

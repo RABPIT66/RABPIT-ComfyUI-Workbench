@@ -1,0 +1,36 @@
+/* Attached tabs, using the application's existing dark panel colours. */
+html[data-ui="workbench"] .panel-tabs{display:flex!important;align-items:flex-end!important;gap:2px!important;min-height:0!important;height:29px!important;padding:3px 5px 0!important;border:0!important;border-bottom:1px solid #43536a!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;box-sizing:border-box!important;overflow:visible!important;}
+html[data-ui="workbench"] .panel-tabs>button{position:relative;bottom:-1px;flex:1;min-height:22px!important;height:22px!important;line-height:14px!important;padding:1px 6px!important;border:1px solid #43536a!important;border-radius:4px 4px 0 0!important;background:#151d29!important;color:#8395af!important;font-size:10px!important;box-shadow:none!important;white-space:nowrap;}
+html[data-ui="workbench"] .panel-tabs>button:is(.active,[aria-selected=true],[aria-pressed=true]){background:#205e93!important;border-color:#458bc1!important;border-bottom-color:#205e93!important;color:#e5f3ff!important;box-shadow:none!important;z-index:1;}
+html[data-ui="workbench"] .ip-work-tabs.panel-tabs{width:220px;height:29px!important;}
+html[data-ui="workbench"] .selected-deck-sort.panel-tabs{height:28px!important;margin-bottom:8px;}
+html[data-ui="workbench"] .selected-deck-sort.panel-tabs>button{font-size:9px!important;padding-inline:3px!important;}
+html[data-ui="workbench"] .prompt-pane{grid-template-rows:29px minmax(0,1fr) 140px!important;}
+html[data-ui="workbench"] .prompt-pane:has(>#generatedImageSection.gallery-collapsed){grid-template-rows:29px minmax(0,1fr) 27px!important;}
+/* Detail cards are laid out at their display scale rather than enlarged compositor bitmaps. */
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-scale{transform:none!important;zoom:var(--detail-main-scale);}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-related-card{transform:none!important;zoom:var(--detail-tile-scale);}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-game-card{filter:none!important;transition:none!important;opacity:1!important;--card-ui-scale:1!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-game-card-desc{filter:none!important;text-shadow:none!important;}
+.load-progress-box{padding:24px 32px;display:flex;flex-direction:column;gap:12px;align-items:center;background:#192735;border:1px solid #405569;border-radius:8px;color:#c9dce9;font:13px/1.5 sans-serif;}
+.load-progress-box b{font-size:28px;font-variant-numeric:tabular-nums;}.load-progress-box progress{width:220px;height:7px;accent-color:#6ab6dd;}
+#loadProgress{position:fixed;inset:0;display:grid;place-items:center;background:#10192399;z-index:200000;pointer-events:auto;}#loadProgress[hidden]{display:none!important;}
+.template-more{grid-column:1/-1;min-height:32px;}.tag-description-emphasis{font-weight:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;}
+
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-related-card:is(:hover,:active){transform:none!important;}
+.tag-card-detail-description-text strong .tag-description-reference{font-weight:inherit;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-game-card-art-placeholder{transition:none!important;}
+html[data-ui="workbench"] .ip-work-tabs.panel-tabs #ipPoseTab[aria-selected=true]{background:#205e93!important;border-color:#458bc1!important;border-bottom-color:#205e93!important;color:#e5f3ff!important;box-shadow:none!important;}
+html[data-ui="workbench"] #examplePane>.example-head{padding-top:4px!important;padding-bottom:0!important;min-height:30px!important;}
+html[data-ui="workbench"] #examplePane .example-head-main{align-self:stretch;display:flex;align-items:flex-end;}
+/* Retain the original 1100px breakpoint; replace its stacked canvas with a full-height tag workspace. */
+@media(max-width:1100px){
+ html[data-ui="workbench"] #workspaceDictionary .dictionary-section{min-width:0!important;}
+ html[data-ui="workbench"] #workspaceDictionary #categoryRecommendTags{min-width:0!important;overflow-x:auto!important;}
+ html[data-ui="workbench"] #workspaceDictionary #categoryRecommendTags .card-browser-grid{grid-template-columns:repeat(var(--card-columns,4),minmax(0,1fr))!important;gap:8px!important;width:100%!important;min-width:98.4px!important;}
+ html[data-ui="workbench"] #workspaceDictionary .card-browser-grid>.tag-game-card{zoom:var(--card-four-scale,1)!important;--card-ui-scale:1!important;justify-self:center;}
+}
+
+html[data-ui="workbench"] .ip-work-tabs.panel-tabs #ipInpaintTab[aria-selected=true]{background:#985326!important;border-color:#c38049!important;border-bottom-color:#985326!important;color:#fff0e2!important;box-shadow:none!important}
+html[data-ui="workbench"] #quickSettingsTabs{flex:none;padding-inline:8px!important}
+html[data-ui="workbench"] #quickSettingsTabs>#quickInpaintTab[aria-selected=true]{background:#985326!important;border-color:#c38049!important;border-bottom-color:#985326!important;color:#fff0e2!important}

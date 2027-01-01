@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "path": "anima-t2i/config.json",
+      "enabled": true
+    },
+    {
+      "path": "anima-inpaint/config.json",
+      "enabled": true
+    },
+    {
+      "path": "anima-ref/config.json",
+      "enabled": true
+    },
+    {
+      "path": "moss-layout/config.json",
+      "enabled": true
+    }
+  ]
+}

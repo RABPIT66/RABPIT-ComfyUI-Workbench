@@ -1,0 +1,12 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const window={__taggerCoreReady:true};
+vm.runInNewContext(fs.readFileSync('system/src/features/recommendations/tag-card-game-engine.js','utf8'),{window});
+const game=new window.TagCardGameEngine(1);
+const target={tag:'standing',norm:'standing'};
+const draw=()=>game.redraw(({isBlocked,drawNumber})=>isBlocked(target.norm)?{tag:'filler '+drawNumber,norm:'filler '+drawNumber}:target,()=>false)[0].norm;
+assert.equal(draw(),'standing');
+for(let i=0;i<10;i++)assert.notEqual(draw(),'standing');
+assert.equal(draw(),'standing');
+for(let i=0;i<15;i++)assert.notEqual(draw(),'standing');
+assert.equal(draw(),'standing');
+console.log('PASS first discard blocks 10 consecutive draws, second blocks 15');

@@ -1,0 +1,12 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const source=fs.readFileSync(path.join(__dirname,'../src/features/generation/workflow-runtime.js'),'utf8');
+const helpers=source.slice(source.indexOf('function repairSavedInpaintModelNames('),source.indexOf('function initializeRun('));
+const switchMethod=source.slice(source.indexOf('switchWorkspace(name,profile){'),source.indexOf(',save,capture,build'));
+const broken='anima-lllite-inpainting-.safetensors',correct='anima-lllite-inpainting-v2.safetensors';
+for(const fromSettings of [true,false]){
+ const profile={id:'inpaint-default',graph:{113:{class_type:'ModelPatchLoader',inputs:{name:broken}},114:{class_type:'ModelPatchLoader',inputs:{name:'custom-patch.safetensors'}},115:{class_type:'CLIPTextEncode',inputs:{name:broken}}},ui:{nodes:[{type:'ModelPatchLoader',widgets_values:[broken,0.7]}]},run:{cfg:1.2}};
+ const saved={active:profile.id,profiles:[profile]},disk={'tagger.inpaint.workflowInpaintState':JSON.stringify(saved)};
+ const context=vm.createContext({assert,JSON,broken,correct,settingsValue:fromSettings?saved:null,disk});
+ vm.runInContext(`let workspace='pose',poseState=null,state={profiles:[]},writes=0;const userSettings={inpaintProfiles:settingsValue},clone=x=>JSON.parse(JSON.stringify(x)),storeKey='tagger.workflow',workspaceKey=()=>workspace==='inpaint'?'tagger.inpaint.workflowInpaintState':storeKey;const TaggerStore={getItem:k=>disk[k]};function save(){writes++;userSettings[workspace==='inpaint'?'inpaintProfiles':'workflowProfiles']=clone(state);disk[workspaceKey()]=JSON.stringify(state);}function initializeRun(){}function render(){};${helpers};const api={${switchMethod}};api.switchWorkspace('inpaint',{id:'fresh',graph:{}});assert.equal(state.profiles[0].graph[113].inputs.name,correct);assert.equal(state.profiles[0].ui.nodes[0].widgets_values[0],correct);assert.equal(state.profiles[0].graph[114].inputs.name,'custom-patch.safetensors');assert.equal(state.profiles[0].graph[115].inputs.name,broken);assert.equal(state.profiles[0].run.cfg,1.2);assert.equal(JSON.parse(disk[workspaceKey()]).profiles[0].graph[113].inputs.name,correct);assert.equal(userSettings.inpaintProfiles.profiles[0].graph[113].inputs.name,correct);assert.equal(writes,1);restoreSavedInpaintModelNames();assert.equal(writes,1);`,context);
+}
+console.log('PASS saved settings and disk fallback repaired on actual workspace switch, persisted, idempotent; custom models preserved');

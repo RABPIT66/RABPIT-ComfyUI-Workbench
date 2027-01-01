@@ -1,0 +1,828 @@
+
+
+  /* Stronger hover feedback across dictionary / assembly / prompt / recommendation chips. */
+  .tag-chip,
+  .assembly-chip,
+  .auto-tag-chip,
+  .recommend-chip,
+  .tag-search-chip {
+    transition: background-color .12s ease, border-color .12s ease, color .12s ease,
+                box-shadow .12s ease, transform .12s ease, filter .12s ease !important;
+  }
+  .tag-chip:hover,
+  .assembly-chip:hover,
+  .auto-tag-chip:hover,
+  .recommend-chip:hover,
+  .tag-search-chip:hover {
+    filter: brightness(1.24) saturate(1.10) !important;
+    transform: translateY(-1px);
+    border-color: rgba(155, 184, 226, .78) !important;
+    box-shadow: 0 0 0 1px rgba(142, 177, 226, .18), 0 4px 11px rgba(0, 0, 0, .28) !important;
+  }
+  .tag-chip.checked:hover,
+  .assembly-chip.recommended:hover,
+  .auto-tag-chip.recommended:hover,
+  .recommend-chip.recommended:hover,
+  .tag-search-chip.recommended:hover {
+    filter: brightness(1.32) saturate(1.14) !important;
+  }
+
+  /* Prompt/assembly chips are no longer click-to-delete. X is the explicit control. */
+  .assembly-chip,
+  .auto-tag-chip { cursor: default !important; }
+  .assembly-chip .assembly-remove,
+  .auto-tag-chip .x {
+    cursor: pointer;
+    opacity: .72;
+    border-radius: 999px;
+    padding: 0 2px;
+    transition: opacity .12s ease, background-color .12s ease, color .12s ease, transform .12s ease;
+  }
+  .assembly-chip .assembly-remove:hover,
+  .auto-tag-chip .x:hover {
+    opacity: 1;
+    color: #fff;
+    background: rgba(235, 92, 104, .32);
+    transform: scale(1.16);
+  }
+
+  /* Forced dependency bundle: one logical source tag, expanded only in prompt output. */
+  .auto-tag-chip.dependency-bundle-group {
+    border-style: dashed !important;
+    border-color: rgba(125, 170, 255, .58) !important;
+    background: linear-gradient(180deg, rgba(85,132,220,.18), rgba(67,91,137,.12)) !important;
+  }
+  .auto-tag-chip.dependency-bundle-group .dependency-count {
+    font-size: 9.5px;
+    opacity: .72;
+    margin-left: 1px;
+  }
+
+  /* Change log drawer. */
+  .tag-log-layout { display:flex; flex-direction:column; gap:10px; min-height:0; height:100%; }
+  .tag-log-filter-bar { display:flex; flex-wrap:wrap; gap:6px; padding:2px 0 4px; }
+  .tag-log-filter {
+    border:1px solid rgba(255,255,255,.10); background:#2ddSupport; color:#cfd6df;
+    border-radius:999px; padding:5px 10px; font-size:11px; cursor:pointer;
+  }
+  .tag-log-filter:hover { filter:brightness(1.22); border-color:rgba(150,180,220,.55); }
+  .tag-log-filter.active { background:#3b4d67; color:#f4f7fb; border-color:rgba(139,177,226,.65); }
+  .tag-log-list { min-height:0; overflow:auto; display:flex; flex-direction:column; gap:6px; padding-right:2px; }
+  .tag-log-empty { color:var(--text-dim); font-size:12px; padding:14px 4px; text-align:center; }
+  .tag-log-entry {
+    display:grid; grid-template-columns:52px 46px minmax(0,1fr); gap:7px; align-items:start;
+    border:1px solid rgba(255,255,255,.07); background:rgba(255,255,255,.025);
+    border-radius:9px; padding:7px 8px; font-size:11.5px; line-height:1.35;
+  }
+  .tag-log-time { color:#7f8997; font-variant-numeric:tabular-nums; font-size:10.5px; padding-top:1px; }
+  .tag-log-kind { font-weight:700; border-radius:6px; padding:2px 5px; text-align:center; }
+  .tag-log-entry[data-kind="add"] .tag-log-kind { color:#b9e7c6; background:rgba(82,170,108,.15); }
+  .tag-log-entry[data-kind="remove"] .tag-log-kind { color:#f0b4ba; background:rgba(196,83,94,.15); }
+  .tag-log-entry[data-kind="replace"] .tag-log-kind { color:#b9d4fa; background:rgba(81,128,196,.16); }
+  .tag-log-text { color:#dde3eb; overflow-wrap:anywhere; }
+  .tag-log-arrow { color:#8794a6; padding:0 3px; }
+
+
+
+  /* Explicit destructive control: the × is visually unmistakable. */
+  .assembly-chip .assembly-remove,
+  .auto-tag-chip .x {
+    color: #ff5967 !important;
+    background: rgba(210, 42, 58, .16) !important;
+    border: 1px solid rgba(255, 89, 103, .50) !important;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900 !important;
+    opacity: .96 !important;
+    border-radius: 999px !important;
+    box-shadow: 0 0 7px rgba(255, 62, 82, .14);
+  }
+  .assembly-chip .assembly-remove:hover,
+  .auto-tag-chip .x:hover {
+    color: #fff !important;
+    background: rgba(224, 43, 61, .74) !important;
+    border-color: rgba(255, 128, 139, .96) !important;
+    box-shadow: 0 0 0 1px rgba(255,128,139,.20), 0 0 12px rgba(255,50,71,.48) !important;
+    transform: scale(1.18) !important;
+  }
+
+  /* The assembly block currently being edited gets a spreading light halo. */
+  .assembly-block.ux-edit-active {
+    position: relative;
+    z-index: 3;
+    border-color: rgba(133, 181, 255, .78) !important;
+    box-shadow:
+      0 0 0 1px rgba(126, 176, 255, .20),
+      0 0 15px rgba(83, 143, 238, .30),
+      0 0 34px rgba(64, 119, 211, .18) !important;
+    transition: box-shadow .18s ease, border-color .18s ease, background-color .18s ease;
+  }
+  .assembly-block.ux-edit-active::after {
+    content: "";
+    position: absolute;
+    inset: -7px;
+    border-radius: inherit;
+    pointer-events: none;
+    box-shadow: 0 0 24px rgba(92, 151, 246, .22);
+    animation: AssemblyGlow 1.8s ease-in-out infinite alternate;
+  }
+  @keyframes AssemblyGlow {
+    from { opacity: .42; transform: scale(.997); }
+    to   { opacity: 1; transform: scale(1.004); }
+  }
+
+  /* Empty placeholder rows are useful only while the user is editing that block. */
+  .assembly-block:not(.ux-edit-active) .assembly-row:not(.always-visible-row):has(.assembly-empty-value) {
+    display: none !important;
+  }
+  .assembly-block.ux-edit-active .assembly-row:has(.assembly-empty-value) {
+    display: grid !important;
+  }
+
+  .tag-log-entry[data-kind="generate"] .tag-log-kind { color:#d8c8ff; background:rgba(137,95,210,.18); }
+  .tag-log-entry[data-kind="save"] .tag-log-kind { color:#f3ddb2; background:rgba(193,143,61,.17); }
+  .tag-log-entry[data-kind="change"] .tag-log-kind { color:#d9e6f7; background:rgba(97,128,170,.16); }
+  .tag-log-entry[data-kind="rollback"] .tag-log-kind { color:#d6edf0; background:rgba(72,151,160,.18); }
+  .tag-log-rail-btn { font-size:9.5px !important; font-weight:850 !important; letter-spacing:-.45px !important; text-transform:none; }
+  .tag-log-entry { grid-template-columns:66px 48px minmax(0,1fr); }
+  .tag-log-time-range { line-height:1.2; white-space:nowrap; }
+  .tag-log-change-list { display:flex; flex-direction:column; gap:3px; }
+  .tag-log-change-item { display:flex; align-items:baseline; gap:6px; min-width:0; }
+  .tag-log-change-op { width:13px; flex:0 0 13px; text-align:center; font-weight:900; font-size:12px; }
+  .tag-log-change-item[data-op="add"] .tag-log-change-op { color:#9de4b1; }
+  .tag-log-change-item[data-op="remove"] .tag-log-change-op { color:#f0a2ab; }
+  .tag-log-change-item[data-op="replace"] .tag-log-change-op { color:#a9cdfb; }
+  .tag-log-change-tag { min-width:0; overflow-wrap:anywhere; }
+  .tag-log-checkpoint {
+    position:relative; display:flex; align-items:center; gap:8px;
+    margin:-2px 0; padding:1px 0;
+  }
+  .tag-log-checkpoint::before,
+  .tag-log-checkpoint::after {
+    content:""; flex:1; height:1px; background:rgba(130,164,198,.20);
+    transition:background .15s ease;
+  }
+  .tag-log-checkpoint::after { flex:0 0 12px; }
+  .tag-log-checkpoint.is-top { margin-top:0; }
+  .tag-log-checkpoint:hover::before,
+  .tag-log-checkpoint:hover::after { background:rgba(126,184,242,.56); }
+  .tag-log-rollback-btn {
+    border:1px solid rgba(154,190,224,.24); background:rgba(28,45,63,.82); color:#bcd4ea;
+    border-radius:999px; padding:2px 9px; font-size:10px; font-weight:700; cursor:pointer; white-space:nowrap;
+    transition:background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .tag-log-rollback-btn:hover:not(:disabled) { background:rgba(62,118,170,.36); border-color:rgba(148,202,250,.62); color:#fff; }
+  .tag-log-rollback-btn:disabled { opacity:.32; cursor:default; }
+
+
+
+  /* Destructive affordance: larger red X, no permanent red circle. */
+  .assembly-chip .assembly-remove,
+  .auto-tag-chip .x {
+    color:#ff5d68 !important;
+    background:transparent !important;
+    border:0 !important;
+    box-shadow:none !important;
+    border-radius:5px !important;
+    min-width:auto !important;
+    width:auto !important;
+    height:auto !important;
+    padding:0 3px !important;
+    margin-left:2px;
+    font-size:13px !important;
+    line-height:1 !important;
+    font-weight:900 !important;
+    opacity:.98 !important;
+    transform:none !important;
+  }
+  .assembly-chip .assembly-remove:hover,
+  .auto-tag-chip .x:hover {
+    color:#ff8b93 !important;
+    background:rgba(225,45,61,.15) !important;
+    box-shadow:0 0 11px rgba(255,55,72,.44) !important;
+    transform:scale(1.10) !important;
+  }
+
+  /* The send button remains clickable while jobs are pending; only the icon changes. */
+  .comfy-run-btn.pending {
+    cursor:pointer !important;
+    opacity:1 !important;
+  }
+  .send-spinner,
+  .thumb-spinner,
+  .main-spinner {
+    display:inline-block;
+    box-sizing:border-box;
+    border-radius:50%;
+    animation:Spin .72s linear infinite;
+  }
+  .send-spinner {
+    width:18px; height:18px;
+    border:2.5px solid rgba(255,255,255,.24);
+    border-right-color:#e3eefc;
+    border-top-color:#8eb8e8;
+  }
+  @keyframes Spin { to { transform:rotate(360deg); } }
+
+  /* Pending ComfyUI commands live directly in the existing image strip. */
+  .generation-preview-thumb-wrap {
+    width:74px;
+    height:74px;
+    position:relative;
+    flex:0 0 74px;
+  }
+  .generation-preview-thumb-wrap .generation-preview-thumb {
+    width:100%;
+    height:100%;
+  }
+  .generation-preview-thumb.pending,
+  .generation-preview-thumb.failed {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    gap:6px;
+    cursor:pointer;
+  }
+  .generation-preview-thumb.pending {
+    background:linear-gradient(180deg,#303640,#252a32);
+    border-color:rgba(255,255,255,.12);
+  }
+  .generation-preview-thumb.failed {
+    background:linear-gradient(180deg,#3a2c30,#2d2528);
+    border-color:rgba(218,91,102,.34);
+  }
+  .thumb-spinner {
+    width:22px;
+    height:22px;
+    border:3px solid rgba(255,255,255,.14);
+    border-top-color:#9ca8b6;
+    border-right-color:#c2cad5;
+  }
+  .thumb-state {
+    max-width:62px;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    color:#aeb9c6;
+    font-size:9px;
+    font-weight:700;
+  }
+  .generation-preview-thumb.failed .thumb-state { color:#e1a1a7; }
+  .thumb-cancel {
+    position:absolute;
+    z-index:3;
+    top:-5px;
+    right:-5px;
+    width:20px;
+    height:20px;
+    padding:0;
+    border:0;
+    border-radius:5px;
+    background:rgba(28,31,37,.92);
+    color:#ff6c76;
+    font-size:17px;
+    font-weight:900;
+    line-height:19px;
+    cursor:pointer;
+    box-shadow:0 1px 4px rgba(0,0,0,.36);
+  }
+  .thumb-cancel:hover {
+    color:#ff9ba1;
+    background:rgba(114,33,42,.86);
+    box-shadow:0 0 10px rgba(255,60,75,.32);
+  }
+  .main-pending,
+  .main-failed {
+    width:100%;
+    min-height:150px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    color:#98a7b8;
+    font-size:11px;
+    text-align:center;
+  }
+  .main-pending { background:linear-gradient(180deg,rgba(70,78,90,.18),rgba(24,28,34,.10)); }
+  .main-failed { color:#dda4aa; background:linear-gradient(180deg,rgba(112,53,61,.13),rgba(24,28,34,.08)); }
+  .main-spinner {
+    width:31px;
+    height:31px;
+    border:4px solid rgba(255,255,255,.10);
+    border-top-color:#aab5c3;
+    border-right-color:#d2d8df;
+  }
+
+
+
+  /* Give more horizontal room to actual tags: labels no longer consume a fixed 96px. */
+  #recognizedPromptPreview .assembly-row {
+    grid-template-columns:clamp(78px,31%,86px) minmax(0,1fr) !important;
+  }
+  #recognizedPromptPreview .assembly-row-values {
+    padding-left:6px !important;
+    padding-right:0 !important;
+    column-gap:4px !important;
+    row-gap:3px !important;
+  }
+  #recognizedPromptPreview .assembly-row-label {
+    padding-right:5px !important;
+  }
+  #recognizedPromptPreview .assembly-row-label-text {
+    min-width:0;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+
+  /* Remove the visually empty reserved strip at the right edge. */
+  .assembly-work-card #recognizedPromptPreview {
+    padding-right:4px !important;
+    scrollbar-gutter:auto !important;
+  }
+  #recognizedPromptPreview .assembly-board {
+    width:100% !important;
+    box-sizing:border-box !important;
+  }
+
+  /* Active edit block: stronger neutral/white halo and crisper edge. */
+  #recognizedPromptPreview .assembly-block.ux-edit-active {
+    border-color:rgba(242,247,255,.94) !important;
+    box-shadow:
+      0 0 0 1px rgba(255,255,255,.30),
+      0 0 16px rgba(242,247,255,.30),
+      0 0 36px rgba(218,232,255,.20),
+      0 0 56px rgba(190,215,255,.10) !important;
+  }
+  #recognizedPromptPreview .assembly-block.ux-edit-active::after {
+    inset:-9px !important;
+    border:1px solid rgba(255,255,255,.14);
+    box-shadow:
+      0 0 20px rgba(255,255,255,.28),
+      0 0 42px rgba(218,232,255,.18) !important;
+  }
+
+  @media (max-width:1400px) {
+    #recognizedPromptPreview .assembly-row {
+      grid-template-columns:clamp(74px,30%,82px) minmax(0,1fr) !important;
+    }
+  }
+
+
+
+  /* Leading neutral circle is now the help control. No trailing i button remains. */
+  #recognizedPromptPreview .assembly-info-anchor-slot {
+    overflow:visible !important;
+  }
+  #recognizedPromptPreview .assembly-info-anchor-slot.static::before {
+    display:none !important;
+    content:none !important;
+  }
+  #recognizedPromptPreview .assembly-info-anchor-slot .assembly-info-wrap,
+  #recognizedPromptPreview .assembly-info-wrap.assembly-info-anchor {
+    margin:0 !important;
+    width:12px;
+    height:12px;
+    min-width:12px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    flex:0 0 12px;
+  }
+  #recognizedPromptPreview .assembly-info-anchor-slot .assembly-info-btn,
+  #recognizedPromptPreview .assembly-info-wrap.assembly-info-anchor .assembly-info-btn {
+    width:8px !important;
+    min-width:8px !important;
+    height:8px !important;
+    min-height:8px !important;
+    padding:0 !important;
+    border-radius:50% !important;
+    border:1px solid rgba(156,166,181,.58) !important;
+    background:rgba(112,122,137,.30) !important;
+    color:transparent !important;
+    font-size:0 !important;
+    line-height:0 !important;
+    box-shadow:none !important;
+    cursor:help;
+  }
+  #recognizedPromptPreview .assembly-info-anchor-slot .assembly-info-btn:hover,
+  #recognizedPromptPreview .assembly-info-wrap.assembly-info-anchor .assembly-info-btn:hover {
+    border-color:rgba(236,241,248,.90) !important;
+    background:rgba(191,202,216,.44) !important;
+    box-shadow:0 0 7px rgba(224,233,245,.28) !important;
+  }
+
+  /* Nested rows used pseudo-dots before. Replace those dots with the real clickable help dot. */
+  #recognizedPromptPreview .assembly-row.nested .assembly-row-label::before,
+  #recognizedPromptPreview .assembly-row.nested-2 .assembly-row-label::before {
+    display:none !important;
+    content:none !important;
+  }
+  #recognizedPromptPreview .assembly-row.nested .assembly-info-wrap.assembly-info-anchor,
+  #recognizedPromptPreview .assembly-row.nested-2 .assembly-info-wrap.assembly-info-anchor {
+    position:absolute !important;
+    top:50%;
+    transform:translateY(-50%);
+    z-index:2;
+  }
+  #recognizedPromptPreview .assembly-row.nested .assembly-info-wrap.assembly-info-anchor {
+    left:11px;
+  }
+  #recognizedPromptPreview .assembly-row.nested-2 .assembly-info-wrap.assembly-info-anchor {
+    left:20px;
+  }
+
+  /* Near-white active halo, but tint it with each block's own category color. */
+  #recognizedPromptPreview .assembly-block.ux-edit-active {
+    --ux-mixed-glow: color-mix(
+      in srgb,
+      rgb(var(--block-accent-rgb, 205,220,242)) 27%,
+      white 73%
+    );
+    border-color:var(--ux-mixed-glow) !important;
+    box-shadow:
+      0 0 0 1px color-mix(in srgb, var(--ux-mixed-glow) 76%, transparent),
+      0 0 16px color-mix(in srgb, var(--ux-mixed-glow) 37%, transparent),
+      0 0 36px color-mix(in srgb, rgb(var(--block-accent-rgb,205,220,242)) 22%, transparent),
+      0 0 56px rgba(245,248,255,.10) !important;
+  }
+  #recognizedPromptPreview .assembly-block.ux-edit-active::after {
+    border-color:color-mix(in srgb, var(--ux-mixed-glow) 45%, transparent) !important;
+    box-shadow:
+      0 0 21px color-mix(in srgb, var(--ux-mixed-glow) 35%, transparent),
+      0 0 43px color-mix(in srgb, rgb(var(--block-accent-rgb,205,220,242)) 22%, transparent) !important;
+  }
+
+  /* Restore the image-generation command button to the familiar blue control. */
+  .comfy-run-btn {
+    background:#2168d9 !important;
+    border-color:#4387ee !important;
+    color:#f7fbff !important;
+    box-shadow:0 2px 8px rgba(29,92,190,.24) !important;
+  }
+  .comfy-run-btn:hover:not(:disabled) {
+    background:#2d76e7 !important;
+    border-color:#6ca3f4 !important;
+    box-shadow:0 0 0 1px rgba(106,163,244,.18),0 4px 12px rgba(29,92,190,.30) !important;
+  }
+  .comfy-run-btn.pending {
+    background:#2168d9 !important;
+    border-color:#4387ee !important;
+  }
+
+
+
+  /* Auto Prompt: category identity instead of one uniform chip color. */
+  #promptPreview .auto-tag-chip.auto-cat-basic {
+    background:rgba(154,166,181,.15) !important;
+    border-color:rgba(176,188,203,.42) !important;
+    color:#e4e9ef !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-expression-view {
+    background:rgba(160,128,217,.20) !important;
+    border-color:rgba(177,149,229,.54) !important;
+    color:#eee4ff !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-interaction {
+    background:rgba(239,123,170,.18) !important;
+    border-color:rgba(239,123,170,.52) !important;
+    color:#ffe0ed !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-limbs {
+    background:rgba(101,155,226,.20) !important;
+    border-color:rgba(112,168,239,.56) !important;
+    color:#deecff !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-special {
+    background:rgba(73,177,184,.19) !important;
+    border-color:rgba(87,194,201,.54) !important;
+    color:#d9f7f8 !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-effects {
+    background:rgba(91,188,180,.18) !important;
+    border-color:rgba(104,203,195,.53) !important;
+    color:#dcf8f4 !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-creatures {
+    background:rgba(224,145,70,.18) !important;
+    border-color:rgba(232,158,86,.54) !important;
+    color:#ffe9d3 !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-tentacles {
+    background:rgba(223,88,96,.18) !important;
+    border-color:rgba(232,101,109,.54) !important;
+    color:#ffe0e3 !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-bondage {
+    background:rgba(143,113,207,.20) !important;
+    border-color:rgba(162,132,222,.56) !important;
+    color:#eadfff !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-toys {
+    background:rgba(187,72,121,.20) !important;
+    border-color:rgba(205,91,142,.56) !important;
+    color:#ffdeec !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-animal {
+    background:rgba(218,187,77,.18) !important;
+    border-color:rgba(227,198,91,.55) !important;
+    color:#fff1bf !important;
+  }
+  #promptPreview .auto-tag-chip.conflict {
+    box-shadow:0 0 0 1px rgba(255,94,104,.52) inset !important;
+  }
+
+  /* Completed image time is frozen on its thumbnail. */
+  .generation-preview-thumb .thumb-time {
+    position:absolute;
+    right:3px;
+    bottom:3px;
+    z-index:2;
+    padding:1px 4px;
+    border-radius:5px;
+    background:rgba(12,15,20,.76);
+    color:#e8edf4;
+    font-size:8px;
+    font-weight:800;
+    line-height:13px;
+    pointer-events:none;
+    box-shadow:0 1px 3px rgba(0,0,0,.28);
+  }
+
+  /* Bottom-right Clear control for the preview strip. */
+  .generation-preview-footer {
+    display:flex;
+    justify-content:flex-end;
+    margin-top:8px;
+    min-height:26px;
+  }
+  .generation-preview-clear-btn {
+    min-width:48px;
+    height:25px;
+    padding:0 10px;
+    border-radius:7px;
+    border:1px solid rgba(255,255,255,.13);
+    background:#29313a;
+    color:#bec8d4;
+    font-size:10px;
+    font-weight:800;
+    cursor:pointer;
+  }
+  .generation-preview-clear-btn:hover {
+    color:#f1f4f7;
+    border-color:rgba(255,255,255,.24);
+    background:#343d48;
+  }
+
+  /* Assembly header icon image was slightly larger than its circular frame. */
+  #recognizedPromptPreview .assembly-block-icon .category-icon-img {
+    width:78% !important;
+    height:78% !important;
+  }
+
+
+
+  /* x10+ recommendation state: blue instead of green to avoid semantic confusion. */
+  .assembly-chip.recommended,
+  .recommend-chip.recommended,
+  .tag-search-chip.recommended,
+  .recommend-legend .recommended {
+    background:rgba(66,126,218,.20) !important;
+    border-color:rgba(91,151,239,.58) !important;
+    color:#dceaff !important;
+  }
+  .recommend-chip.recommended .score,
+  .tag-search-chip.recommended .score {
+    color:#a9ccff !important;
+  }
+
+
+
+  .comfy-command-notice-workbench {
+    width:min(520px,calc(100vw - 28px));
+    max-height:min(72vh,620px);
+    padding:0;
+    border:1px solid #52657c;
+    border-radius:12px;
+    background:#1b222c;
+    color:#e4edf7;
+    box-shadow:0 24px 70px rgba(0,0,0,.58);
+    overflow:hidden;
+  }
+  .comfy-command-notice-workbench::backdrop {background:rgba(7,10,15,.68);backdrop-filter:blur(2px);}
+  .comfy-command-notice-workbench .notice-dialog-head {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid #344151;background:#202a36;}
+  .comfy-command-notice-workbench .notice-dialog-title {font-size:14px;font-weight:800;color:#f2f7ff;}
+  .comfy-command-notice-workbench .notice-dialog-close {width:28px;height:28px;min-width:28px;padding:0;border:0;background:transparent;color:#aebdce;font-size:20px;line-height:1;cursor:pointer;}
+  .comfy-command-notice-workbench .notice-dialog-close:hover {color:#fff;}
+  .comfy-command-notice-workbench .notice-dialog-body {padding:14px 16px 10px;overflow:auto;max-height:calc(72vh - 110px);}
+  .comfy-command-notice-workbench .notice-dialog-lines {display:flex;flex-direction:column;gap:7px;font-size:11px;line-height:1.5;color:#bdcadd;word-break:break-all;}
+  .comfy-command-notice-workbench .notice-dialog-line {padding:7px 9px;border:1px solid #334153;border-radius:6px;background:#171e27;}
+  .comfy-command-notice-workbench[data-notice-type="success"] {border-color:#4f7cab;}
+  .comfy-command-notice-workbench[data-notice-type="success"] .notice-dialog-title {color:#dfeeff;}
+  .comfy-command-notice-workbench[data-notice-type="error"] {border-color:#a6575d;}
+  .comfy-command-notice-workbench[data-notice-type="error"] .notice-dialog-title {color:#ffd9dc;}
+  .comfy-command-notice-workbench .notice-dialog-actions {display:flex;justify-content:flex-end;padding:9px 16px 13px;}
+  .comfy-command-notice-workbench .notice-dialog-ok {min-width:72px;padding:6px 13px;border:1px solid #526984;border-radius:6px;background:#2aaLocation;color:#e6f0fb;font-size:11px;font-weight:700;cursor:pointer;}
+  .comfy-command-notice-workbench .notice-dialog-ok:hover {background:#34485e;border-color:#6a88ab;}
+
+
+
+  .assembly-block.cat-people{
+    --cat-rgb:114,161,255;
+    border-color:rgba(114,161,255,.40) !important;
+  }
+  .assembly-block-icon.cat-people{ color:#d9e0e8 !important; }
+
+
+
+  /* Assembly group label area is now a recommendation-navigation target, not a fold control. */
+  #recognizedPromptPreview .assembly-row .assembly-row-label,
+  #recognizedPromptPreview .assembly-row.tag-tri-box .assembly-row-label,
+  #recognizedPromptPreview .assembly-row.tag-tri-box.tri-toggleable .assembly-row-label {
+    cursor:pointer !important;
+  }
+  #recognizedPromptPreview .assembly-row .assembly-row-values,
+  #recognizedPromptPreview .assembly-row.tag-tri-box.tri-preview .assembly-row-values,
+  #recognizedPromptPreview .assembly-row.tag-tri-box.tri-expanded .assembly-row-values {
+    max-height:none !important;
+    overflow:visible !important;
+  }
+  #recognizedPromptPreview .assembly-row.tag-tri-box.tri-collapsed {
+    grid-template-columns:var(--assembly-row-columns, 88px minmax(0,1fr)) !important;
+  }
+  #recognizedPromptPreview .assembly-row.tag-tri-box.tri-collapsed .assembly-row-values {
+    display:flex !important;
+  }
+  #recognizedPromptPreview .assembly-row.tag-tri-box.tri-preview.tri-overflow::after {
+    display:none !important;
+    content:none !important;
+  }
+  .arm-chip-variant-toggle,
+  .assembly-inline-switch {
+    display:none !important;
+  }
+
+
+
+  /* The overlay stays transparent to the image except for these direct angle controls. */
+  .example-angle-row {
+    grid-template-columns:88px minmax(0,1fr) !important;
+  }
+  .example-angle-key {
+    display:flex !important;
+    align-items:center;
+    justify-content:space-between;
+    gap:4px;
+  }
+  .example-angle-stepper {
+    display:inline-flex;
+    align-items:center;
+    gap:1px;
+    pointer-events:auto;
+    flex:0 0 auto;
+  }
+  .example-angle-step {
+    width:15px;
+    height:15px;
+    min-width:15px;
+    padding:0;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    border:1px solid rgba(159,179,207,.24);
+    border-radius:4px;
+    background:rgba(49,59,72,.82);
+    color:#b9c8dc;
+    font-size:9px;
+    line-height:1;
+    font-weight:850;
+    cursor:pointer;
+    user-select:none;
+    pointer-events:auto;
+    transition:background-color .12s ease,border-color .12s ease,color .12s ease,box-shadow .12s ease,transform .08s ease;
+  }
+  .example-angle-step:hover {
+    background:rgba(75,102,140,.92);
+    border-color:rgba(139,181,237,.62);
+    color:#ffffff;
+    box-shadow:0 0 8px rgba(106,163,238,.26);
+  }
+  .example-angle-step:active {
+    transform:translateY(1px);
+  }
+
+  .image-workspace.layout-landscape .example-angle-row {
+    display:block !important;
+  }
+  .image-workspace.layout-landscape .example-angle-key {
+    display:flex !important;
+  }
+  .image-workspace.layout-landscape .example-meta-box {
+    max-width:164px !important;
+  }
+  .image-workspace.layout-landscape .example-angle-step {
+    width:16px;
+    height:16px;
+    min-width:16px;
+    font-size:9px;
+  }
+
+
+
+  /*
+    workbench:
+    - side-by-side source/example (portrait + square): metadata box about 30% wider
+    - top/bottom source/example (landscape): metadata box about 15% wider
+    - angle controls flank the value: ◁ from above ▷
+  */
+  .example-angle-row {
+    grid-template-columns:62px minmax(0,1fr) !important;
+    align-items:center !important;
+    gap:6px !important;
+  }
+  .example-angle-value-control {
+    min-width:0;
+    display:grid;
+    grid-template-columns:16px minmax(0,1fr) 16px;
+    align-items:center;
+    gap:4px;
+    pointer-events:auto;
+  }
+  .example-angle-value-control .example-angle-value {
+    display:block;
+    min-width:0;
+    margin:0 !important;
+    padding:0 !important;
+    text-align:center;
+    white-space:nowrap !important;
+    overflow:visible !important;
+    text-overflow:clip !important;
+    line-height:16px;
+  }
+  .example-angle-value-control .example-angle-value::before {
+    content:none !important;
+    display:none !important;
+  }
+  .example-angle-value-control .example-angle-step {
+    width:16px;
+    height:16px;
+    min-width:16px;
+    flex:0 0 16px;
+  }
+
+  /* 좌우 정렬: 기존 overlay 폭 대비 약 +30%. */
+  .image-workspace.layout-portrait .example-overlay-stack,
+  .image-workspace.layout-square .example-overlay-stack {
+    width:clamp(247px,67.6%,351px) !important;
+    max-width:calc(100% - 14px) !important;
+  }
+  .image-workspace.layout-portrait .example-meta-box,
+  .image-workspace.layout-square .example-meta-box {
+    width:100% !important;
+    max-width:none !important;
+  }
+
+  /* 상하 정렬: 기존 164px compact max 대비 약 +15%. */
+  .image-workspace.layout-landscape .example-overlay-stack {
+    width:max-content !important;
+    min-width:136px !important;
+    max-width:190px !important;
+  }
+  .image-workspace.layout-landscape .example-meta-box {
+    width:auto !important;
+    min-width:136px !important;
+    max-width:190px !important;
+  }
+  .image-workspace.layout-landscape .example-angle-row {
+    display:grid !important;
+    grid-template-columns:1fr !important;
+    gap:2px !important;
+    padding:3px 3px 4px !important;
+  }
+  .image-workspace.layout-landscape .example-angle-row > .example-meta-key {
+    display:block !important;
+    margin:0 !important;
+    padding:0 !important;
+  }
+  .image-workspace.layout-landscape .example-angle-value-control {
+    width:100%;
+    grid-template-columns:16px minmax(0,1fr) 16px;
+    gap:4px;
+  }
+  .image-workspace.layout-landscape .example-angle-value-control .example-angle-value {
+    font-size:8.8px !important;
+    line-height:16px !important;
+  }
+
+  /* Compatibility tint는 유지하되 앵글명 앞에 접두 문자를 끼우지 않는다. */
+  .example-angle-row.compat-low .example-angle-value,
+  .example-angle-row.compat-incompatible .example-angle-value {
+    padding:0 !important;
+  }

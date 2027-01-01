@@ -1,0 +1,27 @@
+# Large binary image packs (distributed separately via Releases)
+assets/pose_img.pak
+assets/tag_img.pak
+assets/pose_img1/
+assets/tag_img1/
+
+# Build / packaged binaries / bundled Python runtime
+build/
+dist/
+runtime/
+Tagger.exe
+start_test.bat
+
+# Local user data, logs, and temporary editing folders
+user_data/
+logs/
+manual_edit_expr_v5/
+
+# Backup & cache files
+assets/json/*backup*.json
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+*.bak
+.DS_Store
+Thumbs.db

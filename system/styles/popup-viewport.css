@@ -1,0 +1,101 @@
+/* Popup contents follow the visible viewport, rather than desktop column minimums. */
+html.compact-popup-layout{--popup-space:8px}
+html[data-ui="workbench"].compact-popup-layout dialog{overscroll-behavior:contain}
+html[data-ui="workbench"].compact-popup-layout .image-dialog-head{flex-wrap:wrap;gap:6px;padding:7px 9px;min-height:40px;box-sizing:border-box}
+html[data-ui="workbench"].compact-popup-layout .image-dialog-caption{flex:1 1 90px;max-width:100%}
+html[data-ui="workbench"].compact-popup-layout .image-dialog-actions{flex-wrap:wrap;justify-content:flex-end;max-width:100%;margin-left:auto}
+html[data-ui="workbench"].compact-popup-layout .image-dialog-caption span{max-width:48vw}
+html[data-ui="workbench"].compact-popup-layout :is(dialog,.settings-modal) :is(input,select,textarea){box-sizing:border-box;max-width:100%}
+html[data-ui="workbench"].compact-popup-layout :is(dialog,.settings-modal) :is(header,footer){min-width:0}
+html[data-ui="workbench"].compact-popup-layout :is(dialog,.settings-modal) header{flex-wrap:wrap;gap:6px}
+html[data-ui="workbench"].compact-popup-layout #viewerShade{inset:0!important;z-index:420}
+
+/* Recent generation: image, filmstrip and full details in one reachable scroll area. */
+html[data-ui="workbench"].compact-popup-layout #generatedImageDialog>.generated-viewer-body{display:flex!important;flex-direction:column!important;overflow:auto!important;min-height:0!important;min-width:0!important;overscroll-behavior:contain}
+html[data-ui="workbench"].compact-popup-layout #generatedImageDialog #generatedDialogStage{order:0;flex:none!important;height:clamp(130px,35dvh,320px)!important;min-height:130px!important;max-width:100%!important;overflow:hidden!important}
+html[data-ui="workbench"].compact-popup-layout #generatedImageLibrary{order:1;display:flex!important;flex-direction:column!important;width:100%!important;min-width:0!important;height:auto!important;max-height:none!important;flex:none!important;border:0!important}
+html[data-ui="workbench"].compact-popup-layout #generatedImageDialog .generated-library-tabs{flex-direction:row!important;flex:none!important;padding:6px!important}
+html[data-ui="workbench"].compact-popup-layout #generatedImageDialog #recentLibrary{width:auto!important;min-height:30px}
+html[data-ui="workbench"].compact-popup-layout #generatedImageDialog #generatedDialogThumbs{display:flex!important;flex-direction:row!important;height:104px!important;min-height:104px!important;max-height:104px!important;flex:none!important;overflow-x:auto!important;overflow-y:hidden!important;padding:8px!important;gap:10px!important;box-sizing:border-box}
+html[data-ui="workbench"].compact-popup-layout #generatedImageDialog #generatedDialogThumbs .generation-preview-thumb-wrap{flex:0 0 92px!important;width:92px!important;height:80px!important}
+html[data-ui="workbench"].compact-popup-layout #generatedImageDialog #generatedDialogThumbs .generation-preview-thumb{height:80px!important;min-height:80px!important;max-height:80px!important}
+html[data-ui="workbench"].compact-popup-layout #generatedImageDialog #generationTagHistory{order:2;flex:none!important;height:auto!important;max-height:none!important;overflow:visible!important;width:100%!important;box-sizing:border-box;border-left:0!important}
+html[data-ui="workbench"].compact-popup-layout #generationTagHistory>.viewer-panel-head{flex-wrap:wrap!important;gap:6px!important}
+html[data-ui="workbench"].compact-popup-layout #generationTagHistory>.viewer-panel-head>b{min-width:70px}
+html[data-ui="workbench"].compact-popup-layout #generationMeta{max-height:none!important;overflow:visible!important;min-height:0!important}
+html[data-ui="workbench"].compact-popup-layout #generationMeta :is(dl,dd){min-width:0;overflow-wrap:anywhere}
+html[data-ui="workbench"].compact-popup-layout #generationTagHistory .recent-prompt{flex:none;overflow:visible;min-height:0}
+html[data-ui="workbench"].compact-popup-layout #generationTagDiff{overflow:visible!important;max-height:none!important;flex:none!important}
+
+/* Card management: browse, preview/fields and editor all remain available. */
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-body{display:flex!important;flex-direction:column!important;overflow:auto!important;min-height:0!important;gap:0}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel #cmBrowse{flex:none!important;width:auto!important;height:230px;min-height:150px;max-height:35dvh;overflow:auto!important;padding:10px;box-sizing:border-box}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel #cmList{max-height:none;overflow:visible}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-preview{flex:none!important;min-height:0!important;height:auto!important;overflow:visible!important;padding:12px}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel #cmPreviewStage{display:flex!important;flex-direction:column!important;height:auto!important;min-height:0!important;overflow:visible!important;padding:0;gap:12px}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel #cmPreviewScale{zoom:1!important;margin:0!important;align-self:center;flex:none}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel :is(.cm-category-dock,.cm-side-fields){position:static!important;width:100%!important;margin:0!important;display:flex!important;flex-direction:column!important;gap:9px;pointer-events:auto}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-side-fields>label{position:static!important}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-category-connector{display:none!important}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel #cmEditor{flex:none!important;min-height:0!important;max-height:none!important;height:auto!important;overflow:visible!important;padding:10px;border-top:1px solid #354e67}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-editor-top{height:auto!important;min-height:32px;flex-wrap:wrap;gap:6px;padding:4px 0}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-toggles{flex-wrap:wrap;gap:10px}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-editor-scroll{min-height:0!important;overflow:visible!important;padding:10px 0}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-save-row{position:sticky!important;bottom:0!important;flex-wrap:wrap;margin:0!important;padding:8px 0!important;background:#172739;z-index:5}
+html[data-ui="workbench"].compact-popup-layout #cardManagerPanel .cm-footer{flex:none;overflow-wrap:anywhere}
+
+/* WD: keep the image and crop controls reachable, then flow controls/results below. */
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-body{display:flex!important;flex-direction:column!important;min-height:0!important;overflow:auto!important;overscroll-behavior:contain;scroll-padding-bottom:84px}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-stage{order:0;flex:none!important;height:clamp(150px,28dvh,280px)!important;min-height:150px!important}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-options{order:1;flex:none!important;overflow:visible!important;border-right:0;border-bottom:1px solid #354e67;padding:9px;gap:9px}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-comparison{order:2;flex:none!important;min-height:0!important;max-height:none!important;overflow:visible!important;border-left:0}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-comparison-scroll{flex:none;overflow:visible!important;min-height:0}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-result-tabs{padding:5px 7px 0}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-result-tabs button{min-width:0;white-space:normal;padding:6px 5px}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-result-controls{padding:6px 8px;scroll-margin-bottom:84px}
+html[data-ui="workbench"].compact-popup-layout #wdDialog #wdFilter{scroll-margin-bottom:84px}
+html[data-ui="workbench"].compact-popup-layout #wdDialog #wdTagSearch{width:100%;flex:1 1 120px}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-category-row{grid-template-columns:96px minmax(0,1fr)}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-tag-chip{max-width:100%}
+html[data-ui="workbench"].compact-popup-layout #wdDialog .wd-tag-actions{position:sticky;bottom:0;z-index:15;background:#192b3d}
+html[data-ui="workbench"].compact-popup-layout #wdSetupToggle{display:none!important}
+
+/* Other tool windows and settings use the same viewport boundary. */
+html[data-ui="workbench"].compact-popup-layout .settings-backdrop{padding:0!important;overflow:hidden!important;align-items:stretch!important}
+html[data-ui="workbench"].compact-popup-layout .settings-backdrop>.settings-modal{width:100%!important;min-width:0!important;max-width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;margin:0!important;box-sizing:border-box;overflow:auto!important}
+html[data-ui="workbench"].compact-popup-layout .settings-scroll{min-height:0!important;overflow:auto!important}
+html[data-ui="workbench"].compact-popup-layout :is(#settingsScroll .settings-grid,.settings-shell,.wf-shell){grid-template-columns:minmax(0,1fr)!important;min-width:0!important;min-height:0!important}
+html[data-ui="workbench"].compact-popup-layout .settings-nav{display:flex!important;flex-wrap:wrap;max-height:160px;overflow:auto;flex:none}
+html[data-ui="workbench"].compact-popup-layout .wf-sidebar{padding:12px;border-right:0}
+html[data-ui="workbench"].compact-popup-layout .wf-main{padding:12px}
+html[data-ui="workbench"].compact-popup-layout :is(.wf-main .wf-sampler-fields,.wf-main .wf-binding-row,.wf-main .wf-run-grid){grid-template-columns:minmax(0,1fr)!important}
+html[data-ui="workbench"].compact-popup-layout :is(#characterDictionaryViewer,#customTagsSidebar,#tagLogSidebar,#wildcardPanel){z-index:431!important;overflow:auto!important}
+html[data-ui="workbench"].compact-popup-layout #loraDrawer .lora-columns{display:none}
+html[data-ui="workbench"].compact-popup-layout #loraDrawer .lora-row{grid-template-columns:18px minmax(0,1fr) 52px 42px 16px;gap:5px;padding-block:8px}
+html[data-ui="workbench"].compact-popup-layout #loraDrawer .lora-path{grid-column:2/5}
+html[data-ui="workbench"].compact-popup-layout #loraDrawer .lora-remove{grid-column:5;grid-row:1}
+html[data-ui="workbench"].compact-popup-layout .lora-browser{left:8px!important;right:8px!important;top:calc(var(--popup-view-y) + 50px)!important;max-width:calc(var(--popup-view-width) - 16px)!important;max-height:calc(var(--popup-view-height) - 66px)!important;width:auto!important;box-sizing:border-box;z-index:450}
+html[data-ui="workbench"].compact-popup-layout .template-gallery-tools{flex-wrap:wrap;gap:6px}
+html[data-ui="workbench"].compact-popup-layout #templateGalleryGrid{grid-template-columns:repeat(auto-fill,minmax(min(125px,100%),1fr));padding:8px;gap:8px}
+html[data-ui="workbench"].compact-popup-layout :is(.custom-modal,.wc-editor) :is(.custom-form-grid,.custom-fields){grid-template-columns:minmax(0,1fr)}
+
+html[data-ui="workbench"].compact-popup-layout #viewerShade{z-index:100000!important}
+html[data-ui="workbench"].compact-popup-layout .lora-browser{z-index:100180!important}
+
+html[data-ui="workbench"].compact-popup-layout #templateGallery .lib-shell{flex-direction:column;min-width:0}
+html[data-ui="workbench"].compact-popup-layout #templateGallery .lib-nav{flex-direction:row;flex-wrap:wrap;gap:5px;width:100%;padding:6px;max-height:150px;overflow:auto;border-right:0;border-bottom:1px solid #2b4053}
+html[data-ui="workbench"].compact-popup-layout #templateGallery.libraryShell .lib-nav .lib-icon{width:auto;min-height:34px;height:auto;gap:5px;padding:6px}
+html[data-ui="workbench"].compact-popup-layout #templateGallery .lib-nav #templateFolder{flex-basis:100%;margin:0;padding-top:5px}
+html[data-ui="workbench"].compact-popup-layout #templateGallery .lib-main{padding:8px;overflow:auto;min-height:0}
+html[data-ui="workbench"].compact-popup-layout #templateGallery.libraryShell .lib-workspace.with-preview{grid-template-columns:minmax(0,1fr)!important;overflow:auto;gap:10px}
+html[data-ui="workbench"].compact-popup-layout #templateGallery :is(.lib-toolbar,.lib-filters,.gallery-footer){flex-wrap:wrap;gap:6px}
+html[data-ui="workbench"].compact-popup-layout .custom-preset-bar{display:flex!important;flex-wrap:wrap!important}
+html[data-ui="workbench"].compact-popup-layout .custom-preset-bar>:is(input,select){flex:1 1 130px;min-width:0}
+
+html[data-ui="workbench"].compact-popup-layout :is(dialog,.settings-backdrop,.sidebar-drawer.open,#loraDrawer,#comfyQuick){animation:none!important;transition:none!important}
+
+html[data-ui="workbench"].compact-popup-layout .settings-layout-workbench{display:flex!important;flex-direction:column!important;flex:1;min-height:0!important;min-width:0;overflow:hidden}
+html[data-ui="workbench"].compact-popup-layout .settings-nav-workbench{display:flex!important;flex-wrap:wrap;gap:5px;max-height:150px;overflow:auto;flex:none;width:auto!important;padding:8px}
+html[data-ui="workbench"].compact-popup-layout .settings-nav-workbench .settings-nav-btn{flex:1 1 105px;min-width:0;padding:7px}
+html[data-ui="workbench"].compact-popup-layout .settings-scroll-workbench{flex:1;min-height:0!important;width:auto!important;padding:8px}
+html[data-ui="workbench"].compact-popup-layout .settings-title-wrap{flex:1 1 160px;min-width:0}

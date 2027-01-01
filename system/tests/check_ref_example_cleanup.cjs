@@ -1,0 +1,14 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'../..'),context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'system/src/features/generation/workflow-inputs.js'),'utf8'),context);
+const graph=JSON.parse(fs.readFileSync(path.join(root,'workflow/anima-ref/workflow.api.json'),'utf8'));
+const M=context.window.TaggerWorkflowInputs,p={graph,bindings:{sampler:[{node:'9'}]}};
+M.normalize(p);
+assert.equal(p.bindings.refAdapter[0].node,'8');
+assert.equal(graph['8'].class_type,'SnapRefSimple');
+assert.equal(graph['9'].inputs.model[0],'8');
+assert(!Object.values(graph).some(n=>n.class_type==='LoadImage'));
+p.specialInput={reference:{token:'abc'}};
+assert.equal(M.apply(p,M.clone(graph))['8'].inputs.reference_2,'none');
+p.run={refAdapter:{two_characters:true}};
+assert.throws(()=>M.apply(p,M.clone(graph)),/2번/);
+console.log('PASS SnapRef single and two-character validation');

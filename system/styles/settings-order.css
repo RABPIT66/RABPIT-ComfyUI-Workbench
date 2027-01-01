@@ -1,0 +1,162 @@
+/*  changes layout only. Colours, fonts, borders and control styles remain . */
+#quickConnection{display:inline;margin-left:8px;}#comfyQuick #quickConnection.connection-warning{color:#e7a45d;}
+#comfyQuick [hidden]{display:none!important;}
+#quickSamplerControls .sampler-fields,#ipSamplerFields .sampler-fields{grid-template-columns:1fr 1fr 1.8fr;}
+:is(#quickSamplerControls,#ipSamplerFields) .seed-row{grid-column:1/-1;}
+.seed-controls,.path-controls,.count-controls{display:flex;align-items:center;gap:5px;min-width:0;}
+.seed-controls input,.path-controls input{flex:1;min-width:0;}
+#comfyQuick .v-action{flex:none;margin:0!important;}
+#quickSamplerControls .size-fields{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) auto;align-items:end;}
+.estimateFields{white-space:nowrap;align-self:end;padding-bottom:7px;}
+:is(#quickSamplerControls,#ipSamplerFields) .output-fields{grid-template-columns:1fr;}
+#quickSamplerControls #sizeResolved{grid-column:1/-1;margin:6px 0;}
+:is(#quickSamplerControls,#ipSamplerFields) .count-controls input{width:45px;flex:none;text-align:center;}
+:is(#quickSamplerControls,#ipSamplerFields) .count-controls button{width:28px;}
+#quickSamplerControls>.wf-sampler>label{display:flex;align-items:center;gap:10px;margin-top:7px;}
+#ipSamplerFields .ip-fields{grid-template-columns:1fr;}
+#ipSamplerFields .ip-fields>label{flex-direction:row;align-items:center;justify-content:space-between;}
+#ipSamplerFields .ip-fields>label>input:not([type=checkbox]){width:120px;flex:none;}
+#ipSamplerFields .round-row input[type=checkbox]{width:14px!important;height:14px!important;min-height:14px!important;padding:0!important;}
+#settingsComfy .settings-grid{grid-template-columns:1fr;}#settingsComfy .quick-preview{margin:0;}#settingsComfy .auto-followLibrary{width:auto;margin:0;}
+
+#comfyQuick header #quickConnection{display:inline;}
+#quickSamplerControls .batch-row{grid-column:1/-1;flex-direction:row!important;align-items:center!important;gap:10px!important;}
+
+/* Compact quick settings: one setting per horizontal row. */
+html[data-ui="workbench"] #comfyQuick .wf-sampler-fields{grid-template-columns:minmax(0,1fr)!important;gap:5px!important}
+html[data-ui="workbench"] #comfyQuick .wf-sampler-fields>label{display:flex!important;flex-direction:row!important;justify-content:space-between;align-items:center!important;gap:8px!important;min-height:27px}
+html[data-ui="workbench"] #comfyQuick .wf-sampler-fields>label>:is(input,select){width:145px!important;flex:none}
+html[data-ui="workbench"] #comfyQuick .wf-sampler-fields>label>input[type=checkbox]{width:16px!important}
+html[data-ui="workbench"] #comfyQuick :is(.seed-controls,.count-controls){width:170px;flex:none;gap:4px}
+html[data-ui="workbench"] #comfyQuick :is(.seed-controls input,.path-controls input){width:0!important;flex:1}
+html[data-ui="workbench"] #comfyQuick :is(input,select){height:25px!important;min-height:25px!important;padding:3px 5px!important}
+html[data-ui="workbench"] #comfyQuick .wf-sampler{padding:8px 0!important}
+html[data-ui="workbench"] #comfyQuick .wf-sampler-head{margin-bottom:5px!important}
+html[data-ui="workbench"] #comfyQuick .resolution-summary{grid-column:1/-1;font-size:10px;color:#8fbddd;margin:1px 0 3px;line-height:1.5}
+html[data-ui="workbench"] #comfyQuick #sizeResolved{display:block;margin:0!important}
+html[data-ui="workbench"] #comfyQuick .estimateFields{display:block;padding:0}
+html[data-ui="workbench"] #comfyQuick header{position:relative;padding-top:8px!important;padding-bottom:8px!important}
+html[data-ui="workbench"] #comfyQuick header>div{flex:1;min-width:0}
+html[data-ui="workbench"] #comfyQuick .quick-model-row{display:flex;align-items:center;gap:5px;padding-right:3px}
+html[data-ui="workbench"] #comfyQuick .quick-model-row select{flex:1;width:0!important;margin:0!important}
+html[data-ui="workbench"] #comfyQuick .quick-model-row :is(#quickAdvanced,#ipAdvanced){display:grid!important;place-items:center;flex:none;width:26px!important;height:26px!important;margin:0!important;padding:0!important;background:#286fae!important;border:1px solid #568fba!important;font:20px/1 sans-serif!important;color:#edf6ff!important}
+html[data-ui="workbench"] #comfyQuick :is(#quickConnection,#ipConnection){display:block;margin:5px 0 0;font-size:10px;line-height:1.4;color:#e7a45d}
+html[data-ui="workbench"] #comfyQuick :is(#quickSettingsTitle,#quickProfile,#ipProfile){display:none!important}
+
+html[data-ui="workbench"] #comfyQuick header .quick-model-row{display:flex!important;flex-direction:row!important;width:100%!important;min-width:0;align-items:center!important}
+
+html[data-ui="workbench"] #comfyQuick{width:min(284px,calc(100vw - var(--rail-edge,68px)))!important}
+html[data-ui="workbench"] #comfyQuick .quick-body{display:block!important;padding:8px 10px!important}
+html[data-ui="workbench"] #comfyQuick header>div{width:calc(100% - 30px)!important}
+
+html[data-ui="workbench"] body #comfyQuick{width:min(284px,calc(100vw - var(--rail-edge,68px)))!important}
+html[data-ui="workbench"] body #comfyQuick [hidden]{display:none!important}
+html[data-ui="workbench"] body #comfyQuick .count-controls{width:108px!important;justify-content:flex-end}
+html[data-ui="workbench"] body #comfyQuick .batch-row{white-space:nowrap}
+
+/* Narrow quick settings (60% of the previous 284px panel). */
+html[data-ui="workbench"] body #comfyQuick{width:min(172px,calc(100vw - var(--rail-edge,68px)))!important}
+html[data-ui="workbench"] body #comfyQuick :is(header,.quick-body){padding:6px!important}
+html[data-ui="workbench"] body #comfyQuick header>div{width:100%!important}
+html[data-ui="workbench"] body #comfyQuick .quick-model-row{gap:4px!important;padding:0!important}
+html[data-ui="workbench"] body #comfyQuick #quickClose{display:none!important}
+html[data-ui="workbench"] body #comfyQuick #quickSettingsTabs{padding:5px 5px 0!important;gap:3px}
+html[data-ui="workbench"] body #comfyQuick #quickSettingsTabs button{height:24px!important;min-height:24px!important;padding:3px 2px!important;font-size:10px!important;white-space:nowrap}
+html[data-ui="workbench"] body #comfyQuick :is(input:not([type=checkbox]),select){height:24px!important;min-height:24px!important;font-size:10px!important;padding:3px!important}
+html[data-ui="workbench"] body #comfyQuick .wf-sampler-fields>label{gap:4px!important;font-size:10px!important;min-height:24px}
+html[data-ui="workbench"] body #comfyQuick .wf-sampler-fields>label>:is(input:not([type=checkbox]),select){width:94px!important}
+html[data-ui="workbench"] body #comfyQuick .seed-controls{width:130px!important;gap:3px!important}
+html[data-ui="workbench"] body #comfyQuick .seed-controls input{width:0!important;flex:1!important}
+html[data-ui="workbench"] body #comfyQuick .count-controls{width:86px!important;gap:3px!important}
+html[data-ui="workbench"] body #comfyQuick .count-controls input{width:32px!important}
+html[data-ui="workbench"] body #comfyQuick :is(.v-action,#quickAdvanced,#ipAdvanced){height:24px!important;min-height:24px!important;padding:3px 5px!important;font:10px/1.2 sans-serif!important;box-sizing:border-box}
+html[data-ui="workbench"] body #comfyQuick :is(#quickAdvanced,#ipAdvanced,.count-controls button){width:24px!important;padding:0!important;font-size:15px!important}
+html[data-ui="workbench"] body #comfyQuick :is(#wfSeedValue,#ipSeed){appearance:textfield;-moz-appearance:textfield}
+html[data-ui="workbench"] body #comfyQuick :is(#wfSeedValue,#ipSeed)::-webkit-inner-spin-button,html[data-ui="workbench"] body #comfyQuick :is(#wfSeedValue,#ipSeed)::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+
+html[data-ui="workbench"] body #comfyQuick .wf-sampler-fields>label[hidden]{display:none!important}
+html[data-ui="workbench"] #comfyQuick .wf-sampler-head{justify-content:space-between;align-items:center}
+html[data-ui="workbench"] #comfyQuick .wf-turbo-switch{margin-left:auto;display:inline-flex!important;align-items:center!important;gap:5px!important;cursor:pointer}
+html[data-ui="workbench"] #comfyQuick .wf-turbo-switch .ui-switch-label{font-size:10px!important;font-weight:600;color:#9cc7e4}
+html[data-ui="workbench"] #comfyQuick :is(.wf-turbo-switch,.wf-turbo-lora-switch) .ui-switch-track{width:28px!important;height:15px!important;flex:0 0 28px!important;box-sizing:border-box!important}
+html[data-ui="workbench"] #comfyQuick :is(.wf-turbo-switch,.wf-turbo-lora-switch) .ui-switch-knob{width:11px!important;height:11px!important;top:50%!important;left:2px!important;transform:translateY(-50%)!important}
+html[data-ui="workbench"] #comfyQuick :is(.wf-turbo-switch,.wf-turbo-lora-switch) input:checked+.ui-switch-track .ui-switch-knob{left:calc(100% - 13px)!important}
+html[data-ui="workbench"] #comfyQuick .wf-turbo-lora-switch{gap:0!important;flex:none!important}
+
+/* Fit controls to content, keeping the control column aligned to the right. */
+html[data-ui="workbench"] body #comfyQuick .seed-controls{width:130px!important;justify-content:flex-end}
+html[data-ui="workbench"] body #comfyQuick .seed-controls input{flex:none!important;width:130px!important;text-align:right}
+html[data-ui="workbench"] body #comfyQuick :is(.v-action,#quickAdvanced,#ipAdvanced){width:auto!important;min-width:0!important;height:22px!important;min-height:22px!important;padding:2px 5px!important;font:10px/1.2 sans-serif!important;flex:none}
+html[data-ui="workbench"] body #comfyQuick :is(#quickAdvanced,#ipAdvanced){width:22px!important;min-width:22px!important;height:22px!important;padding:0!important;font-size:16px!important;margin-left:auto!important}
+html[data-ui="workbench"] body #comfyQuick .count-controls{justify-content:flex-end!important;width:auto!important;margin-left:auto}
+html[data-ui="workbench"] body #comfyQuick .count-controls button{width:19px!important;min-width:19px!important;height:22px!important;padding:0!important;font-size:13px!important}
+html[data-ui="workbench"] body #comfyQuick .count-controls input{width:30px!important;flex:none}
+html[data-ui="workbench"] body #comfyQuick #quickSettingsTabs button{width:auto!important;flex:1;min-width:0;height:22px!important;min-height:22px!important;padding:2px 4px!important}
+
+/* Keep the seed inside the same right-aligned control column. */
+html[data-ui="workbench"] body #comfyQuick .seed-controls{width:94px!important;max-width:94px!important;margin-left:auto;min-width:0;flex:none}
+html[data-ui="workbench"] body #comfyQuick .seed-controls input{width:94px!important;max-width:100%!important;min-width:0;text-align:right;box-sizing:border-box}
+html[data-ui="workbench"] body #comfyQuick .resolution-summary{white-space:normal;line-height:1.6}
+html[data-ui="workbench"] body #comfyQuick #sizeResolved{display:inline!important;white-space:pre-line;margin:0!important}
+html[data-ui="workbench"] body #comfyQuick .estimateFields{display:inline!important;white-space:nowrap;padding:0}
+
+html[data-ui="workbench"] body #comfyQuick #quickUpscaleMode{font-size:9px!important}
+
+/* File/save uses the standard settings rows and switches. */
+html[data-ui="workbench"] #settingsFiles .settings-output-group{display:contents}
+html[data-ui="workbench"] #settingsScroll #settingsFiles .settings-path-row{grid-column:1/-1}
+#settingsFiles .settings-path-controls{display:flex;align-items:center;gap:6px;flex:1;min-width:0;max-width:460px}
+#settingsFiles .settings-path-controls input{flex:1;min-width:0;width:0}
+#settingsFiles .settings-path-controls button{flex:none}
+#settingsFiles .settings-row>span:first-child{flex:1;min-width:0}
+#settingsFiles .settings-row .ui-switch{flex:none}
+#settingsFiles .settings-row :is(small,p){overflow-wrap:anywhere}
+#settingsFiles .settings-row p:empty{display:none}
+
+/* Inpaint LLLite color-zoned denoise slider */
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-block{grid-column:1/-1;display:flex;flex-direction:column;gap:3px;padding:2px 0 6px;margin-bottom:2px;border-bottom:1px solid #2b4156}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-head{display:flex;align-items:center;justify-content:space-between;gap:6px}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-head label{display:inline!important;margin:0!important;font-size:10px!important;font-weight:600;color:#c8dff2!important;cursor:pointer}
+html[data-ui="workbench"] body #comfyQuick #ipDenoiseValue{width:auto!important;min-width:28px;text-align:right;font-size:10.5px;font-weight:700;font-variant-numeric:tabular-nums;color:#8ad0ff}
+html[data-ui="workbench"] body #comfyQuick #ipDenoiseValue[data-zone="0"]{color:#9eb5ca}
+html[data-ui="workbench"] body #comfyQuick #ipDenoiseValue[data-zone="1"]{color:#83c4f5}
+html[data-ui="workbench"] body #comfyQuick #ipDenoiseValue[data-zone="2"]{color:#7ee3be}
+html[data-ui="workbench"] body #comfyQuick #ipDenoiseValue[data-zone="3"]{color:#f3c178}
+html[data-ui="workbench"] body #comfyQuick #ipDenoise{
+  -webkit-appearance:none!important;appearance:none!important;
+  width:100%!important;height:7px!important;min-height:7px!important;
+  margin:3px 0 2px!important;padding:0!important;border-radius:999px!important;cursor:pointer;
+  background:linear-gradient(90deg,#354b5e 0%,#354b5e 35%,#3578ad 35%,#3578ad 65%,#2f9e82 65%,#2f9e82 85%,#b9843b 85%,#b9843b 100%)!important;
+  border:1px solid #3c5870!important;
+}
+html[data-ui="workbench"] body #comfyQuick #ipDenoise::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;width:13px;height:13px;border-radius:50%;
+  background:#e8f6ff;border:2px solid #205e93;box-shadow:0 1px 4px #0008;cursor:pointer;
+}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-scale{position:relative;height:12px;margin:0 2px 2px;font-size:8.5px;font-variant-numeric:tabular-nums;color:#6f8ea6;user-select:none}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-scale span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-scale span:first-child{transform:none}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-scale span:last-child{transform:translateX(-100%)}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-scale span.is-z1{color:#7cb6e6}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-scale span.is-z2{color:#77d9b5;font-weight:650}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-scale span.is-z3{color:#e8b970;font-weight:650}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zones{display:flex;flex-direction:column;gap:2px;margin-top:2px}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone{
+  display:flex;align-items:center;gap:4px;width:100%!important;height:auto!important;min-height:0!important;
+  padding:2px 4px!important;margin:0!important;border:1px solid transparent!important;border-radius:4px!important;
+  background:transparent!important;color:#7f9bb2!important;font:9px/1.25 sans-serif!important;text-align:left;cursor:pointer;
+  transition:background .12s,border-color .12s,color .12s;
+}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone:hover{background:#1d3144!important;color:#c2d8ea!important}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone b{font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap;flex:none;width:36px}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-dot{width:6px;height:6px;border-radius:50%;flex:none;display:inline-block}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-z0 .ip-denoise-dot{background:#5c768e}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-z1 .ip-denoise-dot{background:#3d89c7}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-z2 .ip-denoise-dot{background:#34b897}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-z3 .ip-denoise-dot{background:#d49844}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-active{background:#1c3145!important;border-color:#3a5975!important;color:#e6f2fc!important}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-active.is-z0{border-color:#5c768e!important}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-active.is-z1{border-color:#448cc7!important}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-active.is-z2{border-color:#36b595!important;background:#193836!important}
+html[data-ui="workbench"] body #comfyQuick .ip-denoise-zone.is-active.is-z3{border-color:#cf9645!important;background:#352a1b!important}

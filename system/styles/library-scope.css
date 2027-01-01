@@ -1,0 +1,22 @@
+/* A selected template owns the generated-image workspace. */
+html[data-ui="workbench"] #templateGallery.libraryShell[data-library-view="images"] .lib-workspace.with-preview,
+html[data-ui="workbench"] #templateGallery.libraryShell[data-library-view="favorites"] .lib-workspace.with-preview{grid-template-columns:minmax(0,1fr) 250px!important}
+html[data-ui="workbench"] #templateGallery.libraryShell[data-library-view="images"] #templateGalleryGrid,
+html[data-ui="workbench"] #templateGallery.libraryShell[data-library-view="favorites"] #templateGalleryGrid{grid-template-columns:1fr!important;align-content:start}
+#templateGallery.libraryShell[data-library-view="images"] .lib-preview,
+#templateGallery.libraryShell[data-library-view="favorites"] .lib-preview{min-width:0;overflow:hidden;gap:8px}
+#templateGallery.libraryShell[data-library-view="images"] .lib-preview-stage,
+#templateGallery.libraryShell[data-library-view="favorites"] .lib-preview-stage{flex:1 1 0!important;min-height:220px!important}
+#templateGallery.libraryShell .lib-prompt{flex:0 1 130px!important;min-height:80px;max-height:150px}
+#templateGallery.libraryShell .lib-nav button:disabled{opacity:.4;cursor:default}
+#templateGallery.libraryShell .lib-nav small{overflow-wrap:anywhere;line-height:1.5}
+.batch-progress{width:min(470px,calc(100vw - 40px));box-sizing:border-box;padding:26px;border:1px solid #4f7098;border-radius:18px;color:#e9f2ff;background:#172335;box-shadow:0 24px 100px #0009}
+.batch-progress::backdrop{background:#07101dcc;backdrop-filter:blur(3px)}
+.batch-progress h2{margin:0 0 22px;font-size:19px}.batch-line{display:flex;align-items:center;gap:12px}
+.batch-spinner{display:inline-block;width:22px;height:22px;border:3px solid #45607f;border-top-color:#73b7ff;border-radius:50%;animation:batch-spin .8s linear infinite;flex-shrink:0}
+@keyframes batch-spin{to{transform:rotate(360deg)}}
+.batch-progress progress{display:block;width:100%;height:13px;margin:20px 0 12px;accent-color:#6bb4ff}.batch-file{height:40px;overflow:hidden;overflow-wrap:anywhere;color:#c2d1e4;font-size:13px}.batch-progress small{color:#9fb4cf}.batch-progress button{float:right;padding:8px 18px;border:1px solid #6989b3;border-radius:8px;background:#294767;color:#fff;cursor:pointer}.batch-progress button:disabled{opacity:.5}
+.output-help{position:absolute;z-index:8;bottom:48px;left:50%;transform:translateX(-50%);width:min(440px,calc(100% - 32px));box-sizing:border-box;padding:15px 18px;border:1px solid #619bd0;border-radius:12px;background:#152b43f5;color:#eef6ff;box-shadow:0 8px 30px #0007;font-size:13px}.output-help strong{display:block;font-size:14px;line-height:1.5}.output-help p{margin:8px 0 12px;line-height:1.6;color:#b9cfe5}.output-help button,.output-setup button{border:1px solid #659ed6;border-radius:7px;padding:7px 12px;background:#285b8b;color:#fff;cursor:pointer}.output-setup{padding:12px;border:1px solid #527b9e;border-radius:10px;background:#1c3448;color:#d5e9fa;margin-bottom:12px}.output-setup p{margin:0 0 9px;line-height:1.5}.output-setup[hidden]{display:none}
+@media(max-width:1100px){html[data-ui="workbench"] #templateGallery.libraryShell[data-library-view="images"] .lib-workspace.with-preview,html[data-ui="workbench"] #templateGallery.libraryShell[data-library-view="favorites"] .lib-workspace.with-preview{grid-template-columns:minmax(0,1fr) 170px!important}}
+@media(max-width:620px){html[data-ui="workbench"] #templateGallery.libraryShell[data-library-view="images"] .lib-workspace.with-preview,html[data-ui="workbench"] #templateGallery.libraryShell[data-library-view="favorites"] .lib-workspace.with-preview{grid-template-columns:minmax(0,1fr) 100px!important}.output-help{padding:10px;bottom:42px}.output-help p{font-size:11px}#templateGallery.libraryShell .lib-prompt{max-height:110px}}
+#templateSourceLabel[hidden]{display:none!important}

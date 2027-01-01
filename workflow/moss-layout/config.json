@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "moss-layout",
+  "name": "MOSS",
+  "enabled": true,
+  "editor": "layout",
+  "adapter": "moss-layout",
+  "bindings": {
+    "negative": [
+      {
+        "node": "18:5",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "sampler": [
+      {
+        "node": "18:7",
+        "input": "",
+        "expectedClass": "KSampler"
+      }
+    ],
+    "output": [
+      {
+        "node": "9",
+        "input": "filename_prefix",
+        "expectedClass": "SaveImage"
+      }
+    ],
+    "positive": [
+      {
+        "node": "36",
+        "input": "prompt",
+        "expectedClass": "MOSSImageLayoutPrompt"
+      }
+    ],
+    "boundingBoxes": [
+      {
+        "node": "34",
+        "input": "",
+        "expectedClass": "CreateBoundingBoxes"
+      }
+    ],
+    "width": [
+      {
+        "node": "18:6",
+        "input": "width",
+        "expectedClass": "EmptyFlux2LatentImage"
+      }
+    ],
+    "height": [
+      {
+        "node": "18:6",
+        "input": "height",
+        "expectedClass": "EmptyFlux2LatentImage"
+      }
+    ]
+  },
+  "options": {},
+  "builtin": true,
+  "revision": 1,
+  "builtinGraphRevision": 2,
+  "run": {
+    "width": 1024,
+    "height": 1024,
+    "sizePreset": "1024x1024",
+    "sizeMultiplier": 1,
+    "samplerSeedMode": "random"
+  },
+  "seedModes": {
+    "18:7:seed": "randomize"
+  },
+  "seedPolicyRevision": 1,
+  "negativePolicyRevision": 1,
+  "modelType": "moss",
+  "mossBindingRevision": 1,
+  "graph": "workflow.api.json",
+  "modelNote": "## MOSS\n\n### 모델 다운로드\n\n#### diffusion_models\n\n- **기본**: [moss_image_base_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image)\n- **선택 프리셋**: `moss_image_base_bf16.safetensors`, [MossYume_v02.safetensors / MossYume_v02_int8_convrot.safetensors](https://huggingface.co/duongve/MossYume)\n\n#### text_encoders\n\n- [qwen3.5_9b_w4a8_gptq.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/blob/main/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors)\n\n#### vae\n\n- [flux2-vae_small.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/blob/main/vae/flux2-vae_small.safetensors)\n\n### 모델 저장 위치\n\n```text\nComfyUI/\n└── models/\n    ├── diffusion_models/\n    │   ├── moss_image_base_int8_convrot.safetensors\n    │   ├── moss_image_base_bf16.safetensors          (선택)\n    │   ├── MossYume_v02.safetensors                  (선택)\n    │   └── MossYume_v02_int8_convrot.safetensors     (선택)\n    ├── text_encoders/\n    │   └── qwen3.5_9b_w4a8_gptq.safetensors\n    └── vae/\n        └── flux2-vae_small.safetensors\n```\n\n확산 모델은 `ComfyUI 고급 설정 → 노드 연결`의 **확산 모델 (UNETLoader)** 드롭다운 또는 `더보기`에서 바꿀 수 있습니다.\n\n### ComfyUI\n\nMOSS-Image 기본 노드를 지원하는 ComfyUI가 필요합니다. 별도의 MOSS 커스텀 노드는 필요하지 않습니다."
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "graph": "workflow.api.json",
+  "id": "anima-inpaint",
+  "name": "ANIMA Inpaint",
+  "workspace": "inpaint",
+  "editor": "inpaint",
+  "adapter": "inpaint",
+  "bindings": {
+    "positive": [
+      {
+        "node": "54",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "negative": [
+      {
+        "node": "8",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "sampler": [
+      {
+        "node": "101",
+        "input": "",
+        "expectedClass": "KSampler"
+      }
+    ],
+    "image": [
+      {
+        "node": "138",
+        "input": "image",
+        "expectedClass": "LoadImage"
+      }
+    ],
+    "mask": [
+      {
+        "node": "125",
+        "input": "image",
+        "expectedClass": "LoadImage"
+      }
+    ]
+  },
+  "modelNote": "## ANIMA Inpaint\n\n### 모델 다운로드\n\n#### diffusion_models\n\n- [WAI-ANIMAInt8Mxfp8.safetensors](https://civitai.com/models/2758727/wai-anima-int8-mxfp8)\n\n#### text_encoders\n\n- [qwen_3_06b_base.safetensors](https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/text_encoders/qwen_3_06b_base.safetensors)\n\n#### vae\n\n- [qwen_image_vae.safetensors](https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/vae/qwen_image_vae.safetensors)\n\n#### model_patches\n\n- [anima-lllite-inpainting-v2.safetensors](https://huggingface.co/kohya-ss/Anima-LLLite/blob/main/anima-lllite-inpainting-v2.safetensors)\n\n### 모델 저장 위치\n\n```text\nComfyUI/\n└── models/\n    ├── diffusion_models/\n    │   └── WAI-ANIMAInt8Mxfp8.safetensors\n    ├── text_encoders/\n    │   └── qwen_3_06b_base.safetensors\n    ├── vae/\n    │   └── qwen_image_vae.safetensors\n    └── model_patches/\n        └── anima-lllite-inpainting-v2.safetensors\n```\n\n다운로드한 파일명과 워크플로의 모델 파일명을 맞춰 주세요. 파일명이 다르면 모델 로더에서 해당 파일을 선택하거나 파일명을 맞추면 됩니다.\n\n### 커스텀 노드\n\n- [ComfyUI-Anima-LLLite · kohya-ss](https://github.com/kohya-ss/ComfyUI-Anima-LLLite)\n- 설치 위치: `ComfyUI/custom_nodes/ComfyUI-Anima-LLLite/`"
+}

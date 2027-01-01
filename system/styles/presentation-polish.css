@@ -1,0 +1,53 @@
+/* Dividers take no extra vertical space; retain the ordinary row spacing. */
+html[data-ui="workbench"] #workspaceDictionary .dictionary-nav-link.category-divider-before{margin-top:0!important;padding-top:7px!important;border-top:1px solid #415269!important;}
+html[data-ui="workbench"] #workspaceDictionary .dictionary-section.category-divider-before{margin-top:0!important;padding-top:0!important;border-top:0!important;}
+html[data-ui="workbench"] #workspaceDictionary .dictionary-nav-title{font-size:11.5px!important;background:transparent!important;border:0!important;box-shadow:none!important;position:static!important;}
+html[data-ui="workbench"] #workspaceDictionary #RecommendTabBar{flex-basis:74px!important;width:74px!important;}
+html[data-ui="workbench"] #workspaceDictionary .dictionary-nav-link{word-break:keep-all;overflow-wrap:normal;}
+html[data-ui="workbench"] #workspaceDictionary #categoryRecommendTags .card-browser-grid{column-gap:11px!important;}
+html[data-ui="workbench"] #workspaceDictionary .dictionary-section{min-width:525px;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-score[data-score-tone="high"]{color:#99c2ff!important;}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-score[data-score-tone="low"]{color:#ff9999!important;}
+.recommend-draw-head{display:flex!important;align-items:center;justify-content:space-between;gap:8px;}
+.recommend-draw-head #autoRecommendRunBtn{flex:none!important;width:auto!important;margin:0!important;min-height:27px;padding:4px 12px;}
+html[data-ui="workbench"] #discardClear{background:#663f49!important;border-color:#a96d77!important;color:#f5d9df!important;}
+#ipHistoryDock{position:absolute;left:9px;bottom:9px;z-index:12;display:flex;gap:5px;}
+#ipHistoryDock button{display:grid;place-items:center;width:43.5px;height:40.5px;padding:4.5px;border:1px solid #52667d;border-radius:5px;background:#25384ce6;color:#d8e7f4;font-size:21px;}
+#ipHistoryDock #ipUndo{background:#59333ae6;border-color:#b65b68;color:#ffc0c7;}
+#ipHistoryDock #ipRedo{background:#254e3de6;border-color:#559771;color:#abe4bf;}
+#ipHistoryDock button:disabled{opacity:.4;}
+.wc-editor{max-height:94vh!important;}
+.wc-editor #wcTags{min-height:140px;}
+.wc-editor #wcHashtags{min-height:62px;max-height:120px;resize:vertical;}
+.wc-hashtag-suggestions{display:flex;flex-wrap:wrap;gap:4px;max-height:90px;overflow:auto;}
+.wc-hashtag-suggestions:empty{display:none;}
+.wc-hashtag-suggestions button{border:1px solid #52647b;background:#28384b;color:#cbd9e7;border-radius:4px;padding:2px 5px;font-size:10px;}
+
+html[data-ui="workbench"] .dictionary-section.category-divider-before>h3{margin-top:2px!important;}
+html[data-ui="workbench"] .auto-recommend-hand-footer:has(>#autoRecommendStatus:empty){display:none!important;}
+
+html[data-ui="workbench"] .cat-special{--cat-rgb:216,197,165!important;--block-accent-rgb:216,197,165!important;--recommend-accent-rgb:216,197,165!important;}
+html[data-ui="workbench"] .assembly-category-rail-btn.cat-special{color:#D8C5A5!important;border-color:#D8C5A55c!important;background:#D8C5A517!important;}
+html[data-ui="workbench"] .assembly-category-rail-btn.cat-special.active{border-color:#D8C5A5!important;background:#D8C5A53d!important;box-shadow:inset 0 2px 0 #D8C5A5!important;}
+
+html[data-ui="workbench"] #autoRecommendHand .tag-game-card:hover .browser-card-detail-button,html[data-ui="workbench"] #autoRecommendHand .tag-game-card:focus-within .browser-card-detail-button{opacity:.25;pointer-events:auto;}
+html[data-ui="workbench"] #autoRecommendHand .browser-card-detail-button:hover,html[data-ui="workbench"] #autoRecommendHand .browser-card-detail-button:focus-visible{opacity:.95!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-card-pane{justify-content:center!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-stage{align-items:center!important;}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-scale{transform-origin:center center!important;margin-top:0!important;}
+
+html[data-ui="workbench"] #autoRecommendHand .tag-game-card .browser-card-detail-button{opacity:.55;pointer-events:auto}
+html[data-ui="workbench"] #autoRecommendHand .tag-game-card:hover .browser-card-detail-button{opacity:.8}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-description-text{max-block-size:4.5em;overflow:auto;overflow-wrap:anywhere!important}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-tag-title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag-card-click-history{position:absolute;top:7px;left:8px;right:44px;display:flex;gap:3px;min-width:0;align-items:center}
+.tag-card-click-history button{flex:1 1 0;min-width:0;max-width:76px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:2px 4px;border:1px solid #43536a;border-radius:5px;background:#202c3a;color:#dce8f4;font-size:8px;line-height:1.3;cursor:pointer}
+@media(max-width:1000px){.tag-card-click-history button:nth-child(n+9){display:none}}
+@media(max-width:800px){.tag-card-click-history button:nth-child(n+7){display:none}}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-description-slot{display:flow-root;block-size:calc(4.5em + 47px);font-size:12px}
+html[data-ui="workbench"] #tagCardDetailDialog .tag-card-detail-shell{grid-template-rows:minmax(0,1fr)}
+
+
+html[data-ui="workbench"] #autoRecommendHand .draw-card-flash-in .tag-game-card-flash{animation-duration:220ms;animation-delay:0ms}
+
+.tag-card-click-history button[aria-current="true"]{border-color:#7ea9db;background:#29405a}

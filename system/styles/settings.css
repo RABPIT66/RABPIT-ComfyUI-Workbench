@@ -1,0 +1,8 @@
+/* Use the existing blue workflow action; other visual styles are unchanged. */
+html[data-ui="workbench"] :is(#comfyQuick #quickAdvanced,#ipSettings #ipAdvanced,.workflow-modalLora #wfImport){background:#286fae!important;border-color:#568fba!important;color:#edf6ff!important;}
+html[data-ui="workbench"] #settingsScroll .settings-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+html[data-ui="workbench"] #settingsScroll .settings-grid>.settings-row{grid-column:auto;}
+html[data-ui="workbench"] #settingsComfy .local-output{grid-column:1/-1;margin:8px 9px;padding-top:10px;}
+#settingsComfy .settings-row.auto-followLibrary{margin:0;width:auto;}
+#settingsComfy .settings-row>span:first-child{flex:1;}
+#settingsComfy .settings-row .ui-switch{flex:none;}

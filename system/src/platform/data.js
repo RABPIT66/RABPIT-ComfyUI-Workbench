@@ -1,0 +1,11 @@
+/* JSON access independent of HTTP: bundled scripts, explicit file import, or HTTP. */
+(()=>{'use strict';
+ const bundled=window.TaggerBundledData||={},imports=new Map(),scripts=new Map();
+ class MissingDataError extends Error{constructor(name){super(name+' 파일을 데이터 메뉴에서 불러오세요.');this.name='MissingDataError';}}
+ const known=['tag_dictionary.json','tag_recommendations.json','search_dictionary.json','character_dictionary.json'];
+ const ready=(async()=>{for(const name of known){const data=await TaggerStorage.get('data:'+name);if(data)imports.set(name,data);}})();
+ async function loadScript(path){if(!scripts.has(path))scripts.set(path,new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=path;s.onload=resolve;s.onerror=()=>reject(new MissingDataError(path));document.head.append(s);}));return scripts.get(path);}
+ async function readJson(name,{file,url}={}){await ready;if(file)return JSON.parse(await file.text());if(!TaggerPlatform.browser&&url){const response=await fetch(url);if(!response.ok)throw new MissingDataError(name);return response.json();}if(imports.has(name))return imports.get(name);if(Object.hasOwn(bundled,name))return bundled[name];if(window.TaggerDataSources?.[name]){await loadScript(window.TaggerDataSources[name]);return bundled[name];}if(location.protocol!=='file:'){const r=await fetch(url||'assets/json/'+encodeURIComponent(name));if(r.ok)return r.json();}throw new MissingDataError(name);}
+ async function importFile(file){const data=JSON.parse(await file.text());let name=file.name;if(data.schemaId==='image-tagger-tag-dictionary')name='tag_dictionary.json';else if(data.relations&&data.candidates&&Number(data.version)>=4)name='tag_recommendations.json';else if(!known.includes(name))throw Error('사전 또는 추천 JSON 파일을 선택하세요.');if(['search_dictionary.json','character_dictionary.json'].includes(name)&&(!Array.isArray(data)||data.some(row=>!row||typeof row.english_name!=='string'||!row.english_name.trim())))throw Error('태그 배열과 english_name이 있는 사전 JSON을 선택하세요.');if(name==='tag_dictionary.json'&&typeof validateTagDictionary==='function')validateTagDictionary(structuredClone(data));imports.set(name,data);await TaggerStorage.set('data:'+name,data);return name;}
+ window.TaggerData={ready,bundled,readJson,importFile,MissingDataError,peek:name=>imports.get(name)||bundled[name]};
+})();

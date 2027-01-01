@@ -1,0 +1,25 @@
+html[data-ui="workbench"] #generatedImageDialog .viewer-panel-head :is(#restoreGenerationTags,#recentTemplate,#recentDelete,#recentInpaintInpaintSettings){width:39px!important;height:39px!important;min-width:39px!important;min-height:39px!important;padding:6px!important}
+html[data-ui="workbench"] #generatedImageDialog #restoreGenerationTags.rollbackWorkHistory{background:#403054!important;border-color:#8e6ab1!important;color:#d5b4f7!important}
+html[data-ui="workbench"] #generatedImageDialog #restoreGenerationTags .rollback-glyph{font:32px/1 Arial,sans-serif!important;display:block}
+html[data-ui="workbench"] #generatedImageDialog #recentTemplate svg{width:27px!important;height:27px!important}
+html[data-ui="workbench"] #generatedImageDialog .viewer-panel-head{gap:8px!important}
+html[data-ui="workbench"] :is(button.generation-favorite-star,button.character-favorite-star,button.favorite-unified,button.template-star,button.image-favorite){color:#91a2af!important;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;font-family:Arial,sans-serif!important;font-size:25px!important;line-height:1!important;text-shadow:0 1px 3px #000b;transition:color .25s ease!important;cursor:pointer}
+html[data-ui="workbench"] :is(button.generation-favorite-star,button.character-favorite-star,button.favorite-unified,button.template-star,button.image-favorite):hover:not(:disabled),html[data-ui="workbench"] :is(button.generation-favorite-star,button.character-favorite-star,button.favorite-unified,button.template-star,button.image-favorite).is-favorite,html[data-ui="workbench"] :is(button.generation-favorite-star,button.character-favorite-star,button.favorite-unified,button.template-star,button.image-favorite)[aria-pressed="true"]{color:#f6ce48!important}
+html[data-ui="workbench"] .character-favorite .character-favorite-star{color:#f6ce48!important}
+/* Beat earlier library-specific icon overrides while retaining the same star glyph. */
+html[data-ui="workbench"] #templateGallery.libraryShell button.favorite-unified{background:transparent!important;border:0!important;box-shadow:none!important;color:#91a2af!important;font-size:25px!important;padding:1px!important}
+html[data-ui="workbench"] #templateGallery.libraryShell button.favorite-unified:hover:not(:disabled),html[data-ui="workbench"] #templateGallery.libraryShell button.favorite-unified.is-favorite,html[data-ui="workbench"] #templateGallery.libraryShell button.favorite-unified[aria-pressed="true"]{color:#f6ce48!important}
+
+/* Filled rounded stars; hover and active retain the shared yellow state. */
+html[data-ui="workbench"] :is(button.generation-favorite-star,button.character-favorite-star,button.favorite-unified,button.template-star,button.image-favorite)>svg{display:block;width:23px!important;height:23px!important;fill:currentColor!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #0009)}
+html[data-ui="workbench"] :is(button.generation-favorite-star,button.character-favorite-star,button.favorite-unified,button.template-star,button.image-favorite)>svg *{fill:currentColor!important}
+html[data-ui="workbench"] .lib-modal.favorite-confirm .lib-modal-actions .green{background:#153e32!important;border-color:#3c9f78!important;color:#77e4b0!important}
+html[data-ui="workbench"] .lib-modal.favorite-confirm .lib-modal-actions .red{background:#472731!important;border-color:#a95663!important;color:#ff8b9a!important}
+/* Slideshow controls have their own button colors; favorites keep the shared states. */
+html[data-ui="workbench"] .slideshowWorkHistory footer button.favorite-unified{color:#91a2af!important;background:transparent!important;border:0!important;box-shadow:none!important}
+html[data-ui="workbench"] .slideshowWorkHistory footer button.favorite-unified:hover:not(:disabled),html[data-ui="workbench"] .slideshowWorkHistory footer button.favorite-unified.is-favorite,html[data-ui="workbench"] .slideshowWorkHistory footer button.favorite-unified[aria-pressed="true"]{color:#f6ce48!important}
+
+.gallery-source{min-width:0!important;max-width:100%!important}.gallery-source span,.work-source strong,#templateFolder{min-width:0;max-width:100%;white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word;line-height:1.45}.gallery-source span{display:block}.template-countRestore{position:absolute;left:8px;bottom:8px;padding:3px 7px;border-radius:9px;background:#162c42e8;color:#b9dcff;font-size:12px;pointer-events:none}.tag-location{animation:tag-location 2s ease-out}@keyframes tag-location{0%,30%{outline:3px solid #6ea8ff;outline-offset:2px}100%{outline:3px solid transparent;outline-offset:2px}}
+
+/* The legacy favorites tab is superseded by the dedicated favorites menu. */
+html[data-ui="workbench"] #generatedImageDialog #generatedLibraryFavorites{display:none!important;}

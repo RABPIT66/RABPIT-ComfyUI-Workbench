@@ -1,0 +1,805 @@
+{
+  "groups": [
+    [
+      "base",
+      "Base자세"
+    ],
+    [
+      "standing",
+      "선 자세"
+    ],
+    [
+      "sitting",
+      "앉은 자세"
+    ],
+    [
+      "lying",
+      "누운 자세"
+    ],
+    [
+      "floating",
+      "띄운 자세"
+    ],
+    [
+      "standing-position",
+      "선 체위"
+    ],
+    [
+      "sitting-position",
+      "앉은 체위"
+    ],
+    [
+      "lying-position",
+      "누운 체위"
+    ]
+  ],
+  "poses": [
+    {
+      "code": "S110",
+      "tags": [
+        "standing"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S110",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S120",
+      "tags": [
+        "sitting"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S120",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S130",
+      "tags": [
+        "kneeling"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S130",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S140",
+      "tags": [
+        "squatting"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S140",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S210",
+      "tags": [
+        "all fours"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S210",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S220",
+      "tags": [
+        "bent over"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S220",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S230",
+      "tags": [
+        "top-down bottom-up"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S230",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S310",
+      "tags": [
+        "on back"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S310",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S320",
+      "tags": [
+        "on side"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S320",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S330",
+      "tags": [
+        "on stomach"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S600 → S330"
+    },
+    {
+      "code": "S420",
+      "tags": [
+        "spread eagle position"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S420",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S440",
+      "tags": [
+        "hogtie"
+      ],
+      "group": "base",
+      "label": "Base자세",
+      "legacyCode": "S440",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S111",
+      "tags": [
+        "standing",
+        "standing on one leg"
+      ],
+      "group": "standing",
+      "label": "선 자세",
+      "legacyCode": "S111",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S112",
+      "tags": [
+        "standing",
+        "contrapposto"
+      ],
+      "group": "standing",
+      "label": "선 자세",
+      "legacyCode": "S112",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S114",
+      "tags": [
+        "standing",
+        "standing split"
+      ],
+      "group": "standing",
+      "label": "선 자세",
+      "legacyCode": "S114",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S115",
+      "tags": [
+        "standing",
+        "twisted torso"
+      ],
+      "group": "standing",
+      "label": "선 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S601 → S115"
+    },
+    {
+      "code": "S430",
+      "tags": [
+        "strappado"
+      ],
+      "group": "standing",
+      "label": "선 자세",
+      "legacyCode": "S430",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S121",
+      "tags": [
+        "sitting",
+        "on chair"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "S121",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S123",
+      "tags": [
+        "sitting",
+        "on ground"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "S123",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S124",
+      "tags": [
+        "sitting",
+        "sitting on person"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "S124",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S125",
+      "tags": [
+        "sitting",
+        "leaning forward"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S505 → S125"
+    },
+    {
+      "code": "S126",
+      "tags": [
+        "sitting",
+        "leaning back"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S506 → S126"
+    },
+    {
+      "code": "S127",
+      "tags": [
+        "sitting",
+        "yokozuwari"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S602 → S127"
+    },
+    {
+      "code": "S129",
+      "tags": [
+        "sitting",
+        "sitting backwards"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S604 → S129"
+    },
+    {
+      "code": "S131",
+      "tags": [
+        "kneeling",
+        "seiza"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "S131",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S132",
+      "tags": [
+        "kneeling",
+        "wariza"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "S132",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S133",
+      "tags": [
+        "kneeling",
+        "on one knee"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "S133",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S134",
+      "tags": [
+        "kneeling",
+        "dogeza"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "S134",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S135",
+      "tags": [
+        "kneeling",
+        "leaning forward"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S503 → S135"
+    },
+    {
+      "code": "S136",
+      "tags": [
+        "kneeling",
+        "leaning back"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S504 → S136"
+    },
+    {
+      "code": "S141",
+      "tags": [
+        "squatting",
+        "frogtie"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "S450",
+      "status": "변경",
+      "note": "번호 규칙 수정: S450 → S141"
+    },
+    {
+      "code": "S142",
+      "tags": [
+        "squatting",
+        "leaning forward"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S501 → S142"
+    },
+    {
+      "code": "S143",
+      "tags": [
+        "squatting",
+        "leaning back"
+      ],
+      "group": "sitting",
+      "label": "앉은 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S502 → S143"
+    },
+    {
+      "code": "S240",
+      "tags": [
+        "arched back"
+      ],
+      "group": "lying",
+      "label": "누운 자세",
+      "legacyCode": "S240",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S311",
+      "tags": [
+        "on back",
+        "folded"
+      ],
+      "group": "lying",
+      "label": "누운 자세",
+      "legacyCode": "S311",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S312",
+      "tags": [
+        "on back",
+        "reclining"
+      ],
+      "group": "lying",
+      "label": "누운 자세",
+      "legacyCode": "S312",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S331",
+      "tags": [
+        "on stomach",
+        "the pose"
+      ],
+      "group": "lying",
+      "label": "누운 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S606 → S313"
+    },
+    {
+      "code": "S321",
+      "tags": [
+        "on side",
+        "fetal position"
+      ],
+      "group": "lying",
+      "label": "누운 자세",
+      "legacyCode": "S321",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S322",
+      "tags": [
+        "on side",
+        "knees to chest"
+      ],
+      "group": "lying",
+      "label": "누운 자세",
+      "legacyCode": "S322",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S410",
+      "tags": [
+        "suspension"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "S410",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "S510",
+      "tags": [
+        "shoulder carry"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S607 → S510"
+    },
+    {
+      "code": "S520",
+      "tags": [
+        "piggyback"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S608 → S520"
+    },
+    {
+      "code": "S530",
+      "tags": [
+        "princess carry"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S609 → S530"
+    },
+    {
+      "code": "S540",
+      "tags": [
+        "carrying person"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S610 → S540"
+    },
+    {
+      "code": "S550",
+      "tags": [
+        "hanging"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S611 → S550"
+    },
+    {
+      "code": "S560",
+      "tags": [
+        "lifting person"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S612 → S560"
+    },
+    {
+      "code": "S570",
+      "tags": [
+        "full nelson"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "",
+      "status": "신규",
+      "note": "번호 규칙 수정: S613 → S570"
+    },
+    {
+      "code": "X250",
+      "tags": [
+        "suspended congress"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "X250",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X260",
+      "tags": [
+        "reverse suspended congress"
+      ],
+      "group": "floating",
+      "label": "띄운 자세",
+      "legacyCode": "X260",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X110",
+      "tags": [
+        "standing doggystyle"
+      ],
+      "group": "standing-position",
+      "label": "선 체위",
+      "legacyCode": "X110",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X130",
+      "tags": [
+        "standing sex"
+      ],
+      "group": "standing-position",
+      "label": "선 체위",
+      "legacyCode": "X130",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X210",
+      "tags": [
+        "cowgirl position"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "X210",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X211",
+      "tags": [
+        "cowgirl position",
+        "leaning forward"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "",
+      "status": "신규",
+      "note": ""
+    },
+    {
+      "code": "X212",
+      "tags": [
+        "cowgirl position",
+        "leaning back"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "",
+      "status": "신규",
+      "note": ""
+    },
+    {
+      "code": "X220",
+      "tags": [
+        "reverse cowgirl position"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "X220",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X221",
+      "tags": [
+        "reverse cowgirl position",
+        "leaning forward"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "",
+      "status": "신규",
+      "note": ""
+    },
+    {
+      "code": "X222",
+      "tags": [
+        "reverse cowgirl position",
+        "leaning back"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "",
+      "status": "신규",
+      "note": ""
+    },
+    {
+      "code": "X230",
+      "tags": [
+        "squatting cowgirl position"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "X230",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X240",
+      "tags": [
+        "dildo riding"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "X240",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X270",
+      "tags": [
+        "upright straddle"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "X270",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X280",
+      "tags": [
+        "reverse upright straddle"
+      ],
+      "group": "sitting-position",
+      "label": "앉은 체위",
+      "legacyCode": "X280",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X310",
+      "tags": [
+        "doggystyle"
+      ],
+      "group": "lying-position",
+      "label": "누운 체위",
+      "legacyCode": "X310",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X320",
+      "tags": [
+        "prone bone"
+      ],
+      "group": "lying-position",
+      "label": "누운 체위",
+      "legacyCode": "X320",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X330",
+      "tags": [
+        "69"
+      ],
+      "group": "lying-position",
+      "label": "누운 체위",
+      "legacyCode": "",
+      "status": "신규",
+      "note": ""
+    },
+    {
+      "code": "X410",
+      "tags": [
+        "missionary"
+      ],
+      "group": "lying-position",
+      "label": "누운 체위",
+      "legacyCode": "X410",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X420",
+      "tags": [
+        "mating press"
+      ],
+      "group": "lying-position",
+      "label": "누운 체위",
+      "legacyCode": "X420",
+      "status": "유지",
+      "note": ""
+    },
+    {
+      "code": "X430",
+      "tags": [
+        "spooning"
+      ],
+      "group": "lying-position",
+      "label": "누운 체위",
+      "legacyCode": "X430",
+      "status": "유지",
+      "note": ""
+    }
+  ],
+  "aliases": {}
+}

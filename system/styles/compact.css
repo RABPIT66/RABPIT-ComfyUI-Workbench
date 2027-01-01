@@ -1,0 +1,18 @@
+/* : use the LoRA opening animation and attach all three drawers to the rail. */
+html[data-ui="workbench"] :is(#loraDrawer,#comfyQuick){left:var(--rail-edge,68px)!important;animation:lora-slide .18s ease-out;}
+html[data-ui="workbench"] #comfyQuick{width:min(228px,calc(100vw - var(--rail-edge,68px)))!important;}
+html[data-ui="workbench"] #comfyQuick .quick-body{padding:8px;}
+html[data-ui="workbench"] :is(#quickSamplerControls,#ipSamplerFields)>.wf-sampler:first-child{border-top:0;padding-top:0;margin-top:0;}
+html[data-ui="workbench"] :is(#quickSamplerControls,#ipSamplerFields) .wf-sampler-fields{gap:6px;}
+html[data-ui="workbench"] #quickSamplerControls .sampler-fields,html[data-ui="workbench"] #ipSamplerFields .sampler-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.6fr);}
+html[data-ui="workbench"] #quickSamplerControls .size-fields{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) auto;gap:5px;}
+html[data-ui="workbench"] #comfyQuick :is(input:not([type=checkbox]),select){height:24px;min-height:24px;padding:3px;text-align:center;}
+html[data-ui="workbench"] #ipSamplerFields .ip-fields>label>input:not([type=checkbox]){width:72px;}
+html[data-ui="workbench"] #comfyQuick .count-controls input{width:32px;}
+html[data-ui="workbench"] #comfyQuick .count-controls button{width:23px;}
+html[data-ui="workbench"] #comfyQuick .v-action{padding:4px;min-width:0;}
+html[data-ui="workbench"] :is(#wfPath,#ipOutputPath){text-align:left;}
+html[data-ui="workbench"] :is(#wfSeedMode,#ipSeedMode):is(.seed-fixed,:has(option[value=fixed]:checked)),html[data-ui="workbench"] :is(#wfSeedMode,#ipSeedMode) option[value=fixed]{color:#ff8585!important;}
+html[data-ui="workbench"] #comfyQuick select option:not([value=fixed]){color:#d3e2ed;}
+html[data-ui="workbench"] #settingsScroll select:is([data-setting-key=extendedDictionaryMode],[data-setting-key=tagDeleteMode]){width:110px!important;min-width:110px!important;max-width:110px!important;font-size:9px!important;}
+@media(prefers-reduced-motion:reduce){html[data-ui="workbench"] :is(#loraDrawer,#comfyQuick){animation:none;}}

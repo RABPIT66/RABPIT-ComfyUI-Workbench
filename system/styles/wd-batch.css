@@ -1,0 +1,44 @@
+html[data-ui="workbench"] #wdBatchDialog{position:fixed;z-index:430;left:calc(var(--rail-edge,68px) + 12px);right:12px;top:42px;bottom:12px;width:calc(100vw - var(--rail-edge,68px) - 24px);height:calc(100vh - 54px);max-width:none;max-height:none;margin:0;box-sizing:border-box}
+#wdBatchDialog [hidden]{display:none!important}
+.wd-batch-body{display:grid;grid-template-columns:270px minmax(0,1fr);flex:1;min-height:0;overflow:hidden}
+.wd-batch-options{padding:14px;background:#192b3b;border-right:1px solid #40566a;overflow:auto;min-width:0}
+.wd-batch-options label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#bed5e6;margin:0 0 14px}
+.wd-batch-options :is(select,textarea){box-sizing:border-box;max-width:100%;width:100%;min-width:0;border:1px solid #4a667d;border-radius:5px;background:#11202e;color:#dcebf5;padding:8px;font:12px/1.5 sans-serif}
+.wd-batch-options textarea{resize:vertical;min-height:72px}
+.wd-batch-options output{color:#8acbff;font-variant-numeric:tabular-nums}
+.wd-batch-options input[type=range]{width:100%;accent-color:#65b6eb}
+.wd-batch-note,#wdBatchModelStatus{font-size:11px;color:#93b0c5;line-height:1.6;overflow-wrap:anywhere}
+.wd-batch-results{min-width:0;min-height:0;display:flex;flex-direction:column;background:#142434}
+.wd-batch-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:9px 12px;border-bottom:1px solid #3e566a;flex:none;font-size:12px;color:#abc6da}
+.wd-batch-toolbar label{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.wd-batch-filters{display:flex;flex-wrap:wrap;gap:4px}
+.wd-batch-filters button{padding:3px 8px;min-height:24px;border:1px solid #446078!important;border-radius:4px;background:#1a2e40!important;color:#a8c3d7!important;font-size:11px;cursor:pointer;box-shadow:none!important}
+.wd-batch-filters button[aria-pressed=true]{background:#245f99!important;border-color:#64a9e1!important;color:#edf7ff!important;font-weight:600}
+#wdBatchSearch{flex:1;min-width:100px;max-width:260px;padding:6px 8px;border-radius:5px;border:1px solid #47637b;background:#11202e;color:#d4e6f4}
+#wdBatchCount{margin-left:auto;font-size:11px}
+#wdBatchGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:12px;padding:12px;overflow:auto;min-height:0;align-content:start;flex:1}
+.wd-batch-card{min-width:0;padding:9px;border:1px solid #3d5367;border-radius:7px;background:#1c3042;color:#c2d9e9;align-self:start}
+.wd-batch-card.is-selected{border-color:#7cbfea;background:#21445e;box-shadow:inset 0 0 0 1px #6ca9d4}
+.wd-batch-pick{display:flex;align-items:start;gap:6px;font-size:11px;line-height:1.4;overflow-wrap:anywhere;cursor:pointer}
+#wdBatchDialog input[type=checkbox]{appearance:auto!important;width:14px!important;height:14px!important;min-width:14px!important;flex:none;accent-color:#61b9ee;margin:1px 0 0}
+.wd-batch-card img{display:block;width:100%;height:150px;object-fit:contain;background:#0f1c29;margin:8px 0;border-radius:4px;cursor:pointer}
+.wd-batch-card>b{font-size:12px;font-weight:600}
+.wd-batch-row-status{font-size:11px;color:#a3c7df;line-height:1.5;min-height:17px;overflow-wrap:anywhere}
+.wd-batch-row-status.is-error{color:#ffb2b5}
+.wd-batch-card summary{font-size:11px;color:#b9d5ed;cursor:pointer}
+.wd-batch-tags{font-size:11px;line-height:1.6;overflow-wrap:anywhere;max-height:160px;overflow:auto;color:#abd9c6}
+.wd-batch-footer{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;flex:none;padding:10px 12px;background:#1b2e40;border-top:1px solid #435a70}
+#wdBatchStatus{flex:1 1 160px;font-size:11px;line-height:1.5;margin:0;color:#a4c8e2;overflow-wrap:anywhere}
+.wd-batch-footer button,#wdBatchRefresh{padding:7px 10px;border-radius:5px;cursor:pointer;font:12px sans-serif}
+html[data-ui="workbench"] :is(#wdBatchOpen,#wdBatchAnalyze,#wdBatchApply){background:#245f99!important;border-color:#64a9e1!important;color:#edf7ff!important}
+html[data-ui="workbench"] #wdBatchStop{background:#783e54!important;border-color:#bd738b!important;color:#ffdae3!important}
+#wdBatchDialog button:disabled{opacity:.45;cursor:default}
+#wdBatchProgress{width:100px;height:8px;accent-color:#64c6c2}
+.wd-batch-empty{grid-column:1/-1;color:#9dbbd0;font-size:13px;padding:25px;text-align:center}
+html.compact-popup-layout #wdBatchDialog .wd-batch-body{display:flex;flex-direction:column;overflow:auto}
+html.compact-popup-layout #wdBatchDialog .wd-batch-options{flex:none;overflow:visible;border-right:0;border-bottom:1px solid #40566a;padding:10px}
+html.compact-popup-layout #wdBatchDialog .wd-batch-results{flex:none;overflow:visible;min-height:0}
+html.compact-popup-layout #wdBatchDialog #wdBatchGrid{overflow:visible;flex:none;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));padding:8px;gap:8px}
+html.compact-popup-layout #wdBatchDialog .wd-batch-options :is(textarea,select){font-size:16px}
+html.compact-popup-layout #wdBatchDialog .wd-batch-footer{padding:8px}
+@media(max-width:400px){#wdBatchDialog .wd-batch-footer button{font-size:11px;padding:7px}}

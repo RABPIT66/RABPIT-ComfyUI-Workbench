@@ -1,0 +1,929 @@
+
+
+  /* Keypoint/tag-block palette unification */
+  .assembly-block.cat-expression-view,
+  .cat-expression-view {
+    --cat-rgb:50,216,255 !important;
+  }
+  .assembly-block.cat-expression-view {
+    border-color:rgba(50,216,255,.46) !important;
+    background:linear-gradient(180deg,rgba(224,249,255,.96),rgba(246,253,255,.95)) !important;
+  }
+  #promptPreview .auto-tag-chip.auto-cat-expression-view {
+    background:rgba(50,216,255,.16) !important;
+    border-color:rgba(50,216,255,.52) !important;
+    color:#dffaff !important;
+  }
+
+  .assembly-block.cat-limbs,
+  .cat-limbs { --cat-rgb:77,143,232 !important; }
+
+  .assembly-block.cat-torso,
+  .cat-torso { --cat-rgb:232,93,93 !important; }
+  .assembly-block.cat-torso {
+    border-color:rgba(232,93,93,.42) !important;
+    background:linear-gradient(180deg,rgba(255,237,237,.95),rgba(247,253,247,.94)) !important;
+  }
+
+  .assembly-block.cat-genitals,
+  .cat-genitals { --cat-rgb:205,92,159 !important; }
+  .assembly-block.cat-internal-view,
+  .cat-internal-view { --cat-rgb:73,177,184 !important; }
+
+  /* Row-level palette for blocks that contain multiple body regions. */
+  #recognizedPromptPreview .assembly-row[data-tone="head"] {
+    --row-rgb:50,216,255;
+  }
+  #recognizedPromptPreview .assembly-row[data-tone="arms"] {
+    --row-rgb:77,143,232;
+  }
+  #recognizedPromptPreview .assembly-row[data-tone="legs"] {
+    --row-rgb:66,95,168;
+  }
+  #recognizedPromptPreview .assembly-row[data-tone="chest"] {
+    --row-rgb:232,93,93;
+  }
+  #recognizedPromptPreview .assembly-row[data-tone="abdomen"] {
+    --row-rgb:101,185,110;
+  }
+  #recognizedPromptPreview .assembly-row[data-tone] {
+    border-left:2px solid rgba(var(--row-rgb,var(--cat-rgb,var(--block-accent-rgb,160,174,198))),.62) !important;
+    background:linear-gradient(90deg,rgba(var(--row-rgb,var(--cat-rgb,var(--block-accent-rgb,160,174,198))),.075),transparent 58%) !important;
+  }
+
+  #categoryRecommendTags .recommend-subgroup-box[data-tone="head"] { --recommend-group-rgb:50,216,255; }
+  #categoryRecommendTags .recommend-subgroup-box[data-tone="arms"] { --recommend-group-rgb:77,143,232; }
+  #categoryRecommendTags .recommend-subgroup-box[data-tone="legs"] { --recommend-group-rgb:66,95,168; }
+  #categoryRecommendTags .recommend-subgroup-box[data-tone="chest"] { --recommend-group-rgb:232,93,93; }
+  #categoryRecommendTags .recommend-subgroup-box[data-tone="abdomen"] { --recommend-group-rgb:101,185,110; }
+
+
+
+  /* workbench introduced overly pale surfaces for these two blocks.
+     Bring them back to the same dark, tinted treatment as every other category. */
+  #recognizedPromptPreview .assembly-block.expression-block,
+  #recognizedPromptPreview .assembly-block.cat-expression-view {
+    --cat-rgb:50,216,255 !important;
+    background:linear-gradient(180deg,rgba(34,118,136,.20),rgba(34,43,50,.97)) !important;
+    border-color:rgba(50,216,255,.48) !important;
+  }
+  #recognizedPromptPreview .assembly-block.cat-torso {
+    --cat-rgb:232,93,93 !important;
+    background:linear-gradient(180deg,rgba(136,61,61,.19),rgba(47,37,39,.97)) !important;
+    border-color:rgba(232,93,93,.48) !important;
+  }
+
+  /* Every tag already added to the assembly is an affirmative/current selection:
+     use one consistent green treatment instead of recommendation-state gray/red/blue. */
+  #recognizedPromptPreview .assembly-chip,
+  #recognizedPromptPreview .assembly-chip.recommended,
+  #recognizedPromptPreview .assembly-chip.discouraged,
+  #recognizedPromptPreview .assembly-chip.muted {
+    opacity:1 !important;
+    color:#e4f8ea !important;
+    background:rgba(69,153,100,.24) !important;
+    border-color:rgba(92,190,126,.62) !important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.045) !important;
+  }
+  #recognizedPromptPreview .assembly-chip:hover,
+  #recognizedPromptPreview .assembly-chip.recommended:hover,
+  #recognizedPromptPreview .assembly-chip.discouraged:hover {
+    background:rgba(78,171,112,.32) !important;
+    border-color:rgba(112,211,146,.78) !important;
+  }
+  #recognizedPromptPreview .assembly-chip .assembly-score {
+    margin-left:2px;
+    color:#aee8bf !important;
+    font-size:9px;
+    font-weight:800;
+    font-variant-numeric:tabular-nums;
+    white-space:nowrap;
+    opacity:.92;
+  }
+  body.settings-hide-recommend-scores #recognizedPromptPreview .assembly-chip .assembly-score {
+    display:none !important;
+  }
+
+  /* Preserve the X as the destructive affordance. */
+  #recognizedPromptPreview .assembly-chip .assembly-remove {
+    color:#ff6973 !important;
+  }
+
+
+
+  /* Selected assembly tags remain green, but only as a subtle state cue. */
+  #recognizedPromptPreview .assembly-chip,
+  #recognizedPromptPreview .assembly-chip.recommended,
+  #recognizedPromptPreview .assembly-chip.discouraged,
+  #recognizedPromptPreview .assembly-chip.muted {
+    opacity:1 !important;
+    color:#dce7df !important;
+    background:rgba(66,110,82,.16) !important;
+    border-color:rgba(97,157,119,.44) !important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.035) !important;
+  }
+  #recognizedPromptPreview .assembly-chip:hover,
+  #recognizedPromptPreview .assembly-chip.recommended:hover,
+  #recognizedPromptPreview .assembly-chip.discouraged:hover {
+    background:rgba(72,126,91,.21) !important;
+    border-color:rgba(111,176,134,.56) !important;
+  }
+  #recognizedPromptPreview .assembly-chip .assembly-score {
+    color:#add2b9 !important;
+    opacity:.82 !important;
+  }
+
+  /* The recommendation-navigation hit area is the entire horizontal row.
+     Chips/info/buttons remain their own controls and are excluded in JS. */
+  #recognizedPromptPreview .assembly-row {
+    cursor:pointer;
+  }
+  #recognizedPromptPreview .assembly-row-values {
+    cursor:pointer;
+  }
+  #recognizedPromptPreview .assembly-chip,
+  #recognizedPromptPreview .assembly-info-wrap,
+  #recognizedPromptPreview button,
+  #recognizedPromptPreview input,
+  #recognizedPromptPreview select,
+  #recognizedPromptPreview textarea {
+    cursor:default;
+  }
+  #recognizedPromptPreview .assembly-row:hover {
+    background-color:rgba(255,255,255,.025) !important;
+  }
+
+
+
+  #recognizedPromptPreview .assembly-block.cat-clothing,
+  .cat-clothing { --cat-rgb:184,145,225 !important; }
+  #recognizedPromptPreview .assembly-block.cat-clothing {
+    background:linear-gradient(180deg,rgba(92,70,122,.20),rgba(40,36,47,.97)) !important;
+    border-color:rgba(184,145,225,.48) !important;
+  }
+
+
+
+  /* Recommendation/auto-prompt score numerals: heavier and more compact. */
+  .recommend-chip .score,
+  .tag-search-chip .score,
+  .auto-tag-chip .score,
+  #recognizedPromptPreview .assembly-score {
+    font-weight: 900 !important;
+    letter-spacing: -.085em !important;
+    line-height: 1 !important;
+  }
+
+  /* Assembly chips: keep the green selected state, but separate the score visually. */
+  #recognizedPromptPreview .assembly-chip {
+    gap: 2px !important;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+    font-size: 9.8px !important;
+  }
+  #recognizedPromptPreview .assembly-chip .assembly-score {
+    color: #ffd27d !important;
+    font-size: 8.9px !important;
+    text-shadow: 0 0 5px rgba(255,210,125,.22);
+    opacity: 1 !important;
+    flex: 0 0 auto;
+    margin-left: 1px;
+  }
+  #recognizedPromptPreview .assembly-chip .assembly-remove {
+    margin-left: 1px !important;
+  }
+
+  /* Special recommendation layout: paired two-arm / one-arm columns. */
+  #categoryRecommendTags .recommend-arm-pair-wrap {
+    width: 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    gap: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(var(--recommend-accent-rgb),.40);
+    background: rgba(var(--recommend-accent-rgb),.035);
+    box-sizing: border-box;
+  }
+  #categoryRecommendTags .recommend-arm-pair-col {
+    min-width: 0;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    overflow: hidden;
+  }
+  #categoryRecommendTags .recommend-arm-pair-col + .recommend-arm-pair-col {
+    border-left: 1px solid rgba(235,241,250,.30) !important;
+  }
+  #categoryRecommendTags .recommend-arm-pair-col .recommend-pair-inner {
+    min-width: 0;
+  }
+  #categoryRecommendTags .recommend-arm-pair-col .recommend-subgroup-title {
+    margin: 0 !important;
+    padding: 6px 7px 5px !important;
+    border-bottom: 1px solid rgba(var(--recommend-accent-rgb),.22) !important;
+    background: linear-gradient(90deg,rgba(255,255,255,.10),rgba(var(--recommend-accent-rgb),.09));
+    font-size: 10.2px !important;
+    text-align: center;
+    cursor: default !important;
+  }
+  #categoryRecommendTags .recommend-arm-pair-tags {
+    display: grid !important;
+    grid-template-columns: minmax(0,1fr);
+    gap: 3px !important;
+    padding: 5px !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  #categoryRecommendTags .recommend-arm-pair-cell {
+    min-width: 0;
+    height: 23px;
+    display: flex;
+    align-items: stretch;
+  }
+  #categoryRecommendTags .recommend-arm-pair-empty {
+    width: 100%;
+    min-width: 0;
+    border: 1px dashed rgba(255,255,255,.055);
+    border-radius: 999px;
+    opacity: .38;
+    box-sizing: border-box;
+  }
+  #categoryRecommendTags .recommend-arm-pair-cell .recommend-chip {
+    width: 100%;
+    min-width: 0;
+    height: 23px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    gap: 2px !important;
+    padding: 2px 5px !important;
+    font-size: 9.2px !important;
+    letter-spacing: -.12px;
+    overflow: hidden;
+  }
+  #categoryRecommendTags .recommend-arm-pair-cell .recommend-chip > span:first-child {
+    min-width: 0;
+    flex: 1 1 auto;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  #categoryRecommendTags .recommend-arm-pair-cell .recommend-chip .score {
+    flex: 0 0 auto;
+    font-size: 8.7px !important;
+    letter-spacing: -.10em !important;
+    margin-left: auto;
+  }
+
+
+
+  /* Covariance/recommendation scores: near-white, compact numerals for maximum readability. */
+  #categoryRecommendTags .recommend-chip .score,
+  .recommend-chip .score,
+  .tag-search-chip .score,
+  .auto-tag-chip .score {
+    color: #f7fbff !important;
+    font-weight: 900 !important;
+    letter-spacing: -.10em !important;
+    text-shadow: 0 0 5px rgba(236,246,255,.22) !important;
+    opacity: 1 !important;
+  }
+
+  /* Assembly scores: white instead of yellow so the green selection chip remains the state cue. */
+  #recognizedPromptPreview .assembly-chip .assembly-score {
+    color: #f5f9ff !important;
+    font-weight: 900 !important;
+    letter-spacing: -.10em !important;
+    text-shadow: 0 0 4px rgba(235,245,255,.20) !important;
+    opacity: 1 !important;
+  }
+
+  /* Half-width arm recommendation cells: spend a little more width on the tag label. */
+  #categoryRecommendTags .recommend-arm-pair-cell .recommend-chip {
+    gap: 1px !important;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+  }
+  #categoryRecommendTags .recommend-arm-pair-cell .recommend-chip .score {
+    font-size: 8.5px !important;
+    letter-spacing: -.11em !important;
+  }
+
+
+
+  html[data-ui="workbench"] .auto-recommend-drawer {
+    width:min(1180px,86vw) !important;
+  }
+  .auto-recommend-rail-btn {
+    font-size:9px !important;
+    font-weight:900 !important;
+    letter-spacing:-.08em;
+    color:#eadcff !important;
+    border-color:rgba(168,85,247,.50) !important;
+    background:rgba(107,33,168,.30) !important;
+  }
+  .auto-recommend-rail-btn:hover,
+  .auto-recommend-rail-btn.active {
+    color:#fff !important;
+    border-color:rgba(192,132,252,.82) !important;
+    background:rgba(107,33,168,.72) !important;
+    box-shadow:0 0 0 1px rgba(192,132,252,.14),0 0 16px rgba(107,33,168,.35) !important;
+  }
+  .auto-recommend-layout { display:flex; flex-direction:column; gap:10px; }
+  .auto-recommend-card {
+    padding:11px;
+    border:1px solid rgba(168,85,247,.25);
+    border-radius:10px;
+    background:rgba(107,33,168,.055);
+  }
+  .auto-recommend-card-head { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; margin-bottom:10px; }
+  .auto-recommend-card-head.compact { margin-bottom:6px; }
+  .auto-recommend-title { color:#ece5f8; font-size:11px; font-weight:850; }
+  .auto-recommend-sub { margin-top:3px; color:#8f9aac; font-size:9px; line-height:1.45; }
+  .auto-recommend-count {
+    flex:0 0 auto; padding:3px 7px; border-radius:999px;
+    border:1px solid rgba(192,132,252,.34); background:rgba(107,33,168,.20);
+    color:#dcc6f7; font-size:9px; font-weight:800;
+  }
+  .auto-recommend-hand {
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:12px;
+    min-height:328px;
+    align-items:stretch;
+    padding:9px 5px 6px 8px;
+    overflow:visible;
+  }
+  .auto-recommend-hand > .auto-recommend-empty {
+    grid-column:1/-1;
+    align-self:center;
+    justify-self:center;
+  }
+
+  /* workbench: Hearthstone-like tag card composition. The frame is CSS so no external frame PNG is required. */
+  .tag-game-card {
+    --card-rgb:114,161,255;
+    position:relative;
+    min-width:0;
+    min-height:316px;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    padding:8px 8px 10px;
+    border:2px solid rgba(var(--card-rgb),.88);
+    border-radius:22px 22px 16px 16px;
+    background:
+      radial-gradient(circle at 50% 10%,rgba(var(--card-rgb),.46),transparent 38%),
+      linear-gradient(145deg,rgba(var(--card-rgb),.56),rgba(var(--card-rgb),.20) 34%,rgba(25,29,35,.96) 72%);
+    color:#eef4fb;
+    text-align:left;
+    cursor:pointer;
+    box-shadow:
+      inset 0 0 0 2px rgba(255,255,255,.08),
+      inset 0 0 0 5px rgba(12,15,20,.42),
+      0 8px 18px rgba(0,0,0,.30);
+    transition:transform .13s ease,border-color .13s ease,box-shadow .13s ease,filter .13s ease;
+    overflow:visible;
+    isolation:isolate;
+  }
+  .tag-game-card::before {
+    content:"";
+    position:absolute;
+    inset:5px;
+    z-index:-1;
+    border-radius:17px 17px 12px 12px;
+    border:1px solid rgba(255,255,255,.12);
+    box-shadow:inset 0 0 20px rgba(0,0,0,.28);
+    pointer-events:none;
+  }
+  .tag-game-card:hover:not(:disabled) {
+    transform:translateY(-4px) scale(1.012);
+    border-color:rgba(var(--card-rgb),1);
+    box-shadow:
+      inset 0 0 0 2px rgba(255,255,255,.11),
+      inset 0 0 0 5px rgba(12,15,20,.38),
+      0 12px 24px rgba(0,0,0,.38),
+      0 0 18px rgba(var(--card-rgb),.24);
+  }
+  .tag-game-card.selected {
+    border-color:#d8b4fe;
+    box-shadow:
+      inset 0 0 0 2px rgba(250,245,255,.18),
+      inset 0 0 0 5px rgba(73,27,105,.48),
+      0 0 0 2px rgba(168,85,247,.62),
+      0 12px 26px rgba(69,20,109,.44);
+  }
+  .tag-game-card.selected::after,
+  .tag-game-card.applied::after {
+    position:absolute;
+    z-index:12;
+    right:9px;
+    top:9px;
+    padding:3px 7px;
+    border-radius:999px;
+    font-size:8px;
+    line-height:1.2;
+    font-weight:900;
+    box-shadow:0 2px 6px rgba(0,0,0,.28);
+  }
+  .tag-game-card.selected::after { content:"선택"; background:#6B21A8; color:#fff; }
+  .tag-game-card.applied { cursor:default; opacity:.66; filter:saturate(.7); }
+  .tag-game-card.applied::after { content:"적용됨"; background:#354152; color:#d7e0eb; }
+
+  .tag-game-card-category {
+    position:absolute;
+    z-index:15;
+    top:-8px;
+    left:-8px;
+    display:flex;
+    align-items:center;
+    max-width:calc(100% - 44px);
+    filter:drop-shadow(0 3px 4px rgba(0,0,0,.40));
+    pointer-events:none;
+  }
+  .tag-game-card-category-icon {
+    width:38px;
+    height:38px;
+    flex:0 0 38px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:12px 12px 15px 15px;
+    border:2px solid rgba(238,246,255,.74);
+    background:
+      linear-gradient(145deg,rgba(var(--card-rgb),1),rgba(var(--card-rgb),.55)),
+      #263242;
+    box-shadow:
+      inset 0 0 0 2px rgba(18,22,29,.46),
+      0 3px 7px rgba(0,0,0,.42);
+    transform:rotate(-4deg);
+  }
+  .tag-game-card-category-icon img {
+    width:24px;
+    height:24px;
+    object-fit:contain;
+    filter:drop-shadow(0 1px 2px rgba(0,0,0,.45));
+    transform:rotate(4deg);
+  }
+  .tag-game-card-category-label {
+    margin-left:-4px;
+    max-width:150px;
+    min-height:25px;
+    display:flex;
+    align-items:center;
+    padding:4px 9px 4px 11px;
+    border:1px solid rgba(var(--card-rgb),.82);
+    border-left:0;
+    border-radius:0 9px 9px 0;
+    background:linear-gradient(180deg,rgba(24,30,39,.96),rgba(13,18,24,.94));
+    color:#f0f5fb;
+    font-size:8.5px;
+    font-weight:900;
+    line-height:1.15;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    box-shadow:inset 0 1px rgba(255,255,255,.07);
+  }
+
+  .tag-game-card-art-shell {
+    position:relative;
+    flex:0 0 145px;
+    min-height:145px;
+    margin:3px 2px 0;
+    overflow:hidden;
+    border-radius:17px 17px 9px 9px;
+    border:2px solid rgba(24,26,31,.80);
+    background:
+      radial-gradient(circle at 50% 44%,rgba(var(--card-rgb),.44),rgba(var(--card-rgb),.12) 48%,rgba(12,16,22,.78) 82%),
+      linear-gradient(135deg,rgba(255,255,255,.06),transparent 44%);
+    box-shadow:
+      inset 0 0 0 1px rgba(255,255,255,.12),
+      inset 0 -18px 24px rgba(0,0,0,.30);
+  }
+  .tag-game-card-art {
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    object-position:center;
+    opacity:0;
+    transition:opacity .16s ease;
+  }
+  .tag-game-card-art.loaded { opacity:1; }
+  .tag-game-card-art-placeholder {
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:.22;
+    pointer-events:none;
+  }
+  .tag-game-card-art-placeholder img { width:64px; height:64px; object-fit:contain; filter:grayscale(.15) drop-shadow(0 4px 7px rgba(0,0,0,.45)); }
+  .tag-game-card.has-art .tag-game-card-art-placeholder { display:none; }
+
+  .tag-game-card-name {
+    position:relative;
+    z-index:8;
+    width:calc(100% - 18px);
+    min-height:38px;
+    margin:-16px auto 0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:6px 10px;
+    border:2px solid rgba(89,66,35,.78);
+    border-radius:50% 50% 44% 44% / 23% 23% 36% 36%;
+    background:
+      linear-gradient(180deg,#f3e0ad 0%,#d5b36f 52%,#a98046 100%);
+    color:#211a11;
+    text-align:center;
+    font-size:13px;
+    font-weight:950;
+    line-height:1.15;
+    text-shadow:0 1px rgba(255,255,255,.45);
+    box-shadow:
+      inset 0 1px 0 rgba(255,255,255,.65),
+      inset 0 -2px 4px rgba(76,45,17,.25),
+      0 3px 7px rgba(0,0,0,.34);
+    overflow-wrap:anywhere;
+  }
+  .tag-game-card-body {
+    position:relative;
+    flex:1 1 auto;
+    min-height:105px;
+    margin:-5px 5px 0;
+    padding:15px 10px 22px;
+    border:2px solid rgba(83,73,58,.68);
+    border-top-width:1px;
+    border-radius:4px 4px 14px 14px;
+    background:
+      linear-gradient(180deg,rgba(239,232,218,.98),rgba(203,191,168,.98));
+    color:#29251f;
+    text-align:center;
+    box-shadow:
+      inset 0 0 0 1px rgba(255,255,255,.50),
+      inset 0 0 18px rgba(100,79,48,.12);
+    overflow:hidden;
+  }
+  .tag-game-card-kor {
+    margin-bottom:5px;
+    color:#302a22;
+    font-size:10px;
+    font-weight:950;
+    line-height:1.25;
+  }
+  .tag-game-card-desc {
+    display:-webkit-box;
+    -webkit-box-orient:vertical;
+    -webkit-line-clamp:4;
+    overflow:hidden;
+    color:#51493e;
+    font-size:8.5px;
+    font-weight:650;
+    line-height:1.42;
+  }
+  .tag-game-card-score {
+    position:absolute;
+    z-index:10;
+    right:10px;
+    bottom:7px;
+    min-width:46px;
+    padding:4px 6px;
+    border:1px solid rgba(255,255,255,.54);
+    border-radius:10px 10px 13px 13px;
+    background:linear-gradient(160deg,rgba(var(--card-rgb),1),rgba(var(--card-rgb),.58));
+    color:#fff;
+    text-align:center;
+    font-size:7px;
+    font-weight:900;
+    line-height:1.1;
+    box-shadow:inset 0 0 0 2px rgba(18,22,29,.28),0 2px 5px rgba(0,0,0,.30);
+  }
+  .tag-game-card-score b { display:block; margin-top:1px; font-size:10px; color:#fff; }
+
+  .auto-recommend-hand-footer { display:flex; align-items:center; gap:10px; margin-top:9px; }
+  .auto-recommend-primary {
+    flex:0 0 auto; min-width:132px; min-height:34px; padding:6px 12px;
+    border:1px solid rgba(192,132,252,.65); border-radius:8px; background:#6B21A8;
+    color:white; font-size:10px; font-weight:900; cursor:pointer; box-shadow:0 5px 15px rgba(69,18,112,.28);
+  }
+  .auto-recommend-primary:hover { filter:brightness(1.12); }
+  .auto-recommend-primary:disabled { opacity:.42; cursor:not-allowed; filter:none; }
+  .auto-recommend-status { flex:1; min-width:0; color:#98a5b6; font-size:9px; line-height:1.45; }
+  .auto-recommend-tag-list { display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; min-height:24px; }
+  .auto-recommend-temp-chip {
+    display:inline-flex; align-items:center; gap:5px; min-height:24px; padding:2px 6px 2px 8px;
+    border:1px dashed #c084fc; border-radius:7px; background:#6B21A8; color:#fff; font-size:9.5px; font-weight:700;
+  }
+  .auto-recommend-temp-chip .score { color:#fff; opacity:.82; font-weight:900; font-variant-numeric:tabular-nums; }
+  .auto-recommend-temp-remove { display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; padding:0; border:0; border-radius:4px; background:transparent; color:#fff; font-size:15px; cursor:pointer; }
+  .auto-recommend-temp-remove:hover, .auto-recommend-temp-remove:focus-visible { background:rgba(255,255,255,.2); }
+  .auto-recommend-empty { color:#778496; font-size:9px; }
+  .auto-recommend-actions { display:grid; grid-template-columns:1fr 1fr; gap:7px; margin-top:9px; }
+  .auto-recommend-secondary { min-height:30px; padding:5px 8px; border-radius:7px; background:#202731; color:#d5deea; border:1px solid #465160; font-size:9.5px; font-weight:800; cursor:pointer; }
+  .auto-recommend-secondary:disabled { opacity:.38; cursor:not-allowed; }
+  .auto-recommend-secondary.danger { border-color:rgba(203,95,132,.42); color:#f0c0d1; }
+  .auto-recommend-secondary.apply { border-color:rgba(192,132,252,.44); color:#e5d3fa; }
+  .auto-recommend-note { padding:9px 10px; border:1px dashed rgba(155,166,181,.22); border-radius:8px; color:#8996a7; background:rgba(255,255,255,.018); font-size:9px; line-height:1.5; }
+  #recognizedPromptPreview .assembly-chip.temporary-recommendation-tag,
+  #promptPreview .auto-tag-chip.temporary-recommendation-tag,
+  #categoryRecommendTags .recommend-chip.temporary-recommendation-tag,
+  .tag-search-chip.temporary-recommendation-tag {
+    background:#6B21A8 !important; border:1px dashed #c084fc !important; color:#fff !important;
+    box-shadow:0 0 0 1px rgba(107,33,168,.18),0 3px 9px rgba(49,14,78,.24) !important;
+  }
+  #recognizedPromptPreview .assembly-chip.temporary-recommendation-tag .assembly-score,
+  #promptPreview .auto-tag-chip.temporary-recommendation-tag .score,
+  #categoryRecommendTags .recommend-chip.temporary-recommendation-tag .score,
+  .tag-search-chip.temporary-recommendation-tag .score { color:#fff !important; opacity:.92 !important; }
+  @media (max-width:1280px) {
+    html[data-ui="workbench"] .auto-recommend-drawer { width:min(980px,84vw) !important; }
+    .auto-recommend-hand { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .tag-game-card { min-height:310px; }
+  }
+  @media (max-width:860px) {
+    .auto-recommend-hand { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  }
+
+
+
+/* workbench: surgical updates over workbench; retain its category palette and layout. */
+html[data-ui="workbench"] .sidebar-rail svg {width:18px; height:18px; vertical-align:middle;}
+html[data-ui="workbench"] .sidebar-rail .settings-rail-btn:has(svg) {display:inline-flex; align-items:center; justify-content:center; color:#b4bfce !important;}
+html[data-ui="workbench"] .sidebar-rail .settings-rail-btn:has(svg):hover {color:#f3f7ff !important;}
+/* Compact line-drawn close controls; existing accessible names/events stay intact. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close,
+html[data-ui="workbench"] .sidebar-drawer .drawer-close {
+  position:relative; display:inline-flex; align-items:center; justify-content:center;
+  padding:0 !important; font-size:0 !important; line-height:0 !important;
+  color:transparent !important; border:1px solid transparent !important;
+  background:rgba(255,255,255,.035) !important; border-radius:6px !important;
+  box-shadow:none !important; transform:none !important; cursor:pointer;
+  transition:background .12s ease,border-color .12s ease;
+}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close {width:22px !important; height:22px !important; min-width:22px !important; min-height:22px !important;}
+html[data-ui="workbench"] .sidebar-drawer .drawer-close {width:28px !important; height:28px !important; min-width:28px !important; min-height:28px !important; flex:0 0 28px;}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close::before,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close::after,
+html[data-ui="workbench"] .sidebar-drawer .drawer-close::before,
+html[data-ui="workbench"] .sidebar-drawer .drawer-close::after {
+  content:""; position:absolute; inset:auto; width:11px; height:1.5px;
+  border-radius:2px; background:#9ba8ba; pointer-events:none;
+}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close::before,
+html[data-ui="workbench"] .sidebar-drawer .drawer-close::before {transform:rotate(45deg);}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close::after,
+html[data-ui="workbench"] .sidebar-drawer .drawer-close::after {transform:rotate(-45deg);}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close:hover,
+html[data-ui="workbench"] .sidebar-drawer .drawer-close:hover {background:rgba(255,255,255,.09) !important; border-color:rgba(255,255,255,.12) !important;}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close:hover::before,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block-close:hover::after,
+html[data-ui="workbench"] .sidebar-drawer .drawer-close:hover::before,
+html[data-ui="workbench"] .sidebar-drawer .drawer-close:hover::after {background:#eef3fb;}
+html[data-ui="workbench"] .assembly-block-close:focus-visible,
+html[data-ui="workbench"] .drawer-close:focus-visible {outline:2px solid #87aee5 !important; outline-offset:2px;}
+/* Concentrated destructive glow, 3–5 px instead of the old 7–12 px halo. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-remove,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip .x {
+  box-shadow:0 0 3px rgba(255,55,72,.56) !important;
+  border-color:rgba(255,89,103,.72) !important;
+}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-remove:hover,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip .x:hover {
+  box-shadow:0 0 1px rgba(255,106,120,.95),0 0 5px rgba(255,55,72,.76) !important;
+}
+/* Keep category-colored selection, but confine it to the edge. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block.ux-edit-active,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block.block-filter-active {
+  box-shadow:0 0 0 1px rgba(126,176,255,.28),0 0 7px rgba(83,143,238,.38) !important;
+}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-block.ux-edit-active::after {
+  inset:-2px !important; box-shadow:0 0 6px rgba(92,151,246,.26) !important;
+  animation:none !important;
+}
+html[data-ui="workbench"] .category-recommend-card .recommend-subgroup-box.linked-focus,
+html[data-ui="workbench"] .category-recommend-card .recommend-character-controls.linked-focus,
+html[data-ui="workbench"] .category-recommend-card .assembly-slider-box.linked-focus {
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--focus-glow) 72%,transparent),
+    0 0 7px color-mix(in srgb,var(--focus-glow) 40%,transparent) !important;
+}
+html[data-ui="workbench"] .category-recommend-card .recommend-subgroup-box.linked-focus::before,
+html[data-ui="workbench"] .category-recommend-card .recommend-character-controls.linked-focus::before,
+html[data-ui="workbench"] .category-recommend-card .assembly-slider-box.linked-focus::before {
+  inset:-2px !important; box-shadow:0 0 5px color-mix(in srgb,var(--focus-glow) 30%,transparent) !important;
+  animation:none !important;
+}
+/* Extend workbench's row accent to every category without replacing specific body tones. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-row,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-misc-cloud {
+  border-left:2px solid rgba(var(--row-rgb,var(--cat-rgb,var(--block-accent-rgb,160,174,198))),.62) !important;
+  background:linear-gradient(90deg,rgba(var(--row-rgb,var(--cat-rgb,var(--block-accent-rgb,160,174,198))),.075),transparent 58%) !important;
+}
+html[data-ui="workbench"] #categoryRecommendTags .recommend-subgroup-box {
+  border-left:2px solid rgba(var(--recommend-group-rgb,160,174,198),.62) !important;
+  background:linear-gradient(90deg,rgba(var(--recommend-group-rgb,160,174,198),.075),transparent 58%) !important;
+}
+/* Score color is based on its actual displayed value; absence is not a zero score. */
+html[data-ui="workbench"] .score.score,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-score.score,
+html[data-ui="workbench"] #categoryRecommendTags .recommend-chip .score.score,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip .score.score {
+  color:#f5f9ff !important; text-shadow:none !important; opacity:1 !important;
+}
+html[data-ui="workbench"] .score.score.score-high,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-score.score-high,
+html[data-ui="workbench"] #categoryRecommendTags .recommend-chip .score.score-high,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip .score.score-high {color:#72adff !important;}
+html[data-ui="workbench"] .score.score.score-low,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-score.score-low,
+html[data-ui="workbench"] #categoryRecommendTags .recommend-chip .score.score-low,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip .score.score-low {color:#ff7484 !important;}
+html[data-ui="workbench"] .score.score.score-missing,
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-score.score-missing,
+html[data-ui="workbench"] #categoryRecommendTags .recommend-chip .score.score-missing,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip .score.score-missing {display:none !important;}
+
+
+
+
+/* Compact weight editing, using the existing workbench/workbench palette. */
+html[data-ui="workbench"] .tag-weight-popover[hidden] {display:none !important;}
+html[data-ui="workbench"] .tag-weight-popover {
+  position:fixed; z-index:100000; width:156px; padding:7px;
+  background:#272e39; border:1px solid #4a5668; border-radius:7px;
+  box-shadow:0 4px 12px rgba(0,0,0,.4); color:#e8edf5;
+}
+html[data-ui="workbench"] .weight-popover-head {display:flex; align-items:center; justify-content:space-between; gap:4px; margin-bottom:5px;}
+html[data-ui="workbench"] .weight-popover-tag {min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:10px; font-weight:600;}
+html[data-ui="workbench"] .weight-popover-controls {display:flex; align-items:center; gap:4px;}
+html[data-ui="workbench"] .tag-weight-popover button {width:24px; height:24px; min-width:24px; min-height:24px; padding:0; border:1px solid #4a5668; border-radius:4px; background:#333d4a; color:#cdd8e8; font-size:14px; cursor:pointer; box-shadow:none;}
+html[data-ui="workbench"] .tag-weight-popover .weight-reset {width:19px; min-width:19px; height:19px; min-height:19px; border:0; background:transparent; font-size:13px;}
+html[data-ui="workbench"] .tag-weight-popover button:hover {background:#43536a; color:#fff;}
+html[data-ui="workbench"] .tag-weight-popover input {width:80px; min-width:0; height:24px; padding:2px 5px; border:1px solid #4a5668; border-radius:4px; background:#202731; color:#fff; text-align:center; font-size:11px; font-variant-numeric:tabular-nums; appearance:textfield;}
+html[data-ui="workbench"] .tag-weight-popover input::-webkit-inner-spin-button,html[data-ui="workbench"] .tag-weight-popover input::-webkit-outer-spin-button {appearance:none; margin:0;}
+html[data-ui="workbench"] .weight-edit-label {cursor:pointer !important;}
+html[data-ui="workbench"] .weight-edit-label:hover {text-decoration:underline; text-underline-offset:2px;}
+html[data-ui="workbench"] .weight-edit-label:focus-visible {outline:1px solid #87aee5; outline-offset:2px; border-radius:2px;}
+html[data-ui="workbench"] .tag-weight-badge {font-size:8.5px; font-weight:650; margin-left:1px; white-space:nowrap; line-height:1; letter-spacing:0; cursor:pointer;}
+html[data-ui="workbench"] .tag-weight-badge.weight-high {color:#72adff !important;}
+html[data-ui="workbench"] .tag-weight-badge.weight-low {color:#ff7484 !important;}
+/* Keep the red ×; remove the surrounding circle, fill and border. */
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-remove,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip .x {
+  border:0 !important; background:transparent !important; border-radius:0 !important;
+  padding:0 2px !important; min-width:12px !important; width:12px;
+  box-shadow:none !important; text-shadow:0 0 3px rgba(255,55,72,.56) !important;
+}
+html[data-ui="workbench"] #recognizedPromptPreview .assembly-chip .assembly-remove:hover,
+html[data-ui="workbench"] #promptPreview .auto-tag-chip .x:hover {
+  border:0 !important; background:transparent !important; box-shadow:none !important;
+  color:#ff8b93 !important; text-shadow:0 0 4px rgba(255,55,72,.76) !important;
+}
+
+
+
+html[data-ui="workbench"] #customTagsSidebar {
+  width:min(420px,calc(100vw - var(--side-rail-width) - 8px)) !important;
+  display:flex; flex-direction:column; overflow:hidden;
+  background:#0f1d2b !important; border-right:1px solid #355068 !important;
+}
+html[data-ui="workbench"] #customTagsSidebar .drawer-head {
+  padding:13px 15px; flex:0 0 auto;
+  background:#152638; border-bottom:1px solid #2e4860;
+}
+html[data-ui="workbench"] #customTagsSidebar .drawer-title {font-size:14px; font-weight:700; color:#e6f3ff;}
+html[data-ui="workbench"] #customTagsSidebar .drawer-sub {font-size:11px; color:#8eb0ca; margin-top:2px;}
+html[data-ui="workbench"] #customTagsSidebar .custom-sidebar-layout {
+  flex:1 1 auto; min-height:0; overflow:auto !important; padding:12px 14px 14px !important;
+  display:flex; flex-direction:column; gap:10px;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:0;
+  padding:9px; border:1px solid #2e4961; border-radius:8px; background:#142536;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar select {grid-column:1 / -1;}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar input {grid-column:1 / -1;}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar input,
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar select {
+  width:100%; min-width:0; min-height:29px; height:29px; padding:0 9px; border-radius:6px; font-size:11.5px;
+  background:#0c1824 !important; border:1px solid #3d5b76 !important; color:#e0f0ff !important;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar button {
+  width:100%; min-width:0; min-height:28px; height:28px; padding:0 8px; border-radius:6px; font-size:11px; font-weight:600;
+  background:#1e3a54 !important; border:1px solid #456b8c !important; color:#d8ecff !important; cursor:pointer;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar button:hover {background:#274c6e !important; border-color:#5f93be !important;}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar button.is-primary {background:#21649c !important; border-color:#569fd8 !important; color:#f0f8ff !important;}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar button.is-primary:hover {background:#2a79ba !important;}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar button.is-danger {background:#492430 !important; border-color:#8a4758 !important; color:#ffbec8 !important;}
+html[data-ui="workbench"] #customTagsSidebar .custom-preset-bar button.is-danger:hover {background:#612e3d !important;}
+html[data-ui="workbench"] #customTagsSidebar .custom-prompt-card {
+  display:flex; flex-direction:column; flex:1 1 120px; min-height:116px; overflow:hidden; padding:10px 11px; border-radius:8px;
+  background:#142536 !important; border:1px solid #2f4b64 !important;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-prompt-card .card-head {flex:0 0 auto; margin-bottom:7px;}
+html[data-ui="workbench"] #customTagsSidebar .custom-prompt-card .card-title {
+  display:flex; align-items:center; gap:6px; font-size:12px; font-weight:700; color:#e2f1ff;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-card-badge {
+  padding:2px 6px; border-radius:999px; font-size:9.5px; font-weight:600;
+  background:#1c3850; border:1px solid #3c6487; color:#9bd0f7;
+}
+html[data-ui="workbench"] #customTagsSidebar .card-sub {
+  display:block !important; margin-top:3px; font-size:10.5px; color:#89abc5; line-height:1.35;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-prompt-hint {
+  display:block !important; font-size:10.5px; color:#7fa3be; line-height:1.45;
+  padding:7px 9px; border-radius:6px; background:#122232; border:1px solid #263f55;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-prompt-card textarea {
+  flex:1 1 auto; min-height:86px; height:auto; width:100%; resize:none; padding:8px 10px; border-radius:6px;
+  font-size:11.5px; line-height:1.55; background:#0b1723 !important; border:1px solid #385570 !important; color:#e8f4ff !important;
+}
+html[data-ui="workbench"] #customTagsSidebar .custom-prompt-card textarea::placeholder {color:#62819b;}
+html[data-ui="workbench"] #customTagsSidebar .custom-prompt-card textarea:focus {outline:none; border-color:#68b8f5 !important; box-shadow:0 0 0 2px rgba(104,184,245,.18);}
+html[data-ui="workbench"] .generation-preview-footer {gap:6px;}
+
+
+
+.extended-tag-search[hidden] {display:none!important;}
+.extended-tag-search {
+  --dictionary-collapsed-height:112px;
+  --dictionary-expanded-height:278px;
+  margin:6px 0 2px;
+  padding:7px 8px;
+  border:1px solid #445164;
+  border-radius:6px;
+  background:#171e28;
+  position:relative;
+  z-index:24;
+  transition:margin-top .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+/* Expanded mode keeps the lower edge nearly fixed and grows over the area above. */
+.extended-tag-search.expanded {
+  margin-top:-160px;
+  z-index:80;
+  border-color:#566a82;
+  box-shadow:0 -10px 28px rgba(0,0,0,.32),0 8px 22px rgba(0,0,0,.24);
+}
+.extended-search-head {display:flex;align-items:center;gap:6px;font-size:11.5px;margin-bottom:4px;min-height:22px;}
+.extended-search-head strong {line-height:1;}
+.extended-search-expand {
+  margin-left:auto;
+  width:22px;
+  height:22px;
+  min-width:22px;
+  padding:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid #46566b;
+  border-radius:5px;
+  background:#232d3a;
+  color:#d9e4f2;
+  font-size:17px;
+  font-weight:700;
+  line-height:1;
+  cursor:pointer;
+}
+.extended-search-expand:hover {background:#2ba;border-color:#6683a7;color:#fff;}
+.extended-search-results {
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  height:var(--dictionary-collapsed-height);
+  max-height:var(--dictionary-collapsed-height);
+  overflow:auto;
+  font-size:11px;
+  color:#bbc7d7;
+  padding-right:2px;
+  transition:height .18s ease,max-height .18s ease;
+}
+.extended-tag-search.expanded .extended-search-results {
+  height:var(--dictionary-expanded-height);
+  max-height:var(--dictionary-expanded-height);
+}
+.dictionary-result {display:flex;align-items:center;gap:7px;text-align:left;width:100%;padding:4px 7px;border:1px solid #334153;border-radius:4px;background:#202a37;color:#e0e8f2;cursor:pointer;min-height:26px;line-height:1.15;}
+.dictionary-result:hover {background:#28374a;border-color:#577ba8;}
+.dictionary-result.selected {background:rgba(47,158,100,.23);border-color:#4fbd7a;color:#e4fff0;box-shadow:inset 0 0 0 1px rgba(79,189,122,.10);}
+.dictionary-result.selected:hover {background:rgba(47,158,100,.31);border-color:#68d391;}
+.dictionary-result.selected .dictionary-korean,.dictionary-result.selected .dictionary-count {color:#9fe0b8;}
+.dictionary-labels {display:flex;flex:1;gap:7px;align-items:baseline;min-width:0;overflow:hidden;}
+.dictionary-english {font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.dictionary-korean {font-size:9.5px;color:#96a7bd;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.dictionary-character-row{display:flex;align-items:center;gap:5px;min-width:0;}
+.dictionary-character-row .dictionary-result{flex:1;min-width:0;}
+.dictionary-danbooru-link{flex:none;padding:3px 5px;border:1px solid #596d85;border-radius:4px;background:#253346;color:#b9cee8;font-size:9px;text-decoration:none;}
+.dictionary-danbooru-link:hover,.dictionary-danbooru-link:focus-visible{background:#364c68;color:#fff;border-color:#89abd3;}
+.dictionary-count {font-size:9.5px;color:#8496ae;font-variant-numeric:tabular-nums;flex-shrink:0;}
+.category-recommend-card .recommend-footer {display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+.character-dictionary-close {border:0;background:transparent;color:#b9c8db;font-size:19px;cursor:pointer;line-height:1;padding:0 2px;}
+.character-dictionary-tools {display:flex;gap:6px;padding:6px 9px 4px;}
+.character-dictionary-query {flex:1;min-width:0;padding:5px 7px;background:#111923;color:#e1eaf6;border:1px solid #44546b;border-radius:4px;font-size:11px;}
+.character-dictionary-status {padding:0 9px 4px;font-size:9.5px;color:#91a4bc;line-height:1.2;}
+.character-dictionary-results {height:calc(100% - 79px);padding:0 9px 7px;overflow:auto;display:flex;flex-direction:column;gap:2px;font-size:11px;}

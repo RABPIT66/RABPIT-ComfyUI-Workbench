@@ -1,0 +1,7 @@
+const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert/strict');
+const root=path.resolve(__dirname,'../..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),context={window:{}};vm.runInNewContext(read('system/src/app-manifest.js'),context);
+for(const file of context.window.TaggerSourceManifest){assert(fs.existsSync(path.join(root,file)),file);new vm.Script(read(file),{filename:file});}
+const dirs=fs.readdirSync(root,{withFileTypes:true}).filter(e=>e.isDirectory()&&!e.name.startsWith('backup-')&&!e.name.startsWith('.')&&!['build','dist'].includes(e.name)).map(e=>e.name).sort();
+const expected=['assets','help','logs','system','user_data','workflow'];if(fs.existsSync(path.join(root,'runtime'))){expected.push('runtime');assert(fs.existsSync(path.join(root,'Tagger.exe')),'runtime/ requires Tagger.exe');}assert.deepEqual(dirs,expected.sort());
+function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const full=path.join(dir,e.name);if(e.isDirectory())walk(full);else if(/\.(js|html|css|py|cjs)$/.test(full)){const text=fs.readFileSync(full,'utf8');if(!full.endsWith('check_sources.cjs')&&!full.endsWith('check_storage.cjs')){assert(!/localStorage|indexedDB|sessionStorage/.test(text),full);assert(!/\?v=\d+/.test(text),full);}if(e.name.endsWith('.js'))new vm.Script(text,{filename:full});}}}walk(path.join(root,'system'));
+console.log('PASS app folders and independent help folder, script references, syntax and disk-only storage');

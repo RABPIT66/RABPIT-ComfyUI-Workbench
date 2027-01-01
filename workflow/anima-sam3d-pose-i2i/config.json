@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "anima-sam3d-pose-i2i",
+  "name": "ANIMA SAM3D Pose i2i (ControlNet)",
+  "builtin": true,
+  "enabled": true,
+  "revision": 1,
+  "builtinGraphRevision": 1,
+  "seedModes": {
+    "6:seed": "randomize"
+  },
+  "bindings": {
+    "positive": [
+      {
+        "node": "4",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "negative": [
+      {
+        "node": "5",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "output": [
+      {
+        "node": "9",
+        "input": "filename_prefix",
+        "expectedClass": "SaveImage"
+      }
+    ],
+    "width": [
+      {
+        "node": "16",
+        "input": "width",
+        "expectedClass": "ImageScale"
+      }
+    ],
+    "height": [
+      {
+        "node": "16",
+        "input": "height",
+        "expectedClass": "ImageScale"
+      }
+    ],
+    "scale": [],
+    "sampler": [
+      {
+        "node": "6",
+        "input": "",
+        "expectedClass": "KSampler"
+      }
+    ],
+    "image": [
+      {
+        "node": "11",
+        "input": "image",
+        "expectedClass": "LoadImage"
+      }
+    ],
+    "mask": []
+  },
+  "run": {
+    "width": 1024,
+    "height": 1024,
+    "scale": 100,
+    "savePath": "image_temp/0",
+    "sizeOverride": false,
+    "pathOverride": false,
+    "seedPolicy": "template"
+  },
+  "editor": "tags",
+  "adapter": "bindings",
+  "graph": "workflow.api.json",
+  "modelNote": "## ANIMA SAM3D Pose i2i (ControlNet)\n\ni2i 이미지를 입력하면 **SAM3D Body**로 3D 포즈를 예측·렌더링(OpenPose)한 뒤 **Anima LLLite ControlNet**과 **i2i Latent(Denoise)**를 함께 적용해 생성합니다.\n\n### 사용 방법\n1. 좌측 **i2i** 탭에서 입력 이미지를 선택하고 **디노이즈** 값(1.0 미만)을 조절합니다.\n2. **WD 태그 분석으로 태그 선택**으로 적용할 태그를 정리한 뒤 생성을 실행합니다.\n\n### 필수 모델 및 배치 경로\n\n- **SAM3D Body 모델 (`detection`)**: `sam3d-body-dinov3.safetensors` (또는 `ComfyUI/models/detection/`에 설치된 SAM3D Body 모델 파일을 고급 설정에서 선택)\n- **Anima LLLite ControlNet (`controlnet`)**: `anima-lllite-any-test-like-v2.safetensors`\n- **기본 ANIMA 모델**: `WAI-ANIMAInt8Mxfp8.safetensors`, `qwen_3_06b_base.safetensors`, `qwen_image_vae.safetensors`, `anima-turbo-lora-v0.2.safetensors`\n\n```text\nComfyUI/models/\n├── detection/\n│   └── sam3d-body-dinov3.safetensors\n├── controlnet/\n│   └── anima-lllite-any-test-like-v2.safetensors\n├── diffusion_models/\n│   └── WAI-ANIMAInt8Mxfp8.safetensors\n├── text_encoders/\n│   └── qwen_3_06b_base.safetensors\n├── vae/\n│   └── qwen_image_vae.safetensors\n└── loras/\n    └── anima-turbo-lora-v0.2.safetensors\n```\n"
+}

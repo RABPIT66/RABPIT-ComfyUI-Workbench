@@ -1,0 +1,13 @@
+/* Compact body navigation; selected tags live exclusively in the selection deck. */
+html[data-ui="workbench"] .hud-callout.hud-navigation{width:auto!important;min-width:40px!important;max-width:84px!important;padding:3px 6px!important;border-radius:5px!important}
+html[data-ui="workbench"] .hud-navigation .hud-callout-head{margin:0!important;padding:1px 2px!important;border:0!important;font-size:10px!important;line-height:16px!important}
+/* A small extra gap marks semantic groups without adding headings or dividers. */
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.tag-group-start{margin-top:7px!important}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.tag-missing-point{border-color:#efc64a!important;border-left-color:#efc64a!important}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.tag-low-score{border-color:#ff5363!important;border-left-color:#ff5363!important}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row .selected-tag-warning{position:relative;display:inline-grid;place-items:center;flex:0 0 18px;align-self:center;width:18px;min-width:18px;height:20px;min-height:20px;padding:2px;margin:0;border:0!important;background:transparent!important;color:#ff6774!important;box-shadow:none!important;cursor:help;border-radius:3px}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-row.tag-missing-point .selected-tag-warning{color:#efc64a!important}
+.selected-tag-warning>svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+html[data-ui="workbench"] #selectedDeckList .selected-tag-warning:focus-visible{outline:2px solid #8ab7ee;outline-offset:2px}
+.tag-guidance-tip{position:fixed;width:240px;max-width:calc(100vw - 16px);padding:9px 11px;border:1px solid #77724d;border-radius:7px;background:#152335;color:#e9edf4;font:11px/1.6 system-ui,sans-serif;text-align:left;white-space:pre-line;box-shadow:0 5px 18px #0008;z-index:5000;pointer-events:none}
+.tag-guidance-tip[hidden]{display:none!important}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "graph": "workflow.api.json",
+  "id": "anima-ref",
+  "name": "ANIMA REF",
+  "enabled": true,
+  "editor": "tag-reference",
+  "adapter": "anima-ref",
+  "bindings": {
+    "positive": [
+      {
+        "node": "5",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "negative": [
+      {
+        "node": "6",
+        "input": "text",
+        "expectedClass": "CLIPTextEncode"
+      }
+    ],
+    "sampler": [
+      {
+        "node": "9",
+        "input": "",
+        "expectedClass": "KSampler"
+      }
+    ],
+    "width": [
+      {
+        "node": "7",
+        "input": "width",
+        "expectedClass": "EmptyLatentImage"
+      }
+    ],
+    "height": [
+      {
+        "node": "7",
+        "input": "height",
+        "expectedClass": "EmptyLatentImage"
+      }
+    ],
+    "output": [
+      {
+        "node": "11",
+        "input": "filename_prefix",
+        "expectedClass": "SaveImage"
+      }
+    ],
+    "refAdapter": [
+      {
+        "node": "8",
+        "input": "",
+        "expectedClass": "SnapRefSimple"
+      }
+    ]
+  },
+  "builtin": true,
+  "revision": 3,
+  "builtinGraphRevision": 3,
+  "modelNote": "## ANIMA REF · SnapRef v3\n\n### 필수 커스텀 노드 (별도 설치 필요)\n\n- **SnapRef v3 노드**: `ComfyUI/custom_nodes/snapref/` (`SnapRefSimple` 노드 포함)\n\n### 모델 다운로드\n\n#### loras (SnapRef v3 어댑터 — 별도 파일 필요)\n\n- `snapref_v3_fp8.safetensors` → **`ComfyUI/models/loras/`** 폴더에 배치\n\n#### diffusion_models\n\n- [anima-base-v1.0.safetensors](https://huggingface.co/circlestone-labs/Anima/tree/main/split_files/diffusion_models)\n\n#### text_encoders\n\n- [qwen_3_06b_base.safetensors](https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/text_encoders/qwen_3_06b_base.safetensors)\n\n#### vae\n\n- [qwen_image_vae.safetensors](https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/vae/qwen_image_vae.safetensors)\n\n### ComfyUI 파일 배치\n\n```text\nComfyUI/\n├── custom_nodes/\n│   └── snapref/                        (SnapRefSimple 노드)\n└── models/\n    ├── loras/\n    │   └── snapref_v3_fp8.safetensors  (SnapRef v3 어댑터 별도 파일)\n    ├── diffusion_models/\n    │   └── anima-base-v1.0.safetensors\n    ├── text_encoders/\n    │   └── qwen_3_06b_base.safetensors\n    └── vae/\n        └── qwen_image_vae.safetensors\n```\n\n`SnapRefSimple` 노드의 `adapter` 목록에서 `snapref_v3_fp8.safetensors`가 표시되는지 확인하세요. (`models/loras/` 폴더에서 자동으로 불러옵니다.)\n"
+}

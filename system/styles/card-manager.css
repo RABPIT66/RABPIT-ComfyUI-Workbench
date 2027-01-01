@@ -1,0 +1,176 @@
+/* Card management follows the existing modeless sidebar drawer. */
+#cardManagerPanel{box-sizing:border-box;z-index:100150}
+#cardManagerPanel .cm-content{display:block;overflow:auto;padding:12px;scrollbar-width:thin;color:#bcd2e2;font-size:11px}
+#cardManagerPanel [hidden]{display:none!important}
+#cardManagerPanel input:not([type=checkbox]):not([type=file]),#cardManagerPanel select,#cardManagerPanel textarea{box-sizing:border-box;min-width:0;width:100%;background:#142535;color:#d1e4ef;border:1px solid #3d5c72;border-radius:5px;padding:7px 8px;font:inherit}
+#cardManagerPanel textarea{resize:vertical;line-height:1.6}
+#cardManagerPanel button:not(.drawer-close):not(.tag-game-card){box-sizing:border-box;border:1px solid #405e75;border-radius:5px;background:#233b4e;color:#bdd6e7;font:inherit;padding:5px 8px;cursor:pointer}
+#cardManagerPanel button:disabled{opacity:.5;cursor:default}
+#cardManagerPanel .cm-primary{background:#226ba5!important;border-color:#4b98d0!important;color:#ecf7ff!important}
+.cm-toolbar{display:flex;align-items:center;gap:7px;margin-bottom:10px}.cm-toolbar>input{flex:1}.cm-toolbar>button{flex:none}.cm-toolbar>select{flex:1}.cm-toolbar>small{flex:none;color:#83a7be}
+.cm-list-row{display:flex;align-items:center;gap:6px;border-bottom:1px solid #2c465b;padding:7px 0}.cm-list-row.is-disabled{opacity:.55}
+#cardManagerPanel .cm-card-edit{flex:1;min-width:0;text-align:left;background:transparent;border:0;padding:3px 0}.cm-card-edit b,.cm-card-edit small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cm-card-edit b{font-size:11px;font-weight:500;color:#d4e7f2}.cm-card-edit small{font-size:10px;color:#89aec9;margin-top:4px}.cm-source{font-size:9px;color:#789db8;flex:none}
+#cardManagerPanel .cm-list-switch{width:37px;font-size:9px;padding:4px}.cm-list-switch[aria-checked=true]{background:#235879!important;border-color:#4a91bc!important;color:#bce8ff!important}
+#cmMore{display:block;margin:12px auto}.cm-empty{color:#83a7bd;padding:20px 0;text-align:center}
+.cm-editor-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}#cmEditor>label{display:block;margin:12px 0;color:#8eb4ce}#cmEditor>label input,#cmEditor>label select,#cmEditor>label textarea{display:block;margin-top:6px}#cmTag:read-only{color:#93aab9;background:#192a37!important}
+.cm-toggles{display:flex;gap:18px;margin:14px 0}.cm-toggles label{display:flex;gap:7px;align-items:center}.cm-switch{appearance:none;width:29px;height:16px;border-radius:9px;border:1px solid #546675;background:#344757;position:relative;margin:0;cursor:pointer}.cm-switch:before{content:'';position:absolute;width:10px;height:10px;left:2px;top:2px;background:#a6b3bd;border-radius:50%}.cm-switch:checked{background:#1f699c;border-color:#4e9bcd}.cm-switch:checked:before{left:15px;background:#d4efff}
+.cm-art-editor{border-top:1px solid #355168;padding-top:12px}.cm-art-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cm-file-button{display:block;padding:5px 8px;background:#233b4e;border:1px solid #405e75;border-radius:5px;cursor:pointer}.cm-file-button input{display:none}.cm-crop-stage{position:relative;background:#0c1924;border:1px solid #355168;border-radius:5px;overflow:hidden}.cm-crop-stage canvas{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair}.cm-crop-stage canvas.image-hidden{opacity:.3}.cm-crop-stage p{position:absolute;inset:40% 0;text-align:center;color:#63849c;pointer-events:none}.cm-art-editor>small{display:block;color:#759bb5;margin:7px 0}.cm-art-editor .cm-toolbar{flex-wrap:wrap}.cm-art-editor .cm-toolbar span{margin-left:auto;font-size:10px;color:#80a5bd}
+.cm-save-row{display:flex;align-items:center;justify-content:space-between;margin:15px 0 5px;padding-top:10px;border-top:1px solid #355168}.cm-save-row small{color:#7e9db3}#cmStatus{font-size:11px;line-height:1.6;color:#83d5b6;overflow-wrap:anywhere;margin:8px 0}#cmStatus:empty{display:none}#cmStatus.is-error{color:#ff9ca9}
+#cardManagerPanel input:focus-visible,#cardManagerPanel select:focus-visible,#cardManagerPanel textarea:focus-visible,#cardManagerPanel button:focus-visible{outline:1px solid #83c9f3;outline-offset:2px}
+
+#cardManagerOpen svg{fill:none!important;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* The same three-column work window as WD, with the dictionary's translucent list navigation. */
+#cardManagerPanel .cm-body{display:grid;grid-template-columns:230px minmax(0,1fr) 330px;min-height:0;flex:1;overflow:hidden;font-size:11px}
+#cardManagerPanel #cmBrowse{display:flex;flex-direction:column;min-height:0;padding:12px 10px;background:rgba(26,42,58,.76);backdrop-filter:blur(10px);border-right:1px solid #354e67;overflow:hidden}
+#cardManagerPanel #cmBrowse>.cm-toolbar{flex:none;flex-wrap:wrap}#cmBrowse #cmSearch{flex-basis:100%;width:100%}#cmBrowse #cmFilter{width:120px}#cmBrowse #cmNew{margin-left:auto}#cmBrowse #cmCount{margin-left:auto}
+#cardManagerPanel #cmList{min-height:0;flex:1;overflow:auto;scrollbar-width:thin;padding-right:3px}
+#cardManagerPanel .cm-list-row{border-bottom:0;border-left:2px solid transparent;padding:3px 6px;margin:2px 0;border-radius:0;gap:5px;background:transparent}
+#cardManagerPanel .cm-list-row:hover{background:#29415470}#cardManagerPanel .cm-list-row.is-selected{border-left-color:#86ccbc;background:#2b49484d}
+#cardManagerPanel .cm-card-edit.dictionary-nav-link{border:0;background:transparent;border-radius:0;padding:6px 0!important;line-height:1.4}
+#cardManagerPanel .cm-card-edit small{margin-top:3px}#cardManagerPanel .cm-source{font-size:8px}#cardManagerPanel #cmMore{flex:none;margin:8px auto 0}
+#cardManagerPanel .cm-preview{min-width:0;min-height:0;display:flex;flex-direction:column;padding:16px 12px;background:#0e1a27;overflow:hidden}
+.cm-preview h3{font-size:12px;font-weight:500;color:#9eb7ca;margin:0;text-align:center;flex:none}
+#cmPreviewStage{min-width:0;min-height:0;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+#cardManagerPanel .cm-preview-scale{width:123px;height:184.5px;flex:none;zoom:var(--cm-preview-scale,2.8)}
+#cardManagerPanel .cm-finished-card{pointer-events:none;filter:none!important;opacity:1!important;transition:none!important;transform:none!important;--card-ui-scale:1!important;box-sizing:border-box}
+#cmPreviewEmpty{color:#6f90a8;font-size:12px}#cmPreviewLabel{flex:none;min-height:18px;margin:0;text-align:center;color:#90acc1;font-size:11px;overflow-wrap:anywhere}
+#cardManagerPanel #cmEditor{min-height:0;overflow:auto;scrollbar-width:thin;border-left:1px solid #354e67;background:#1a2a3a;padding:14px;box-sizing:border-box}
+#cardManagerPanel .cm-editor-head{margin:0 0 10px;color:#c7dce9}#cmBack{display:none!important}#cardManagerPanel #cmTitle{font-size:12px}
+#cardManagerPanel #cmEditor>label{margin:11px 0}#cardManagerPanel #cmDescription{min-height:70px}#cardManagerPanel .cm-toggles{justify-content:space-between;gap:8px}
+#cardManagerPanel .cm-save-row{position:sticky;bottom:-14px;margin:12px -14px -14px;padding:10px 14px;background:#1a2a3a;z-index:2}
+#cardManagerPanel .cm-footer{flex:none;padding:0 14px;background:#142333;border-top:1px solid #354e67}#cardManagerPanel .cm-footer:has(#cmStatus:empty){display:none}
+.custom-card-section-icon{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border:1px solid #7c8897;border-radius:4px;color:#ced5df;font:700 14px Arial,sans-serif}
+@media(max-width:1050px){#cardManagerPanel .cm-body{grid-template-columns:185px minmax(0,1fr) 285px}#cardManagerPanel #cmEditor{padding:10px}#cardManagerPanel .cm-save-row{bottom:-10px;margin-inline:-10px;padding-inline:10px}}
+@media(max-width:740px){#cardManagerPanel .cm-body{grid-template-columns:140px minmax(0,1fr);overflow:auto;grid-template-rows:minmax(320px,1fr) auto}#cardManagerPanel #cmBrowse{grid-row:1/3}#cardManagerPanel #cmEditor{grid-column:2;max-height:52vh;border-top:1px solid #354e67}.cm-preview{grid-column:2}#cardManagerPanel .cm-toggles{flex-wrap:wrap}#cmBrowse .cm-source{display:none}}
+
+#cardManagerPanel .cm-card-edit.dictionary-nav-link{border:0!important;background:transparent!important;box-shadow:none!important;color:#91aabd!important}
+
+/* Compact editing workspace: tools remain in the upper right and save stays visible. */
+#cardManagerPanel .cm-body{grid-template-columns:230px minmax(0,1fr) 495px}
+#cardManagerPanel #cmEditor{display:flex;flex-direction:column;padding:0;overflow:hidden}
+#cardManagerPanel .cm-editor-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none;min-height:46px;padding:0 14px;border-bottom:1px solid #354e67}
+#cardManagerPanel .cm-editor-head{margin:0;flex:none}#cardManagerPanel .cm-toggles{margin:0;justify-content:flex-end;gap:14px;font-size:10px}
+#cardManagerPanel .cm-editor-scroll{min-height:0;flex:1;overflow:auto;scrollbar-width:thin;padding:12px 14px;display:flex;flex-direction:column;gap:12px}
+#cardManagerPanel .cm-editor-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 12px;flex:none}
+#cardManagerPanel .cm-editor-fields>label:first-child{grid-column:1/-1}
+#cardManagerPanel :is(.cm-editor-fields,.cm-editor-descriptions)>label{display:flex;flex-direction:column;gap:5px;min-width:0;color:#8eb4ce;font-size:11px}
+#cardManagerPanel .cm-editor-fields :is(input,select){height:31px;padding:5px 8px}
+#cardManagerPanel .cm-editor-descriptions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;flex:none}
+#cardManagerPanel .cm-editor-descriptions textarea{height:112px;min-height:70px;resize:vertical;line-height:1.5;padding:6px 8px}
+#cardManagerPanel #cmDescription{min-height:70px}
+#cardManagerPanel .cm-art-editor{flex:none;padding-top:10px}
+#cardManagerPanel .cm-art-head{margin-bottom:8px}
+#cardManagerPanel .cm-art-layout{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);align-items:start;gap:12px}
+#cardManagerPanel .cm-crop-stage canvas{height:auto;width:100%}
+#cardManagerPanel .cm-art-tools{display:flex;flex-direction:column;gap:10px;min-width:0}
+#cardManagerPanel .cm-art-tools>small{color:#759bb5;font-size:10px;line-height:1.6}
+#cardManagerPanel .cm-art-tools>.cm-toolbar{flex-direction:column;align-items:stretch;gap:7px;margin:0}
+#cardManagerPanel .cm-art-tools #cmCropSize{margin:0;text-align:right}
+#cardManagerPanel .cm-save-row{position:static;flex:none;margin:0;padding:10px 14px;min-height:62px;background:#1a2a3a;border-top:1px solid #355168}
+#cardManagerPanel #cmSave{min-width:114px;min-height:40px;padding:8px 24px;font-size:13px;font-weight:600;margin-left:auto}
+#cardManagerPanel .cm-category{border-bottom:1px solid #31475a;margin:0 0 4px}
+#cardManagerPanel :is(.cm-category,.cm-subcategory)>summary{display:flex;align-items:center;gap:6px;list-style:none;cursor:pointer;min-height:32px;color:#b7cfdf;font-size:11px;padding:2px 4px}
+#cardManagerPanel summary::-webkit-details-marker{display:none}
+#cardManagerPanel :is(.cm-category,.cm-subcategory)>summary:before{content:'▸';color:#789ab1;font-size:11px;flex:none}
+#cardManagerPanel :is(.cm-category,.cm-subcategory)[open]>summary:before{content:'▾'}
+#cardManagerPanel summary>small{margin-left:auto;color:#6d8da6;font-size:9px}
+#cardManagerPanel .cm-subcategory{margin-left:10px;border-left:1px solid #344d61;padding-left:6px}
+#cardManagerPanel .cm-subcategory>summary{font-size:10px;color:#91afc5;min-height:28px}
+#cardManagerPanel .cm-group-tags{padding-left:5px}
+#cardManagerPanel .cm-list-row{margin:0;padding:0 4px}
+#cardManagerPanel .cm-group-more{display:block;margin:5px auto 8px;font-size:9px;padding:4px 7px}
+@media(max-height:850px){#cardManagerPanel .cm-editor-scroll{gap:9px;padding:9px 14px}#cardManagerPanel .cm-editor-descriptions textarea{height:88px}#cardManagerPanel .cm-art-layout{grid-template-columns:minmax(0,200px) minmax(0,1fr)}#cardManagerPanel .cm-save-row{min-height:56px;padding-block:8px}}
+@media(max-width:1050px){#cardManagerPanel .cm-body{grid-template-columns:185px minmax(0,1fr) 428px}#cardManagerPanel .cm-editor-top{padding-inline:10px;gap:6px}#cardManagerPanel .cm-toggles{gap:10px;font-size:9px}#cardManagerPanel .cm-editor-scroll{padding-inline:10px}#cardManagerPanel .cm-art-layout{grid-template-columns:minmax(0,210px) minmax(0,1fr)}}
+@media(max-width:740px){#cardManagerPanel .cm-body{grid-template-columns:140px minmax(0,1fr)}#cardManagerPanel #cmEditor{max-height:64vh}#cardManagerPanel .cm-editor-top{flex-wrap:wrap;padding-block:7px}#cardManagerPanel .cm-editor-descriptions{grid-template-columns:1fr}#cardManagerPanel .cm-art-layout{grid-template-columns:1fr}#cardManagerPanel .cm-toggles{flex-wrap:wrap}.cm-preview{min-height:260px}}
+
+/* Match the card labels to their editor fields; reserve the right pane for image and optional details. */
+#cardManagerPanel #cmPreviewStage{display:grid;grid-template-columns:90px minmax(0,1fr) 170px;column-gap:12px;align-items:center;overflow:hidden}
+#cardManagerPanel #cmPreviewScale{grid-column:2;grid-row:1}
+#cardManagerPanel .cm-category-dock{grid-column:1;grid-row:1;align-self:start;margin-top:var(--cm-preview-top,20px);min-width:0}
+#cardManagerPanel .cm-side-fields{grid-column:3;grid-row:1;align-self:start;margin-top:calc(var(--cm-preview-top,20px) + var(--cm-preview-height,400px)*.47);display:flex;flex-direction:column;gap:10px;min-width:0}
+#cardManagerPanel :is(.cm-category-dock,.cm-side-fields)>label{display:flex;flex-direction:column;gap:5px;color:#8eb4ce;font-size:10px;min-width:0}
+#cardManagerPanel :is(.cm-category-dock,.cm-side-fields) :is(input,select,textarea){font-size:10px;padding:6px}
+#cardManagerPanel .cm-side-fields #cmDescription{height:92px;min-height:65px;resize:vertical}
+#cardManagerPanel .cm-category-dock select{font-size:9px;padding-inline:3px}
+#cardManagerPanel .cm-editor-scroll{display:grid;grid-template-rows:minmax(0,1.1fr) minmax(0,1fr);gap:14px;overflow:hidden}
+#cardManagerPanel .cm-art-editor{padding:0;border:0;min-height:0;display:flex;flex-direction:column}
+#cardManagerPanel .cm-art-head{flex:none;margin:0 0 5px;min-height:27px}
+#cardManagerPanel .cm-art-editor>small{flex:none;font-size:10px;line-height:1.4;margin:0 0 7px;color:#759bb5}
+#cardManagerPanel .cm-art-layout{display:flex;min-height:0;flex:1}
+#cardManagerPanel .cm-crop-stage{position:relative;flex:1;min-width:0;min-height:0;width:100%;height:100%}
+#cardManagerPanel .cm-crop-stage canvas{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none}
+#cardManagerPanel .cm-image-actions{position:absolute;right:6px;bottom:6px;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:5px;margin:0;max-width:calc(100% - 12px)}
+#cardManagerPanel .cm-image-actions button{font-size:9px;padding:4px 6px;background:#172c40e8;border-color:#4c6c84;min-height:23px}
+#cardManagerPanel .cm-image-actions #cmCropSize{font-size:9px;line-height:1.2;margin:0;padding:4px;color:#b3d0e2;background:#102334c9;border-radius:3px}
+#cardManagerPanel .cm-detail-field{display:flex;flex-direction:column;min-height:0;gap:7px;color:#8eb4ce;font-size:11px}
+#cardManagerPanel #cmDetailDescription{min-height:0;flex:1;height:100%;resize:none}
+@media(min-width:1151px) and (max-width:1350px){#cardManagerPanel #cmPreviewStage{grid-template-columns:75px minmax(0,1fr) 145px;column-gap:8px}#cardManagerPanel .cm-side-fields{gap:8px}}
+@media(max-width:1150px){#cardManagerPanel #cmPreviewStage{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;row-gap:8px;overflow:auto;align-items:center;padding:8px 0}#cardManagerPanel #cmPreviewScale{grid-column:1;grid-row:2;justify-self:center}#cardManagerPanel .cm-category-dock{grid-column:1;grid-row:1;margin:0;align-self:auto}#cardManagerPanel .cm-side-fields{grid-column:1;grid-row:3;margin:0;align-self:auto;gap:6px}#cardManagerPanel .cm-side-fields #cmDescription{height:65px;min-height:45px}#cardManagerPanel .cm-side-fields>label{gap:3px}#cardManagerPanel .cm-category-dock select{font-size:10px}}
+@media(max-width:740px){#cardManagerPanel .cm-editor-scroll{min-height:430px;overflow:auto}#cardManagerPanel .cm-preview{min-height:580px}}
+
+/* Neutral canvas with aligned editing docks and a subtle category callout. */
+#cardManagerPanel #cmPreviewStage{grid-template-columns:minmax(0,1fr) 170px;column-gap:20px}
+#cardManagerPanel #cmPreviewScale{grid-column:1;grid-row:1;justify-self:start;margin-left:20px;position:relative;z-index:1}
+#cardManagerPanel .cm-category-dock{grid-column:2;grid-row:1;position:relative;z-index:2}
+#cardManagerPanel .cm-side-fields{grid-column:2;grid-row:1;position:relative;z-index:2}
+#cardManagerPanel .cm-category-dock select{font-size:10px;padding:6px}
+#cardManagerPanel .cm-category-connector{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:visible}
+#cardManagerPanel .cm-category-connector path{stroke:#658aa6;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+html[data-ui="workbench"] #cardManagerPanel .cm-toggles input.cm-switch[type=checkbox]{appearance:none!important;-webkit-appearance:none!important;width:32px!important;min-width:32px!important;height:18px!important;min-height:18px!important;padding:0!important;border:1px solid #586d7e!important;border-radius:10px!important;background:#344757!important;box-shadow:none!important;position:relative!important;cursor:pointer}
+html[data-ui="workbench"] #cardManagerPanel .cm-toggles input.cm-switch:before{content:''!important;display:block!important;position:absolute!important;width:12px!important;height:12px!important;top:2px!important;left:2px!important;border-radius:50%!important;background:#9eabb5!important;transform:none!important;transition:left .12s,background .12s}
+html[data-ui="workbench"] #cardManagerPanel .cm-toggles input.cm-switch:checked{background:#267cb7!important;border-color:#61b8ed!important}
+html[data-ui="workbench"] #cardManagerPanel .cm-toggles input.cm-switch:checked:before{left:16px!important;background:#e2f5ff!important}
+#cardManagerPanel .cm-toggles label:has(input:checked)>span{color:#a4dcff}
+#cardManagerPanel .cm-editor-scroll{display:flex;flex-direction:column;gap:14px;overflow:auto}
+#cardManagerPanel .cm-art-editor{flex:none;height:auto;min-height:0}
+#cardManagerPanel .cm-art-layout{display:block;flex:none;width:100%;height:auto;min-height:0}
+#cardManagerPanel .cm-crop-stage{flex:none;width:100%;height:auto;aspect-ratio:500/360;min-height:0;box-sizing:border-box}
+#cardManagerPanel .cm-detail-field{flex:none}
+#cardManagerPanel #cmDetailDescription{height:70px;min-height:70px;max-height:70px;flex:none;line-height:18px;padding:7px 8px;resize:none;box-sizing:border-box}
+@media(min-width:1151px) and (max-width:1350px){#cardManagerPanel #cmPreviewStage{grid-template-columns:minmax(0,1fr) 145px;column-gap:14px}#cardManagerPanel #cmPreviewScale{margin-left:10px}}
+@media(max-width:1150px){#cardManagerPanel #cmPreviewStage{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;row-gap:8px;overflow:auto;padding:8px 0}#cardManagerPanel #cmPreviewScale{grid-column:1;grid-row:2;justify-self:center;margin-left:0}#cardManagerPanel .cm-category-dock{grid-column:1;grid-row:1;margin:0}#cardManagerPanel .cm-side-fields{grid-column:1;grid-row:3;margin:0}.cm-category-connector{display:none}}
+
+/* Four direct callouts: each preview component points to its own editor field. */
+@media(min-width:1151px){
+ #cardManagerPanel .cm-category-dock{position:absolute;right:0;top:0;width:170px;margin:0;grid-area:auto;z-index:4}
+ #cardManagerPanel .cm-side-fields{position:absolute;right:0;top:0;bottom:0;width:170px;display:block;margin:0;grid-area:auto;z-index:4;pointer-events:none}
+ #cardManagerPanel .cm-side-fields>label{position:absolute;left:0;right:0;pointer-events:auto}
+}
+#cardManagerPanel .cm-category-connector{z-index:3}
+#cardManagerPanel .cm-category-connector path{stroke:#779bb5;opacity:.85}
+#cardManagerPanel .cm-editor-top{height:32px;min-height:32px;padding-block:0;box-sizing:border-box}
+#cardManagerPanel .cm-editor-top #cmTitle{font-size:11px}
+#cardManagerPanel .cm-crop-stage>#cmCropSize{position:absolute;left:6px;bottom:6px;z-index:3;font-size:9px;line-height:1.2;margin:0;padding:4px;color:#b3d0e2;background:#102334c9;border-radius:3px;pointer-events:none}
+#cardManagerPanel #cmSave{width:68px;min-width:68px;max-width:68px;padding:8px;font-size:12px}
+@media(min-width:1151px) and (max-width:1350px){#cardManagerPanel :is(.cm-category-dock,.cm-side-fields){width:145px}}
+@media(max-width:1150px){
+ #cardManagerPanel .cm-category-dock{position:static;right:auto;top:auto;width:auto}
+ #cardManagerPanel .cm-side-fields{position:static;right:auto;top:auto;bottom:auto;width:auto;display:flex;pointer-events:auto}
+ #cardManagerPanel .cm-side-fields>label{position:static}
+}
+@media(max-width:740px){#cardManagerPanel .cm-editor-top{height:auto;min-height:32px;padding-block:4px}}
+
+/* Keep the copy anchored at one baseline for both title-only and described cards. */
+html[data-ui="workbench"] .tag-game-card.tag-game-card .tag-game-card-body{display:block!important;justify-content:flex-start!important;padding-top:12px!important;box-sizing:border-box}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-body .tag-game-card-copy{transform:none!important;min-height:0}
+html[data-ui="workbench"] .tag-game-card .tag-game-card-kor{margin-top:0!important}
+html[data-ui="workbench"] .custom-managed-card>.custom-card-note{position:absolute;bottom:16px;left:7px;right:7px;z-index:4;font-size:8px;line-height:1.4;margin:0;padding:2px 1px;background:#15202bd9;border-radius:3px;text-align:center;color:#e0d6a2;font-weight:650;pointer-events:none}
+#cardManagerPanel .cm-list-row.is-dirty .cm-card-edit b,#cardManagerPanel .cm-list-row.is-dirty .cm-card-edit small{color:#f1dfa0!important}
+#cardManagerPanel .cm-list-row.is-dirty{border-left-color:#e2cd87;background:#d9bf6420}
+#cardManagerPanel #cmReset{margin-left:auto;min-width:68px;min-height:40px;padding:8px;background:#68323d!important;border-color:#bf6876!important;color:#ffd1d8!important;font-size:12px}
+#cardManagerPanel #cmReset:hover{background:#85414d!important}
+#cardManagerPanel #cmSave{margin-left:8px}
+#cardManagerPanel .cm-category-connector path{stroke:#badff9;stroke-width:1.8;opacity:1}
+
+#cardManagerPanel .cm-category>summary>span{color:rgb(var(--cm-category-rgb,145,151,163))}
+#cardManagerPanel .cm-category-dock{display:flex;flex-direction:column;gap:10px}
+#cardManagerPanel #cmRefresh{width:28px;height:27px;min-width:28px;padding:4px;display:inline-flex;align-items:center;justify-content:center}
+#cardManagerPanel #cmRefresh svg{width:17px;height:17px;fill:none;stroke:currentColor}
+#cardManagerPanel .image-dialog-actions{gap:7px}
+
+/* Compact list controls: search above, filter and New Card on one line. */
+#cardManagerPanel #cmBrowse>.cm-list-toolbar{display:flex;flex-wrap:nowrap;gap:7px}
+#cardManagerPanel #cmBrowse .cm-list-toolbar>#cmFilter{flex:1 1 0;width:0;min-width:0;height:31px}
+#cardManagerPanel #cmBrowse .cm-list-toolbar>#cmNew{flex:none;margin:0;white-space:nowrap;min-height:31px}
+#cardManagerPanel #cmBrowse>.cm-search-toolbar #cmSearch{flex:1 1 0}

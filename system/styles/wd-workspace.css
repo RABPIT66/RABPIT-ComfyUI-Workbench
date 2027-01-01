@@ -1,0 +1,186 @@
+/* WD Image Tag Comparison workspace — aligned with RABPIT Workbench palette */
+#wdDialog .wd-body{display:grid;grid-template-columns:minmax(212px,.72fr) minmax(0,1.13fr) minmax(460px,1.8fr);flex:1;min-height:0}
+#wdDialog :is(.wd-comparison,.wd-options){background:#1a2a3a}
+#wdDialog .wd-options{overflow:auto;padding:12px;border-right:1px solid #354e67;display:flex;flex-direction:column;gap:12px}
+#wdDialog .wd-option-group{display:flex;flex-direction:column;gap:6px;min-width:0}
+#wdDialog .wd-model-block{padding-top:10px;border-top:1px solid #30475d}
+#wdDialog .wd-comparison{min-width:0;min-height:0;display:flex;flex-direction:column;border-left:1px solid #354e67}
+#wdDialog .wd-comparison-scroll{flex:1;overflow:auto;padding:8px 10px}
+#wdDialog .wd-stage{min-width:0;min-height:0;display:grid;place-items:center;position:relative;overflow:hidden}
+#wdImage{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}
+#wdDialog h3{font-size:12px;font-weight:650;color:#cfe4f4;margin:0;letter-spacing:-.1px}
+#wdDiff{font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+#wdDiff ul{list-style:none;margin:0;padding:0}
+#wdDialog .generation-tag{display:inline-block;margin:1px 3px 1px 0;padding:1px 4px;border-radius:3px}
+#wdDialog .wd-options label{display:grid;gap:4px;margin:0;font-size:11px;color:#b8d2e5}
+#wdDialog :is(.wd-options,.wd-tag-actions) :is(select,input,button){min-width:0;border:1px solid #526e86;border-radius:5px;background:#20374d;color:#d5e7f4;padding:6px 8px}
+#wdDialog #wdAnalyze{width:100%;font-weight:650;padding:7px 10px;cursor:pointer;background:#20374d!important;border-color:#526e86!important;color:#d5e7f4!important;transition:none!important}
+#wdDialog #wdAnalyze:hover:not(:disabled){background:#294662!important;border-color:#6888a4!important}
+#wdDialog button:disabled{opacity:.55;cursor:default}
+#wdDialog [hidden]{display:none!important}
+
+/* Header setup status pill */
+#wdSetupToggle{flex:none;height:22px;padding:0 8px;border-radius:999px;border:1px solid #496680!important;background:#1a3044!important;color:#a9c7dc!important;font-size:10px;font-weight:600;cursor:pointer;white-space:nowrap;box-shadow:none!important}
+#wdSetupToggle.is-ready{border-color:#3f8a6e!important;background:#1a3630!important;color:#8be5be!important}
+#wdSetupToggle.is-warning{border-color:#b68848!important;background:#3e2e1e!important;color:#ffd585!important}
+#wdSetupToggle:hover{filter:brightness(1.1)}
+
+/* Left column: source cards, model & setup guide */
+#wdDialog .wd-import-help{font-size:10.5px;line-height:1.45;color:#93b0c5;margin:0}
+#wdDialog .wd-sources{display:grid;gap:5px;margin:2px 0 0}
+#wdDialog .wd-sources button{position:relative;display:flex;align-items:center;gap:8px;text-align:left;cursor:pointer;padding:5px 7px;background:#162738!important;border-color:#3a546b!important;color:#d5e7f4!important}
+#wdDialog .wd-sources button:hover:not(:disabled){background:#1e354a!important;border-color:#567996!important}
+#wdDialog .wd-sources button[aria-pressed=true]{border-color:#7bcfff!important;background:#284d6a!important;box-shadow:inset 0 0 0 1px #5ca9dc55!important}
+#wdDialog .wd-sources button.is-analyzed::after{content:'';width:6px;height:6px;border-radius:50%;background:#6ad4a4;flex:none;margin-left:auto;box-shadow:0 0 0 2px #162738}
+#wdDialog .wd-sources img{width:34px;height:34px;flex:none;object-fit:contain;border-radius:3px;background:#0f1c29}
+#wdDialog .wd-source-meta{display:flex;flex-direction:column;min-width:0;gap:1px}
+#wdDialog .wd-source-meta b{font-size:11px;font-weight:650;color:#d8ebf8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#wdDialog .wd-source-meta small{font-size:10px;color:#8faec4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#wdStatus{font-size:11px;line-height:1.45;margin:2px 0 0;color:#a5c4da;min-height:16px}
+#wdDialog .wd-deps{font-size:11px;line-height:1.5}
+#wdDialog .wd-deps a{color:#91d4ff}
+#wdDialog .wd-install{font-size:11px;line-height:1.6;margin:auto 0 0;border:1px solid #3b5369;border-radius:5px;padding:7px 8px;background:#152434}
+#wdDialog .wd-install summary{cursor:pointer;color:#9ed4fb;font-weight:650}
+#wdDialog .wd-install a{color:#9edaff}
+#wdDialog .wd-install ol{padding-left:18px;margin:6px 0}
+#wdDialog .wd-install code{display:block;background:#101f2d;color:#d7e8f5;padding:6px;border-radius:4px;white-space:normal;overflow-wrap:anywhere;user-select:text}
+#wdDialog .wd-install button{margin:5px 0 8px;font-size:11px}
+#wdSetupStatus{color:#a9dbff;margin:4px 0 0}
+
+/* Center stage: drop zone & floating crop bar */
+#wdDropHint{color:#a6bfd4;text-align:center;font-size:13px;line-height:1.8;padding:20px;pointer-events:none}
+#wdDialog.wd-dragging .wd-stage{outline:3px dashed #72d5ff;outline-offset:-8px;background:#24455d}
+#wdImport{cursor:pointer;flex:none}
+#wdCropDirtyBadge{position:absolute;top:12px;left:12px;z-index:12;padding:4px 9px;border-radius:999px;border:1px solid #b68848;background:#3a2b1ce6;color:#ffd88c;font-size:10.5px;font-weight:600;pointer-events:none}
+#wdDialog .wd-crop-bar{position:absolute;right:12px;bottom:12px;z-index:12;display:flex;align-items:center;gap:6px;padding:4px;border-radius:8px;background:#132333d9;border:1px solid #3c576f;backdrop-filter:blur(4px)}
+#wdCropSummary{padding:0 6px;font-size:11px;font-variant-numeric:tabular-nums;color:#b7daf2;white-space:nowrap}
+#wdCropReset{height:30px;padding:0 8px;border:1px solid #7f5366!important;border-radius:5px;background:#3c2330!important;color:#f5bdca!important;font-size:11px;cursor:pointer;white-space:nowrap}
+#wdCropReset:hover:not(:disabled){background:#502d3f!important;border-color:#a86b82!important}
+#wdDialog #wdCrop{position:static;width:36px;height:36px;padding:5px;border-radius:6px;background:#203950!important;border:1px solid #7796b1!important;color:#d7edff!important;cursor:pointer;display:grid;place-items:center}
+#wdDialog #wdCrop[aria-pressed=true]{background:#2567a7!important;border-color:#72b6f7!important;color:#fff!important}
+#wdCrop svg{width:24px;height:24px;pointer-events:none}
+#wdDialog .wd-crop-editing #wdImage{cursor:crosshair}
+#wdDialog .ip-crop-box{position:absolute;z-index:10;border:1px dashed #e6f7ff;box-shadow:0 0 0 1px #142332;box-sizing:border-box;pointer-events:none;touch-action:none}
+#wdDialog .ip-crop-box.is-editable{pointer-events:auto;cursor:move;background:#7abfe25c}
+#wdDialog .ip-crop-handle{position:absolute;width:9px;height:9px;background:#e6f7ff;border:1px solid #304e65;box-sizing:border-box;pointer-events:auto}
+#wdDialog .ip-crop-close{position:absolute;right:7px;top:5px;z-index:2;width:20px;height:20px;min-height:20px;padding:0;border-radius:4px;pointer-events:auto;cursor:pointer}
+
+/* Right workspace: tabs, inline filter strip & result tables */
+#wdDialog .wd-result-tabs{display:flex;align-items:flex-end;gap:4px;padding:7px 10px 0;border-bottom:1px solid #54728c;background:#152332;flex:none}
+#wdDialog .wd-result-tabs [role=tab]{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;margin:0 0 -1px;border:1px solid #425f79;border-bottom-color:#54728c;border-radius:5px 5px 0 0;padding:7px 10px;min-height:33px;background:#192d40!important;color:#92b2cc!important;font-size:12px;font-weight:650;cursor:pointer}
+#wdDialog .wd-result-tabs [data-wd-view=categories][aria-selected=true]{background:#245c87!important;border-color:#619ed0!important;border-bottom-color:#245c87!important;color:#e2f3ff!important;box-shadow:inset 0 3px #71c7ff!important}
+#wdDialog .wd-result-tabs [data-wd-view=compare][aria-selected=true]{background:#4a447b!important;border-color:#9187c7!important;border-bottom-color:#4a447b!important;color:#f0edff!important;box-shadow:inset 0 3px #b4a4ff!important}
+#wdDialog .wd-result-tabs [role=tab]:focus-visible{outline:2px solid #9fdaff;outline-offset:-3px}
+#wdDialog .wd-tab-badge{padding:1px 6px;border-radius:999px;background:#0e1c2980;border:1px solid #ffffff26;font-size:10px;font-weight:600;font-variant-numeric:tabular-nums;color:inherit}
+#wdDialog .wd-tab-badge:empty{display:none}
+
+/* Inline Threshold + Quick Filter strip right above results */
+#wdDialog .wd-result-controls{flex:none;padding:6px 10px;background:#152434;border-bottom:1px solid #354e67;display:flex;flex-direction:column;gap:5px}
+#wdDialog #wdResultFilter{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+#wdDialog .wd-threshold-row{display:flex;align-items:center;gap:8px;flex:1 1 210px;min-width:0;font-size:11px;color:#bdd5e8;margin:0}
+#wdDialog .wd-threshold-row span{white-space:nowrap;font-weight:600}
+#wdDialog .wd-threshold-row input[type=range]{flex:1;min-width:80px;padding:0;margin:0;border:0;background:transparent;accent-color:#6cbbe8}
+#wdDialog .wd-threshold-row output{min-width:30px;text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:#96d5ff}
+#wdDialog #wdFilterStatus{margin:0;font-size:10px;color:#89a7bc;line-height:1.35}
+#wdDialog .wd-quick-filter{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;padding-top:4px;border-top:1px solid #263c50}
+#wdDialog .wd-state-filters{display:flex;flex-wrap:wrap;gap:4px}
+#wdDialog .wd-state-filters button{padding:2px 7px;min-height:22px;border:1px solid #3f5a72!important;border-radius:4px;background:#1a2e40!important;color:#a8c3d7!important;font-size:10.5px;cursor:pointer;box-shadow:none!important}
+#wdDialog .wd-state-filters button[data-wd-state-filter=added]{color:#83e4bb!important}
+#wdDialog .wd-state-filters button[data-wd-state-filter=removed]{color:#f1a3b3!important}
+#wdDialog .wd-state-filters button[aria-pressed=true]{background:#245f99!important;border-color:#64a9e1!important;color:#edf7ff!important;font-weight:600}
+#wdDialog #wdTagSearch{width:150px;min-width:100px;max-width:100%;height:23px;padding:2px 7px;border:1px solid #446078;border-radius:4px;background:#11202e;color:#d6e8f6;font-size:11px}
+#wdDialog #wdTagSearch::placeholder{color:#7896ad}
+
+/* Category & comparison toolbars */
+#wdDialog .wd-selection-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;padding:0 0 4px}
+#wdDialog .wd-selection-left{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#wdDialog .wd-selection-toolbar label{display:flex;align-items:center;gap:5px;cursor:pointer}
+#wdDialog .wd-preset-btn{padding:1px 7px;min-height:20px;border:1px solid #446179!important;border-radius:4px;background:#1d3347!important;color:#b2cee3!important;font-size:10px;cursor:pointer;box-shadow:none!important}
+#wdDialog .wd-preset-btn:hover:not(:disabled){background:#27445e!important;color:#e0f1fc!important}
+#wdDialog :is(.wd-selection-toolbar,.wd-category-row) input[type=checkbox]{appearance:auto!important;border-radius:2px!important;width:12px;height:12px;min-width:12px;flex:none;accent-color:#68caff;cursor:pointer;margin:0}
+#wdDialog .wd-interaction-hint{display:flex;gap:10px;flex-wrap:wrap;font-size:10px;line-height:1.45;margin:2px 0 6px;color:#9fb9cd}
+#wdDialog .wd-interaction-hint .tag-added{color:#87e6bd}
+#wdDialog .wd-interaction-hint .tag-removed{color:#ef9aab}
+#wdDialog .wd-external-hint{color:#91adbf}
+
+/* Category rows — wider label column prevents count wrapping */
+#wdDialog .wd-category-row{display:grid;grid-template-columns:126px minmax(0,1fr);gap:8px;align-items:start;border:1px solid #354e64;border-bottom:0;margin:0;padding:4px 7px;background:#192d3f;transition:background .1s ease}
+#wdDialog .wd-category-row:last-child{border-bottom:1px solid #354e64}
+#wdDialog .wd-category-row:nth-child(even){background:#1c3042}
+#wdDialog .wd-category-row.is-checked{background:#1e374e;box-shadow:inset 3px 0 0 #68caff}
+#wdDialog .wd-category-heading{display:flex;align-items:center;gap:5px;min-width:0;padding:2px 0;font-size:11px;color:#c3def2;line-height:1.35;cursor:pointer}
+#wdDialog .wd-category-heading b{font-weight:650;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#wdDialog .wd-category-count{margin-left:auto;font-size:9.5px;font-variant-numeric:tabular-nums;color:#8caac1;white-space:nowrap;flex:none}
+#wdDialog .wd-tag-cloud{display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:9px;row-gap:2px;min-width:0}
+#wdDialog .wd-tag-entry{display:inline-flex;align-items:center;gap:3px;max-width:100%;min-width:0}
+#wdDialog .wd-tag-chip{display:inline-block;max-width:260px;min-width:0;border:0!important;border-radius:0!important;padding:1px 2px;margin:0;background:transparent!important;color:#b6bec8!important;font:inherit;font-size:11px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:top;cursor:pointer;box-shadow:none!important}
+#wdDialog .wd-tag-chip.tag-added{color:#83e4bb!important}
+#wdDialog .wd-tag-chip:hover{text-decoration:underline;background:transparent!important}
+#wdDialog .wd-tag-chip.tag-removed{color:#f1a3b3!important}
+#wdDialog .wd-tag-chip.wd-tag-deleted{color:#8a98a6!important;text-decoration:line-through;text-decoration-thickness:1px}
+#wdDialog .wd-deleted-legend{color:#8a98a6;text-decoration:line-through}
+#wdDialog .wd-dense .wd-category-row{padding:3px 6px;gap:6px}
+#wdDialog .wd-dense .wd-tag-chip{font-size:10px;padding:1px 3px}
+#wdDialog .wd-category-note,#wdDialog .wd-taxonomy-credit{font-size:10px;line-height:1.4;color:#91adbf;margin:6px 0 0}
+#wdDialog .wd-taxonomy-credit a{color:#93c4e3}
+#wdDialog #wdTaxonomyStatus:empty{display:none}
+#wdTaxonomyRetry{border:1px solid #526e86;border-radius:4px;background:#20374d;color:#d5e7f4;padding:4px 7px;font:inherit;font-size:11px;margin-top:4px;cursor:pointer}
+
+/* Comparison tab header, mode switch & grouped sections */
+#wdDialog .wd-compare-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px}
+#wdDialog .wd-compare-mode{display:inline-flex;border:1px solid #456078;border-radius:4px;overflow:hidden}
+#wdDialog .wd-compare-mode button{border:0!important;border-radius:0;padding:2px 8px;min-height:22px;background:#192c3e!important;color:#9bb6ca!important;font-size:10.5px;cursor:pointer;box-shadow:none!important}
+#wdDialog .wd-compare-mode button[aria-pressed=true]{background:#4a447b!important;color:#f0edff!important;font-weight:600}
+#wdDialog .wd-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:11px;line-height:1.5;margin:0 0 4px}
+#wdDialog .wd-legend>span{font:inherit;margin:0!important;white-space:nowrap}
+#wdDialog .wd-legend .generation-tag{background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important}
+#wdDialog .wd-comparison-cloud{gap:5px 9px}
+#wdDialog .wd-compare-group{margin:0 0 8px;padding:7px 9px;border:1px solid #354e64;border-radius:6px;background:#17293a}
+#wdDialog .wd-compare-group-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 5px;font-size:11px;color:#9bb6ca}
+#wdDialog .wd-compare-group-head .tag-added{color:#83e4bb}
+#wdDialog .wd-compare-group-head .tag-removed{color:#f1a3b3}
+
+/* Footer actions, dirty badge & apply popover */
+#wdDialog .wd-tag-actions{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:7px;padding:7px 10px;flex-wrap:wrap;border-top:1px solid #354e67;background:#172738}
+#wdApplyStatus{flex:1;min-width:100px;margin:0;font-size:10.5px;color:#a9c7dc;overflow-wrap:anywhere}
+#wdDirtyBadge{flex:none;padding:2px 7px;border-radius:999px;border:1px solid #7d6db5;background:#2f2945;color:#ddd3ff;font-size:10px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+#wdDialog .wd-selected-actions{display:flex;gap:5px;flex-wrap:wrap;order:2}
+#wdDialog #wdApply{flex:none;order:1;cursor:pointer;background:#20374d!important;border-color:#526e86!important;color:#d5e7f4!important}
+#wdDialog #wdApply:hover:not(:disabled){background:#294662!important;border-color:#6888a4!important}
+#wdDialog #wdRollback{margin-left:auto;cursor:pointer}
+#wdDialog #wdSelectedReplace{cursor:pointer}
+#wdApplyOptions{position:absolute;z-index:20;right:10px;bottom:calc(100% - 2px);width:min(300px,calc(100% - 20px));padding:6px;border:1px solid #526e86;border-radius:6px;background:#152331;box-shadow:0 8px 24px #0008}
+#wdApplyOptions button{display:grid;gap:3px;width:100%;margin:0 0 4px;text-align:left;cursor:pointer;background:#1d3246!important;border-color:#446179!important;color:#d9ebf8!important}
+#wdApplyOptions button:hover{background:#26425c!important;border-color:#6494ba!important}
+#wdApplyOptions button:last-child{margin-bottom:0}
+#wdApplyOptions .wd-op-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px}
+#wdApplyOptions .wd-op-count{font-size:10.5px;font-variant-numeric:tabular-nums;color:#8ad0ff;font-weight:650}
+#wdApplyOptions small{color:#aac6dd;font-size:10px}
+
+/* Action button colors matching Workbench convention */
+#wdDialog :is(#wdImport,#wdSelectedReplace,#wdAnalyze.wd-pending){background:#245f99!important;border-color:#64a9e1!important;color:#edf7ff!important}
+#wdDialog #wdRollback{background:#605089!important;border-color:#a395d3!important;color:#f1ecff!important}
+#wdDialog :is(#wdImport,#wdSelectedReplace,#wdAnalyze.wd-pending):hover:not(:disabled){background:#3075b5!important}
+#wdDialog #wdRollback:hover:not(:disabled){background:#7560a4!important}
+
+/* Hover dictionary card */
+#wdTagHoverCard{z-index:2147483647;pointer-events:none}
+#wdTagHoverCard:has(.dictionary-image-card){width:210px;height:300px}
+#wdTagHoverCard .dictionary-image-card{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;box-sizing:border-box;transform:none!important}
+#wdTagHoverCard .dictionary-card-description{display:block!important;visibility:visible!important;font-size:11px!important;line-height:1.5!important}
+
+/* Responsive breakpoints */
+@media(max-width:1050px){
+ #wdDialog .wd-body{grid-template-columns:210px minmax(0,1fr);overflow:auto}
+ #wdDialog .wd-stage{grid-column:1/-1;grid-row:1;height:27vh}
+ #wdDialog .wd-comparison{min-height:400px}
+ #wdDialog .wd-category-row{grid-template-columns:108px minmax(0,1fr)}
+}
+@media(max-width:620px){
+ #wdDialog .wd-body{display:flex;flex-direction:column;overflow:auto}
+ #wdDialog .wd-stage{height:210px;flex:none}
+ #wdDialog .wd-options{overflow:visible;flex:none;border-right:0;border-bottom:1px solid #354e67}
+ #wdDialog .wd-comparison{flex:none;max-height:78vh;min-height:420px;border-left:0}
+ #wdDialog .wd-category-row{grid-template-columns:98px minmax(0,1fr)}
+ #wdDialog .wd-tag-chip{max-width:210px}
+}
